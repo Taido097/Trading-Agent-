@@ -5,7 +5,7 @@
 > intent and status; it is NOT the brokerage record (that comes from
 > reconciliation).
 
-**Last updated:** 2026-11-30 (Mon, pre-market prep ~9:18 ET / 14:18Z). **⚠ BP $0 (DAY 31)** — real FLAT, BLOCKED, $20 preserved; reconciled (0 pos / 0 orders). Owner must restore BP to •4713 (last wk VALE BLOCKED_BP cost a +1.5R real winner). REGIME: modest gap up / mild risk-on — SPY 730.45 (+0.29%) / QQQ 654.05 (+0.47%); market recovered the down-week. MONTH-END (rebalance flows possible). Watchlist LOW-CONVICTION (no strong theme): VALE (+0.39%, tight spread, metals holding vs gold/silver pullback), RIG (+0.39% energy); last wk's metals leaders KGC/HL/BTG PULLING BACK (-2.4 to -2.6%, rotation). Base case: chop/possible zero-trade. PAPER lifetime: 87 closed 40W/47L net +6.09R, 0 open. Lifetime real 2W/6L −$0.52. Decision routine ~9:47 ET demands clean OR hold + tight spread; real stays PASS. Options/crypto/margin OFF. ⟶
+**Last updated:** 2026-11-30 (Mon, open-range decision ~9:48 ET / 14:48Z). **⚠ BP $0 (DAY 31)** — real FLAT, BLOCKED, $20 preserved; reconciled (0 pos / 0 orders). Owner must restore BP to •4713. REGIME: risk-on firming — SPY 732.89 (+0.63%) / QQQ 657.61 (+1.02%), but leadership is big-cap tech (not affordable universe). OPEN-RANGE DECISION: PASS all. VALE chopping flat in OR (metals not leading); RIG spiked then faded (O002); F red/recovering; HBAN flat. No clean ORB-breakout-hold on any affordable name despite green tape. Logged 2 PASS rows. Real stays PASS (BP $0). PAPER lifetime: 87 closed 40W/47L net +6.09R, 0 open. Lifetime real 2W/6L −$0.52. Options/crypto/margin OFF. Next: 10am ET engine pass. ⟶
 
 ---
 
