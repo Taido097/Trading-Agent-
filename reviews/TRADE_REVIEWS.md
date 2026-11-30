@@ -2658,3 +2658,10 @@ Market close: SPY +4.73%, QQQ +6.97% — massive oversold relief bounce after la
 - **PAPER opened P-2026-0088 RIOT** long 18.38 (RS coil-continuation) — stop 18.19, target 18.80 (2:1), 210sh. Lone RS leader (+4% vs +0.4% tape); crypto miners bid; staircased 17.58→18.62 on volume then tight coil 18.38–18.63 near HOD; tight spread 0.05%. Extended +6% off open → manage tight.
 - RIG/F/RIVN/VALE/SOFI all chopping, no setup.
 - Tally: lifetime 87 closed 40W/47L +6.09R; 1 open (RIOT 0088).
+
+### Mon 2026-11-30 — 11am ET engine pass (16:05Z)
+- **REAL ••••4713:** FLAT, BP $0 (day 31) → PASS.
+- **Regime:** steady mild green — SPY 730.87 (+0.35%), QQQ 656.42 (+0.83%).
+- **P-2026-0088 RIOT: STOPPED −1.0R.** Entry 18.38, stop 18.19; 15:30 bar flushed to 18.11 (stop-run) then RECOVERED to 18.44. MFE +0.68R only. WHIPSAW: 0.19 stop sat right under the obvious coil low (~18.20) on a volatile crypto miner — needed a genuinely wider stop. Confirms my own entry flag: a coil-low entry on an extended +6% name was the lowest-quality setup of this stretch, and it's the one that lost. No execution/discipline error (stop honored), but setup selection + stop placement is the lesson.
+- **No re-entry** — just whipsawed; same ambiguous coil; won't revenge-trade. If RIOT breaks+holds 18.63 cleanly the engine can take it.
+- Tally: lifetime 88 closed 40W/48L +5.09R; 0 open.

@@ -5,7 +5,7 @@
 > intent and status; it is NOT the brokerage record (that comes from
 > reconciliation).
 
-**Last updated:** 2026-11-30 (Mon, 10am ET engine pass / 15:05Z). **⚠ BP $0 (DAY 31)** — real FLAT, BLOCKED, $20 preserved; reconciled → PASS. Owner must restore BP to •4713. REGIME: mild risk-on chop — SPY 730.82 (+0.34%) / QQQ 655.08 (+0.63%); big-cap tech leads. PAPER: opened P-0088 RIOT long 18.38 (RS coil-continuation; lone leader +4% vs +0.4% tape, crypto miners bid; staircase to HOD 18.63 then coil; stop 18.19 tgt 18.80 2:1; extended +6% off open → manage tight). Others chopping. PAPER lifetime: 87 closed 40W/47L net +6.09R; 1 OPEN (0088 RIOT). Lifetime real 2W/6L −$0.52. Options/crypto/margin OFF. Next: 11am ET engine pass (manage RIOT). ⟶
+**Last updated:** 2026-11-30 (Mon, 11am ET engine pass / 16:05Z). **⚠ BP $0 (DAY 31)** — real FLAT, BLOCKED, $20 preserved; reconciled → PASS. Owner must restore BP to •4713. REGIME: steady mild green — SPY 730.87 (+0.35%) / QQQ 656.42 (+0.83%). PAPER: P-0088 RIOT STOPPED −1.0R — 15:30 flushed to 18.11 (ran the 18.19 stop) then recovered to 18.44 = WHIPSAW; stop too tight under coil low on a volatile crypto miner (lesson: wider stop; coil-low entry on extended +6% name was low-quality). No re-entry (no revenge). 0 open. PAPER lifetime: 88 closed 40W/48L net +5.09R, 0 open. Lifetime real 2W/6L −$0.52. Options/crypto/margin OFF. Next: 12pm ET engine pass. ⟶
 
 ---
 
