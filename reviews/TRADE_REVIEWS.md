@@ -2651,3 +2651,10 @@ Market close: SPY +4.73%, QQQ +6.97% — massive oversold relief bounce after la
 - **PAPER: FLAT, no new entry.** RIVN DID break+hold 12.03 (~15:10) and ground to 12.09–12.16 (+3.4%) — watch read correct — BUT clean entry was an hour ago; now extended +0.8% above trigger with <2h to the 1pm close. A fresh 2:1 (tgt ~12.40, +2.3%) would get EOD-flattened mid-trade = poor expectancy; chasing a late breakout into a compressed close is O002/O003. VALE chopped flat, no setup.
 - **Decision:** stand aside — clean window passed, insufficient time for a proper 2:1 before forced flatten. Banked a strong week already; don't force a time-constrained trade.
 - Tally: lifetime 87 closed 40W/47L +6.09R; 0 open.
+
+### Mon 2026-11-30 — 10am ET engine pass (15:05Z)
+- **REAL ••••4713:** FLAT, BP $0 (day 31) → PASS. (RIOT setup is paper-grade but below the stricter real bar — extended +6% crypto miner at coil low; would want break>18.63 confirmation. Not BLOCKED_BP.)
+- **Regime:** mild risk-on chop — SPY 730.82 (+0.34%), QQQ 655.08 (+0.63%); leadership in big-cap tech.
+- **PAPER opened P-2026-0088 RIOT** long 18.38 (RS coil-continuation) — stop 18.19, target 18.80 (2:1), 210sh. Lone RS leader (+4% vs +0.4% tape); crypto miners bid; staircased 17.58→18.62 on volume then tight coil 18.38–18.63 near HOD; tight spread 0.05%. Extended +6% off open → manage tight.
+- RIG/F/RIVN/VALE/SOFI all chopping, no setup.
+- Tally: lifetime 87 closed 40W/47L +6.09R; 1 open (RIOT 0088).
