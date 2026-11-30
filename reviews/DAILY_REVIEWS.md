@@ -2775,3 +2775,25 @@ Prep routine fired but **US markets are CLOSED** for Thanksgiving — no session
 **Takeaway:** On a violent whipsaw week, patient RS-leader selection + hard stops + standing aside when quality is absent produced +1.4R paper while fully preserving the real $20. The only real cost this week was the BP block (VALE +1.5R missed).
 
 **Next:** MON 2026-11-30 — normal full session resumes; pre-market prep ~9:15 ET. Real stays PASS until BP > $0.
+
+---
+
+## Mon 2026-11-30 — PRE-MARKET PREP (~9:18 ET / 14:18Z)
+
+**Reconciliation ••••4713:** FLAT — 0 positions, 0 open orders, BP **$0 (DAY 31)**. Internal state matches broker. Real BLOCKED; $20 preserved.
+
+**Regime:** modest GAP UP / mild risk-on continuation. SPY 730.45 (+0.29% vs 728.32); QQQ 654.05 (+0.47% vs 650.99). Market has fully recovered the prior down-week. Calm-ish open; benchmark push ≈ +0.4%.
+
+**Event risk:** MONTH-END (Nov 30) — possible rebalancing flows into the close. New week; NFP jobs report likely Fri Dec 4. No major print flagged today.
+
+**WIDE SCREEN — watchlist (pre-mkt % vs Fri close; RS vs SPY +0.29% / QQQ +0.47%) — LOW CONVICTION, no strong theme:**
+- **VALE** 10.31 (+0.39%) — tightest spread (0.2%); affordable; metals name HOLDING while gold/silver pull back (intra-sector RS). Top, but modest.
+- **RIG** 5.20 (+0.39%) — energy RS+; ~1% spread; low-priced (stop vs spread caution).
+- (watch) HBAN 15.13 (+0.60%, RS+ but stale overnight quote), F/SOFI/AAL (~flat, no edge).
+
+**Rejected / excluded:**
+- KGC (−2.4%), HL (−2.6%), BTG (−2.5%) — Wed–Fri metals/gold leaders PULLING BACK (profit-take after the run); lost RS today.
+- CHPT (garbage spread 9.02/9.19), SNAP (low-priced, wide spread).
+- MARA/RIOT/RIVN (−0.5%, slightly red), NCLH/CLF/AAL (wide spreads).
+
+**Read:** Mild-green, mixed, low-conviction open with no clear RS leader — and a notable ROTATION: last week's metals/commodity winners are pulling back today while nothing new has stepped up. On a day like this the base case is chop / a zero-trade day. The ~9:47 decision routine should demand a clean OR hold on a tight-spread name (VALE cleanest) and PASS readily if nothing confirms. Real stays PASS (BP $0 day 31); owner must restore BP (note: last week VALE BLOCKED_BP cost a +1.5R real winner).
