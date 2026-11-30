@@ -2672,3 +2672,9 @@ Market close: SPY +4.73%, QQQ +6.97% — massive oversold relief bounce after la
 - **RIOT post-mortem (0088 stopped −1R at 11am):** after the 18.11 whipsaw-flush it recovered and broke 18.63 → ran to 18.725 (~16:20, just shy of 18.80 target) then faded to 18.37 (chopping now). CONFIRMS whipsaw lesson concretely: a wider stop (~18.05) survives the flush and rides to near-target; the loss was stop placement, not thesis. No re-entry (move's done, rolling over; took my shot, no revenge).
 - **No new entry** — VALE/RIG flat, affordable universe quiet on a mild-green chop; big-cap tech leads.
 - Tally: lifetime 88 closed 40W/48L +5.09R; 0 open.
+
+### Mon 2026-11-30 — 1pm ET engine pass (18:04Z)
+- **REAL ••••4713:** FLAT, BP $0 (day 31) → PASS.
+- **Regime:** risk-on strengthening — SPY 733.95 (+0.77%), QQQ 660.03 (+1.39%), new highs, tech-led.
+- **PAPER: FLAT, no new entry.** RIOT (+4.4%) chopping (move done); MARA (+3.8%) pushing but low-priced crypto miner = same volatile cohort that whipsawed RIOT this morning — won't force it without clear structure + wide stop; VALE/RIG quiet; SOFI (+1%) no clean setup. Gains carried by big-cap tech (not affordable universe). Stand aside — no high-quality higher-low continuation; discipline after the RIOT whipsaw.
+- Tally: lifetime 88 closed 40W/48L +5.09R; 0 open.
