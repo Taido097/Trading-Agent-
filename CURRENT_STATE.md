@@ -5,7 +5,7 @@
 > intent and status; it is NOT the brokerage record (that comes from
 > reconciliation).
 
-**Last updated:** 2026-11-30 (Mon, 2pm ET engine pass / 19:04Z). **⚠ BP $0 (DAY 31)** — real FLAT, BLOCKED, $20 preserved; reconciled → PASS. Owner must restore BP to •4713. REGIME: steady risk-on near highs — SPY 733.88 (+0.76%) / QQQ 659.82 (+1.36%). PAPER: FLAT, no new entry — RIOT +7.2% new HOD (wider-stop lesson vindicated; too extended to chase, O002), MARA +4.7% extended miner, SOFI/VALE quiet. Late-day, no fresh non-extended setup. Stand aside. PAPER lifetime: 88 closed 40W/48L net +5.09R, 0 open. Lifetime real 2W/6L −$0.52. Options/crypto/margin OFF. Next: 3pm ET engine pass; 4pm EOD. ⟶
+**Last updated:** 2026-11-30 (Mon, 3pm ET engine pass / 20:04Z). **⚠ BP $0 (DAY 31)** — real FLAT, BLOCKED, $20 preserved; reconciled → PASS. Owner must restore BP to •4713. REGIME: steady risk-on near highs — SPY 733.48 (+0.71%) / QQQ 659.05 (+1.24%); calm green day. PAPER: FLAT, no new entry (last hour O003; no clean affordable setup; miners extended). PAPER lifetime: 88 closed 40W/48L net +5.09R, 0 open. Lifetime real 2W/6L −$0.52. Options/crypto/margin OFF. Next: 4pm ET EOD pass (flat — day wrap). ⟶
 
 ---
 
