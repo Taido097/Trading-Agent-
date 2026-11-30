@@ -2797,3 +2797,23 @@ Prep routine fired but **US markets are CLOSED** for Thanksgiving — no session
 - MARA/RIOT/RIVN (−0.5%, slightly red), NCLH/CLF/AAL (wide spreads).
 
 **Read:** Mild-green, mixed, low-conviction open with no clear RS leader — and a notable ROTATION: last week's metals/commodity winners are pulling back today while nothing new has stepped up. On a day like this the base case is chop / a zero-trade day. The ~9:47 decision routine should demand a clean OR hold on a tight-spread name (VALE cleanest) and PASS readily if nothing confirms. Real stays PASS (BP $0 day 31); owner must restore BP (note: last week VALE BLOCKED_BP cost a +1.5R real winner).
+
+---
+
+## Mon 2026-11-30 — EOD WRAP (4pm ET)
+
+**Market:** Calm risk-on continuation; new-month/month-end. Opened mild-green, firmed through the day, closed near highs: **SPY 732.06 (+0.51%)**, **QQQ 658.00 (+1.08%)** — tech-led. Last week's drop fully recovered.
+
+**REAL ••••4713:** FLAT all day, **BP $0 (DAY 31)** → 0 trades, PASS every pass. $20 preserved; no overnight.
+
+**PAPER: 1 trade, −1.0R on the day.**
+- **P-0088 RIOT** long 18.38 (RS coil-continuation) → **−1.0R.** The lone affordable RS leader (crypto miner +4%); entered the coil, but the 15:30 bar flushed to 18.11, running the 18.19 stop — then RIOT RECOVERED and ran to a new HOD 18.93 (+7.2%). WHIPSAW: the 0.19 stop sat right under the obvious coil low on a volatile miner. Lesson (concrete): volatile names need a genuinely wider stop; a ~18.05 stop survives the flush and rides the +0.5R→ move. The thesis was right; stop placement + a coil-low entry on an already +6%-extended name (my own flagged risk) cost it. Honored the stop, no revenge re-entry, didn't chase the +7% extension (O002).
+- PASSed all else: affordable universe chopped/was quiet while big-cap tech carried the tape (gains out of reach on $20).
+
+**Scorecard:** 1 paper trade, 0W/1L, −1.0R. A disciplined-but-losing day: the one trade taken was the lowest-conviction setup of the recent stretch (coil-low on an extended volatile miner) and it's the one that lost — reinforcing that my stand-aside instinct on low-conviction/extended names was right, and that stops on volatile names must be wider.
+
+**Lifetime:** PAPER 88 closed 40W/48L net +5.09R, 0 open. Real 2W/6L −$0.52.
+
+**Lessons reinforced:** (1) WHIPSAW — on volatile/low-priced names (crypto miners) the stop must sit GENUINELY below the base, not just under the obvious coil low; a tight stop gets run then the name recovers (RIOT −1R then +7%). (2) Entering at a coil LOW on an already-extended (+6%) name is low-quality; prefer the break-and-hold of the HOD or a confirmed higher-low bounce. (3) When the tape's gains are in big-cap tech (out of the affordable universe), forcing a small-dollar name is where losses come from — standing aside is usually right.
+
+**Next:** TUE 2026-12-01 — normal full session; pre-market prep ~9:15 ET. Real stays PASS until BP > $0 (owner must restore).
