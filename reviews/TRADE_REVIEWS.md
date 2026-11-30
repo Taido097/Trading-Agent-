@@ -2665,3 +2665,10 @@ Market close: SPY +4.73%, QQQ +6.97% — massive oversold relief bounce after la
 - **P-2026-0088 RIOT: STOPPED −1.0R.** Entry 18.38, stop 18.19; 15:30 bar flushed to 18.11 (stop-run) then RECOVERED to 18.44. MFE +0.68R only. WHIPSAW: 0.19 stop sat right under the obvious coil low (~18.20) on a volatile crypto miner — needed a genuinely wider stop. Confirms my own entry flag: a coil-low entry on an extended +6% name was the lowest-quality setup of this stretch, and it's the one that lost. No execution/discipline error (stop honored), but setup selection + stop placement is the lesson.
 - **No re-entry** — just whipsawed; same ambiguous coil; won't revenge-trade. If RIOT breaks+holds 18.63 cleanly the engine can take it.
 - Tally: lifetime 88 closed 40W/48L +5.09R; 0 open.
+
+### Mon 2026-11-30 — 12pm ET engine pass (17:04Z)
+- **REAL ••••4713:** FLAT, BP $0 (day 31) → PASS.
+- **Regime:** steady mild green — SPY 731.70 (+0.46%), QQQ 657.12 (+0.94%).
+- **RIOT post-mortem (0088 stopped −1R at 11am):** after the 18.11 whipsaw-flush it recovered and broke 18.63 → ran to 18.725 (~16:20, just shy of 18.80 target) then faded to 18.37 (chopping now). CONFIRMS whipsaw lesson concretely: a wider stop (~18.05) survives the flush and rides to near-target; the loss was stop placement, not thesis. No re-entry (move's done, rolling over; took my shot, no revenge).
+- **No new entry** — VALE/RIG flat, affordable universe quiet on a mild-green chop; big-cap tech leads.
+- Tally: lifetime 88 closed 40W/48L +5.09R; 0 open.
