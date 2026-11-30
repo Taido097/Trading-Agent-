@@ -2678,3 +2678,9 @@ Market close: SPY +4.73%, QQQ +6.97% — massive oversold relief bounce after la
 - **Regime:** risk-on strengthening — SPY 733.95 (+0.77%), QQQ 660.03 (+1.39%), new highs, tech-led.
 - **PAPER: FLAT, no new entry.** RIOT (+4.4%) chopping (move done); MARA (+3.8%) pushing but low-priced crypto miner = same volatile cohort that whipsawed RIOT this morning — won't force it without clear structure + wide stop; VALE/RIG quiet; SOFI (+1%) no clean setup. Gains carried by big-cap tech (not affordable universe). Stand aside — no high-quality higher-low continuation; discipline after the RIOT whipsaw.
 - Tally: lifetime 88 closed 40W/48L +5.09R; 0 open.
+
+### Mon 2026-11-30 — 2pm ET engine pass (19:04Z)
+- **REAL ••••4713:** FLAT, BP $0 (day 31) → PASS.
+- **Regime:** steady risk-on near highs — SPY 733.88 (+0.76%), QQQ 659.82 (+1.36%).
+- **PAPER: FLAT, no new entry.** RIOT ripped to 18.93 (+7.2%, new HOD) — vindicates the wider-stop lesson (a held runner would be well green) but chasing +7.2% now = O002, no. MARA +4.7% (extended low-priced miner). SOFI/VALE quiet. No fresh non-extended setup; 2pm/late-day. Stand aside.
+- Tally: lifetime 88 closed 40W/48L +5.09R; 0 open.
