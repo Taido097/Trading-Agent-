@@ -2711,3 +2711,10 @@ Market close: SPY +4.73%, QQQ +6.97% — massive oversold relief bounce after la
 - **P-2026-0089 SOFI: OPEN, working.** Held the 13.70 breakout pivot through midday fade (higher-lows), resumed to new HOD 13.99 = +0.69R unreal, approaching +1R (14.05). Breakout clean; stop 13.63, tgt 14.26. No +1R tag yet → no BE move.
 - **No new entries** (SOFI working; one position).
 - Tally: lifetime 88 closed 40W/48L +5.09R; 1 open (SOFI 0089, +0.69R unreal).
+
+### Tue 2026-12-01 — 1pm ET engine pass (17:04Z)
+- **REAL ••••4713:** FLAT, BP $0 (day 32) → PASS. BLOCKED_BP costing again: SOFI (qualifying setup) tagged +1R.
+- **Regime:** risk-on near highs — SPY 738.41 (+0.75%), QQQ 666.92 (+1.33%).
+- **P-2026-0089 SOFI: +1R TAG → PARTIAL TAKEN.** Coiled 13.91–13.99 then pushed to 14.06 HOD, tagged +1R (14.05). Booked half 95sh @ 14.05 = +0.5R (~$19.95); runner 95sh stop→BE 13.84 (orig 13.63), trailing, tgt 14.26. Risk-free. Clean ORB breakout-hold on the fintech RS leader working — the quality setup (vs yesterday's miner whipsaw) paying off.
+- **No new entries.**
+- Tally: lifetime 88 closed 40W/48L +5.09R; 1 open (SOFI runner, +0.5R locked).
