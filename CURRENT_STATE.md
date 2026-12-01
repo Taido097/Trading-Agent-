@@ -5,7 +5,7 @@
 > intent and status; it is NOT the brokerage record (that comes from
 > reconciliation).
 
-**Last updated:** 2026-12-01 (Tue, pre-market prep ~9:17 ET / 14:17Z). **⚠ BP $0 (DAY 32)** — real FLAT, BLOCKED, $20 preserved; reconciled (0 pos / 0 orders). Owner must restore BP to •4713. REGIME: mild gap-up / risk-on continuation — SPY 734.81 (+0.26%) / QQQ 660.57 (+0.37%); Dec 1 grind. EVENT: ISM PMI ~10am ET; NFP Fri. Watchlist (broad risk-on; crypto/energy/metals/fintech bid): SOFI (+1.7%, tightest spread, cleanest TOP), HL (+1.8% silver), VALE (+0.6% metals), RIG (+3.7% energy, low-priced=wider stop), MARA (+5% crypto, low-priced=wider stop). Rejected RIOT/KGC (now >$19). After RIOT whipsaw: wider stops on low-priced miners. PAPER lifetime: 88 closed 40W/48L net +5.09R, 0 open. Lifetime real 2W/6L −$0.52. Decision routine ~9:47 ET (OR hold/reclaim, not spike); real stays PASS. Options/crypto/margin OFF. ⟶
+**Last updated:** 2026-12-01 (Tue, open-range decision ~9:48 ET / 14:48Z). **⚠ BP $0 (DAY 32)** — real FLAT, BLOCKED, $20 preserved; reconciled → SOFI cleared §9 gate but BP $0 blocked → BLOCKED_BP. Owner must restore BP to •4713. REGIME: firm risk-on — SPY 736.59 (+0.50%) / QQQ 662.97 (+0.73%). PAPER: opened P-0089 SOFI long 13.84 (clean ORB breakout-hold above 13.70; fintech RS leader +2.6%; tightest spread; stop 13.63 roomy, tgt 14.26 2:1). PASSed MARA (+8.7% too-hot miner), RIG (spike-fade), HL/VALE (no break). PAPER lifetime: 88 closed 40W/48L net +5.09R; 1 OPEN (0089 SOFI). Lifetime real 2W/6L −$0.52. Options/crypto/margin OFF. Next: 10am ET engine pass (manage SOFI; watch ~10am ISM). ⟶
 
 ---
 

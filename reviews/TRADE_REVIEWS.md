@@ -2690,3 +2690,10 @@ Market close: SPY +4.73%, QQQ +6.97% — massive oversold relief bounce after la
 - **Regime:** steady risk-on near highs — SPY 733.48 (+0.71%), QQQ 659.05 (+1.24%); calm green day.
 - **PAPER: FLAT, no new entry** — last hour (O003), no clean affordable setup, day's movers (miners) extended. Stand aside into the close.
 - Tally: lifetime 88 closed 40W/48L +5.09R; 0 open.
+
+### Tue 2026-12-01 — open-range decision (~9:48 ET / 14:48Z)
+- **REAL ••••4713:** FLAT, BP $0 (day 32). SOFI CLEARED the §9 gate (clean ORB-hold, tight spread 0.07%, affordable, supportive risk-on) but BP $0 BLOCKED it → logged BLOCKED_BP. (Cleaner than yesterday's RIOT — meets the real bar.)
+- **Regime:** firm risk-on — SPY 736.59 (+0.50%), QQQ 662.97 (+0.73%).
+- **PAPER opened P-2026-0089 SOFI** long 13.84 (ORB breakout-hold) — stop 13.63 (below breakout base, roomy per whipsaw lesson), target 14.26 (2:1), 190sh. Broke OR high 13.70 on volume, holding HOD; fintech RS leader +2.6%; tightest spread; higher-priced (no whipsaw risk unlike yesterday's miner).
+- **PASSed:** MARA (+8.7% too hot, low-priced miner — spike/whipsaw), RIG (spike then faded), HL/VALE (no breakout).
+- Tally: lifetime 88 closed 40W/48L +5.09R; 1 open (SOFI 0089).
