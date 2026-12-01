@@ -2817,3 +2817,27 @@ Prep routine fired but **US markets are CLOSED** for Thanksgiving — no session
 **Lessons reinforced:** (1) WHIPSAW — on volatile/low-priced names (crypto miners) the stop must sit GENUINELY below the base, not just under the obvious coil low; a tight stop gets run then the name recovers (RIOT −1R then +7%). (2) Entering at a coil LOW on an already-extended (+6%) name is low-quality; prefer the break-and-hold of the HOD or a confirmed higher-low bounce. (3) When the tape's gains are in big-cap tech (out of the affordable universe), forcing a small-dollar name is where losses come from — standing aside is usually right.
 
 **Next:** TUE 2026-12-01 — normal full session; pre-market prep ~9:15 ET. Real stays PASS until BP > $0 (owner must restore).
+
+---
+
+## Tue 2026-12-01 — PRE-MARKET PREP (~9:17 ET / 14:17Z)
+
+**Reconciliation ••••4713:** FLAT — 0 positions, 0 open orders, BP **$0 (DAY 32)**. Internal state matches broker. Real BLOCKED; $20 preserved.
+
+**Regime:** mild GAP UP / risk-on continuation. SPY 734.81 (+0.26% vs 732.92); QQQ 660.57 (+0.37% vs 658.15). Dec 1, grind higher continues. Benchmark push ≈ +0.3%.
+
+**Event risk:** ISM Manufacturing PMI likely ~10am ET today (mid-morning volatility risk); JOLTS possible; NFP jobs Fri Dec 5. Options/crypto/margin OFF.
+
+**WIDE SCREEN — watchlist (pre-mkt % vs Mon close; RS vs SPY +0.26% / QQQ +0.37%):**
+- **SOFI** 13.71 (+1.7%) — fintech leader; TIGHTEST spread (0.07%); affordable. Cleanest/top quality.
+- **HL** 12.50 (+1.8%) — silver; affordable; spread 0.8%.
+- **VALE** 10.39 (+0.6%) — metals; tight spread (0.1%); affordable.
+- **RIG** 5.27 (+3.7%) — energy; tight spread (0.19%) but LOW-PRICED → wider stop required (cf RIOT whipsaw).
+- **MARA** 6.06 (+5.0%) — crypto miner; strongest %; tight spread but LOW-PRICED/volatile → wider stop required (yesterday's RIOT lesson).
+- (watch) CLF/BTG/NCLH (RS+ but wide spreads).
+
+**Rejected / excluded:**
+- RIOT (+3.4%) and KGC (+1.65%) — now ABOVE ~$19 affordability (RIOT 19.47, KGC 19.77) + wide spreads.
+- CHPT (garbage spread 9.00/9.87), F/RIVN/AAL/HBAN (~flat, no RS edge).
+
+**Read:** Broad risk-on continuation — crypto miners (MARA/RIOT), energy (RIG), silver/metals (HL/VALE), and fintech (SOFI) all bid. After yesterday's RIOT whipsaw (tight stop on a low-priced miner run then recovered), the discipline today: prefer the tighter-spread/higher-priced leaders (SOFI cleanest) and, if taking a low-priced miner (MARA/RIG), use a GENUINELY wider stop. The ~9:47 decision routine requires a real OR hold/reclaim (not a spike). Watch the ~10am ISM. Real stays PASS (BP $0 day 32); owner must restore BP.

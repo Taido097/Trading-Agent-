@@ -5,7 +5,7 @@
 > intent and status; it is NOT the brokerage record (that comes from
 > reconciliation).
 
-**Last updated:** 2026-11-30 (Mon, EOD wrap 4pm ET / 21:04Z). **⚠ BP $0 (DAY 31)** — real FLAT all day, BLOCKED, $20 preserved; 0 trades (PASS every pass). Owner must restore BP to •4713. Market: calm risk-on, closed near highs — SPY 732.06 (+0.51%) / QQQ 658.00 (+1.08%), tech-led. PAPER today: 1 trade, RIOT −1.0R (coil-continuation; 18.19 stop run by 15:30 flush to 18.11 then RIOT recovered to 18.93/+7.2% = WHIPSAW — volatile miners need a wider stop; thesis right, stop/entry wrong). PASSed all else (big-cap tech carried; affordable universe chop). 0 open. PAPER lifetime: 88 closed 40W/48L net +5.09R, 0 open. Lifetime real 2W/6L −$0.52. Options/crypto/margin OFF. Next: TUE 12/1 normal session; prep ~9:15 ET. Real PASS until BP>0. ⟶
+**Last updated:** 2026-12-01 (Tue, pre-market prep ~9:17 ET / 14:17Z). **⚠ BP $0 (DAY 32)** — real FLAT, BLOCKED, $20 preserved; reconciled (0 pos / 0 orders). Owner must restore BP to •4713. REGIME: mild gap-up / risk-on continuation — SPY 734.81 (+0.26%) / QQQ 660.57 (+0.37%); Dec 1 grind. EVENT: ISM PMI ~10am ET; NFP Fri. Watchlist (broad risk-on; crypto/energy/metals/fintech bid): SOFI (+1.7%, tightest spread, cleanest TOP), HL (+1.8% silver), VALE (+0.6% metals), RIG (+3.7% energy, low-priced=wider stop), MARA (+5% crypto, low-priced=wider stop). Rejected RIOT/KGC (now >$19). After RIOT whipsaw: wider stops on low-priced miners. PAPER lifetime: 88 closed 40W/48L net +5.09R, 0 open. Lifetime real 2W/6L −$0.52. Decision routine ~9:47 ET (OR hold/reclaim, not spike); real stays PASS. Options/crypto/margin OFF. ⟶
 
 ---
 
