@@ -2728,3 +2728,10 @@ PAPER — SOFI P-0089 runner management (95sh, entry 13.84, stop BE 13.84, targe
   - Decision: LEAVE OPEN. Runner risk-free (stop = BE), +0.71R unrealized, +0.5R already locked. Breakout structure intact, holding above 14.00 pivot most of the session. No reason to touch it — let it work toward 14.26 or the EOD flatten.
 No new entries: SOFI already carrying the day's risk; no fresh affordable setup with a clean 2:1 appeared. Quality > forced volume.
 Running tally: 88 closed 40W/48L +5.09R; 1 open (SOFI runner, +0.5R locked + ~+0.71R unreal). Real 2W/6L −$0.52, FLAT.
+
+### Tue 2026-12-01 — 3pm ET engine pass (15:04 ET / 19:04Z)
+REAL ••••4713: FLAT, BP $0.00, no open orders — DAY 32. STEP A = PASS.
+Regime: risk-on, even firmer. SPY 739.63 (+0.91%), QQQ 669.29 (+1.69%). Buyers in control into the close.
+PAPER — SOFI P-0089 runner (95sh, stop BE 13.84, tgt 14.26): chopped 13.955–14.03 over the last hour, now 14.005. BE untouched (low 13.955), target untouched. MFE stays +1.19R (no new high). LEAVE OPEN — risk-free, +0.79R unreal; one hour to the EOD flatten. Breakout holding the 14.00 shelf but momentum has gone sideways — if it doesn't push to 14.26 it gets flattened at the 4pm mark.
+No new entries: O003 late-day caution + SOFI already carrying risk; nothing clean/affordable with a fresh 2:1 this late.
+Running tally: 88 closed 40W/48L +5.09R; 1 open (SOFI runner, +0.5R locked + ~+0.79R unreal). Real 2W/6L −$0.52, FLAT.

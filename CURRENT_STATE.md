@@ -5,7 +5,7 @@
 > intent and status; it is NOT the brokerage record (that comes from
 > reconciliation).
 
-**Last updated:** 2026-12-01 (Tue, 2pm ET engine pass / 18:04Z). **⚠ BP $0 (DAY 32)** — real FLAT, BLOCKED, $20 preserved; reconciled (BP $0.00, no open orders) → PASS. Owner must restore BP to •4713. REGIME: risk-on holding near highs — SPY 738.58 (+0.77%) / QQQ 667.40 (+1.40%). PAPER: P-0089 SOFI runner (95sh, stop BE 13.84, tgt 14.26) — printed new HOD 14.09 (MFE +1.19R) then eased to 13.99; BE & target both untagged → LEFT OPEN, risk-free, +0.71R unreal (+0.5R locked). No new entries (quality > forced volume). PAPER lifetime: 88 closed 40W/48L net +5.09R; 1 OPEN (0089 runner). Lifetime real 2W/6L −$0.52. Options/crypto/margin OFF. Next: 3pm ET engine pass. ⟶
+**Last updated:** 2026-12-01 (Tue, 3pm ET engine pass / 19:04Z). **⚠ BP $0 (DAY 32)** — real FLAT, BLOCKED, $20 preserved; reconciled (BP $0.00, no open orders) → PASS. Owner must restore BP to •4713. REGIME: risk-on, firmer into the close — SPY 739.63 (+0.91%) / QQQ 669.29 (+1.69%). PAPER: P-0089 SOFI runner (95sh, stop BE 13.84, tgt 14.26) — chopped 13.96–14.03 last hr, now 14.005; BE & target untouched, MFE stays +1.19R → LEFT OPEN, risk-free, +0.79R unreal (+0.5R locked); 1hr to EOD flatten. No new entries (O003 late-day + SOFI carries risk). PAPER lifetime: 88 closed 40W/48L net +5.09R; 1 OPEN (0089 runner). Lifetime real 2W/6L −$0.52. Options/crypto/margin OFF. Next: 4pm ET EOD flatten + day wrap. ⟶
 
 ---
 
