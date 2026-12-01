@@ -5,7 +5,7 @@
 > intent and status; it is NOT the brokerage record (that comes from
 > reconciliation).
 
-**Last updated:** 2026-12-01 (Tue, 11am ET engine pass / 15:05Z). **⚠ BP $0 (DAY 32)** — real FLAT, BLOCKED, $20 preserved; reconciled → PASS (SOFI BLOCKED_BP ongoing). Owner must restore BP to •4713. REGIME: steady risk-on — SPY 736.33 (+0.47%) / QQQ 663.26 (+0.78%). PAPER: P-0089 SOFI OPEN, held — pushed to 13.95 (MFE +0.52R, stalled under 14.00) then faded to 13.77 (just below entry 13.84 but above 13.70 breakout pivot + stop 13.63); breakout intact, no +1R tag yet. Stop 13.63 / tgt 14.26. No new entries. PAPER lifetime: 88 closed 40W/48L net +5.09R; 1 OPEN (0089 SOFI). Lifetime real 2W/6L −$0.52. Options/crypto/margin OFF. Next: 12pm ET engine pass. ⟶
+**Last updated:** 2026-12-01 (Tue, 12pm ET engine pass / 16:05Z). **⚠ BP $0 (DAY 32)** — real FLAT, BLOCKED, $20 preserved; reconciled → PASS (SOFI BLOCKED_BP ongoing). Owner must restore BP to •4713. REGIME: risk-on strengthening — SPY 738.27 (+0.73%) / QQQ 666.86 (+1.32%), new highs. PAPER: P-0089 SOFI OPEN & working — held 13.70 breakout pivot through midday fade, resumed to new HOD 13.99 = +0.69R unreal, nearing +1R (14.05); stop 13.63 / tgt 14.26, no BE move yet. No new entries. PAPER lifetime: 88 closed 40W/48L net +5.09R; 1 OPEN (0089 SOFI, +0.69R unreal). Lifetime real 2W/6L −$0.52. Options/crypto/margin OFF. Next: 1pm ET engine pass. ⟶
 
 ---
 
