@@ -2718,3 +2718,13 @@ Market close: SPY +4.73%, QQQ +6.97% — massive oversold relief bounce after la
 - **P-2026-0089 SOFI: +1R TAG → PARTIAL TAKEN.** Coiled 13.91–13.99 then pushed to 14.06 HOD, tagged +1R (14.05). Booked half 95sh @ 14.05 = +0.5R (~$19.95); runner 95sh stop→BE 13.84 (orig 13.63), trailing, tgt 14.26. Risk-free. Clean ORB breakout-hold on the fintech RS leader working — the quality setup (vs yesterday's miner whipsaw) paying off.
 - **No new entries.**
 - Tally: lifetime 88 closed 40W/48L +5.09R; 1 open (SOFI runner, +0.5R locked).
+
+### Tue 2026-12-01 — 2pm ET engine pass (14:04 ET fired 18:04Z)
+REAL ••••4713: FLAT, BP $0.00, no open orders — DAY 32 of the BP block. STEP A = PASS (cannot act until owner restores buying power).
+Regime: risk-on holding near highs. SPY 738.58 (+0.77%), QQQ 667.40 (+1.40%). No deterioration; buyers still in control.
+PAPER — SOFI P-0089 runner management (95sh, entry 13.84, stop BE 13.84, target 14.26 = +2R):
+  - Bars since 1pm: HOD printed 14.09 (17:30Z bar) → new MFE +1.19R (updated from 1.05). Then eased back; current 13.99.
+  - Low since booking half = 13.98 → BE 13.84 NOT tagged. Target 14.26 NOT tagged.
+  - Decision: LEAVE OPEN. Runner risk-free (stop = BE), +0.71R unrealized, +0.5R already locked. Breakout structure intact, holding above 14.00 pivot most of the session. No reason to touch it — let it work toward 14.26 or the EOD flatten.
+No new entries: SOFI already carrying the day's risk; no fresh affordable setup with a clean 2:1 appeared. Quality > forced volume.
+Running tally: 88 closed 40W/48L +5.09R; 1 open (SOFI runner, +0.5R locked + ~+0.71R unreal). Real 2W/6L −$0.52, FLAT.
