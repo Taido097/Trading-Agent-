@@ -2735,3 +2735,11 @@ Regime: risk-on, even firmer. SPY 739.63 (+0.91%), QQQ 669.29 (+1.69%). Buyers i
 PAPER — SOFI P-0089 runner (95sh, stop BE 13.84, tgt 14.26): chopped 13.955–14.03 over the last hour, now 14.005. BE untouched (low 13.955), target untouched. MFE stays +1.19R (no new high). LEAVE OPEN — risk-free, +0.79R unreal; one hour to the EOD flatten. Breakout holding the 14.00 shelf but momentum has gone sideways — if it doesn't push to 14.26 it gets flattened at the 4pm mark.
 No new entries: O003 late-day caution + SOFI already carrying risk; nothing clean/affordable with a fresh 2:1 this late.
 Running tally: 88 closed 40W/48L +5.09R; 1 open (SOFI runner, +0.5R locked + ~+0.79R unreal). Real 2W/6L −$0.52, FLAT.
+
+### Tue 2026-12-01 — 3pm ET engine pass (20:04Z)   [TIMING CORRECTION]
+TIMING NOTE: December = EST (DST ended Nov 1). Market 14:30–21:00Z = 9:30am–4pm ET. Cron 0 15-21 UTC fires hourly; next_run 21:03Z IS the post-close EOD-flatten pass. Today's earlier engine commits were labeled with EDT clock (+1h too high): 17:04Z=12pm, 18:04Z=1pm, 19:04Z=2pm, 20:04Z=3pm (this one), 21:04Z=4pm/close. No real trades affected — all flatten/stop logic keys off UTC + the official close, not the ET label. Labeling corrected from here.
+REAL ••••4713: FLAT, BP $0.00, no open orders — DAY 32. STEP A = PASS.
+Regime: risk-on holding (SPY 739.28 +0.87%, QQQ 669.95 +1.79%) — index tape strong, but SOFI itself rolling over late (stock-specific RS fade).
+PAPER — SOFI P-0089 runner (95sh, stop BE 13.84, tgt 14.26): faded from 14.09 HOD to 13.96 over the last hour; low 13.94 (BE untouched), target untouched. MFE stays +1.19R. LEAVE OPEN — risk-free, now only +0.57R unreal (was +0.79R; clearly weakening). NOT flattening — true EOD pass is 21:04Z (post-close); will flatten at the official close mark then.
+No new entries: 3pm, late-day (O003), SOFI carrying risk; nothing clean/affordable.
+Running tally unchanged: 88 closed 40W/48L +5.09R; 1 open (SOFI runner, +0.5R locked). Real 2W/6L −$0.52, FLAT.
