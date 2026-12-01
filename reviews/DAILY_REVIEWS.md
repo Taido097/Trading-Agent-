@@ -2841,3 +2841,23 @@ Prep routine fired but **US markets are CLOSED** for Thanksgiving — no session
 - CHPT (garbage spread 9.00/9.87), F/RIVN/AAL/HBAN (~flat, no RS edge).
 
 **Read:** Broad risk-on continuation — crypto miners (MARA/RIOT), energy (RIG), silver/metals (HL/VALE), and fintech (SOFI) all bid. After yesterday's RIOT whipsaw (tight stop on a low-priced miner run then recovered), the discipline today: prefer the tighter-spread/higher-priced leaders (SOFI cleanest) and, if taking a low-priced miner (MARA/RIG), use a GENUINELY wider stop. The ~9:47 decision routine requires a real OR hold/reclaim (not a spike). Watch the ~10am ISM. Real stays PASS (BP $0 day 32); owner must restore BP.
+
+---
+
+## EOD WRAP — Tuesday 2026-12-01 (EST)
+
+**Tape:** Risk-on all day. SPY 739.13 (+0.85%), QQQ 670.01 (+1.80%) — Nasdaq-led melt-up, closed near highs. Clean, orderly trend day.
+
+**REAL ••••4713:** FLAT all day. BP $0.00 — **DAY 32** of the buying-power block. Zero real trades (STEP A = PASS every pass). $20 preserved intact. ⚠ The block is still costing real setups: SOFI was a clean, affordable ($13.84) ORB break-and-hold that tagged +1R — exactly the kind of trade the real account is meant to take. BLOCKED_BP again. **Owner must restore buying power to •4713** to resume real trading.
+
+**PAPER (learning):** 1 trade.
+- **P-0089 SOFI** — ORB break-and-hold (13.70 break, fintech RS leader +2.6% early). Entry 13.84 → tagged +1R @14.05 → booked half (+0.5R), runner to BE. SOFI then faded all afternoon off the 14.09 HOD; runner BE-stopped @13.84 at 3:50pm. **Blended +0.5R ($19.95). WIN.**
+- No other entries: the day offered one clean affordable setup; SOFI carried the risk. Didn't force volume (O003 late-day caution held in the afternoon). Quality > quantity.
+
+**Lesson reinforced:** Partial-at-+1R + move-to-BE is the whole game on a runner that fails to extend. SOFI gave back its entire +1.19R MFE, and it cost nothing — booked half + risk-free runner = guaranteed green. Contrast with a naive "hold for 2:1 or bust" which would've round-tripped to breakeven on the full position.
+
+**Tally:**
+- PAPER lifetime: **89 closed, 41W/48L, net +5.59R** (+0.50R today). 0 open.
+- REAL lifetime: 2W/6L, −$0.52. FLAT.
+
+**Next:** Wed 2026-12-02 — pre-market prep (~14:15Z), open-range decision (~14:47Z), then the 15:00–21:00Z engine. Real stays PASS until BP > $0.

@@ -2743,3 +2743,12 @@ Regime: risk-on holding (SPY 739.28 +0.87%, QQQ 669.95 +1.79%) — index tape st
 PAPER — SOFI P-0089 runner (95sh, stop BE 13.84, tgt 14.26): faded from 14.09 HOD to 13.96 over the last hour; low 13.94 (BE untouched), target untouched. MFE stays +1.19R. LEAVE OPEN — risk-free, now only +0.57R unreal (was +0.79R; clearly weakening). NOT flattening — true EOD pass is 21:04Z (post-close); will flatten at the official close mark then.
 No new entries: 3pm, late-day (O003), SOFI carrying risk; nothing clean/affordable.
 Running tally unchanged: 88 closed 40W/48L +5.09R; 1 open (SOFI runner, +0.5R locked). Real 2W/6L −$0.52, FLAT.
+
+### Tue 2026-12-01 — 4pm ET EOD flatten (21:04Z, post-close)
+REAL ••••4713: FLAT, BP $0.00, no open orders — DAY 32. Zero real trades today. STEP A = PASS (all day). $20 preserved.
+SOFI official close 13.835 (SPY +0.85%, QQQ +1.80% — strong index day).
+PAPER — P-0089 SOFI CLOSED at +0.5R:
+  - Half (95sh) booked +1R @14.05 earlier. Runner (95sh) raised to BE 13.84.
+  - Final hour: SOFI faded from the 14.09 HOD steadily; 20:50Z bar low 13.83 traded THROUGH the BE stop → runner exited 13.84 = 0R. Blended = +0.5R ($19.95).
+  - Verdict: textbook partial-at-+1R saved the trade. The runner gave the whole +1.19R MFE back, but because we'd already booked half AND moved to BE, the give-back cost nothing — exited risk-free with +0.5R locked. This is exactly what the partial rule is for. A WIN.
+  - Could a tighter trail have captured more? MFE was 14.09 (+1.19R); a trail at ~14.02 would've locked ~+0.85R blended. Noting it, but BE-trail on a $14 name with 0.21 risk is defensible — chop around 14.00 would've whipsawed a tight trail out early anyway. No rule change.
