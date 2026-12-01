@@ -5,7 +5,7 @@
 > intent and status; it is NOT the brokerage record (that comes from
 > reconciliation).
 
-**Last updated:** 2026-12-01 (Tue, open-range decision ~9:48 ET / 14:48Z). **⚠ BP $0 (DAY 32)** — real FLAT, BLOCKED, $20 preserved; reconciled → SOFI cleared §9 gate but BP $0 blocked → BLOCKED_BP. Owner must restore BP to •4713. REGIME: firm risk-on — SPY 736.59 (+0.50%) / QQQ 662.97 (+0.73%). PAPER: opened P-0089 SOFI long 13.84 (clean ORB breakout-hold above 13.70; fintech RS leader +2.6%; tightest spread; stop 13.63 roomy, tgt 14.26 2:1). PASSed MARA (+8.7% too-hot miner), RIG (spike-fade), HL/VALE (no break). PAPER lifetime: 88 closed 40W/48L net +5.09R; 1 OPEN (0089 SOFI). Lifetime real 2W/6L −$0.52. Options/crypto/margin OFF. Next: 10am ET engine pass (manage SOFI; watch ~10am ISM). ⟶
+**Last updated:** 2026-12-01 (Tue, 11am ET engine pass / 15:05Z). **⚠ BP $0 (DAY 32)** — real FLAT, BLOCKED, $20 preserved; reconciled → PASS (SOFI BLOCKED_BP ongoing). Owner must restore BP to •4713. REGIME: steady risk-on — SPY 736.33 (+0.47%) / QQQ 663.26 (+0.78%). PAPER: P-0089 SOFI OPEN, held — pushed to 13.95 (MFE +0.52R, stalled under 14.00) then faded to 13.77 (just below entry 13.84 but above 13.70 breakout pivot + stop 13.63); breakout intact, no +1R tag yet. Stop 13.63 / tgt 14.26. No new entries. PAPER lifetime: 88 closed 40W/48L net +5.09R; 1 OPEN (0089 SOFI). Lifetime real 2W/6L −$0.52. Options/crypto/margin OFF. Next: 12pm ET engine pass. ⟶
 
 ---
 
