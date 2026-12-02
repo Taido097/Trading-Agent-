@@ -2861,3 +2861,27 @@ Prep routine fired but **US markets are CLOSED** for Thanksgiving — no session
 - REAL lifetime: 2W/6L, −$0.52. FLAT.
 
 **Next:** Wed 2026-12-02 — pre-market prep (~14:15Z), open-range decision (~14:47Z), then the 15:00–21:00Z engine. Real stays PASS until BP > $0.
+
+---
+
+## PRE-MARKET PREP — Wednesday 2026-12-02 (EST, ~9:16 ET / 14:16Z)
+
+**Reconcile ••••4713:** FLAT. Portfolio total $0, BP **$0.00**, no positions, no open orders — matches internal state. **DAY 33** of the buying-power block. Real = PASS until BP > $0 (owner must restore funds).
+
+**Regime (pre-market, last_non_reg vs 12/01 close):**
+- SPY 739.53 (+0.06%, flat) · QQQ 666.83 (−0.47%, red).
+- Divergence after yesterday's +1.80% QQQ melt-up: tech/Nasdaq giving back, broad market flat.
+- **Rotation theme: safe-haven metals/miners bid, tech + crypto-miners offered.** HL +3.0%, KGC +2.2%, BTG +1.3%, VALE +1.0% GREEN; MARA −2.5%, RIOT −1.6%, RIVN −0.9%, SOFI −0.5% RED. Same inverse-strength/metals rotation that produced the VALE +1.5R winner on 11/25.
+- Posture: FLAT/mixed tape → tighten criteria, favor genuine RS leaders holding a HOD / clean coil over broad breakouts; momentum mean-reverts on days like this.
+
+**Event risk:** No first-tier catalyst confirmed for today. It is payrolls week (NFP typically Fri Dec 4; ADP-type data can land midweek) and FOMC is ~Dec 15–16. Treat as normal caution; no known 8:30/10:00 ET bomb identified. (Not fabricating a specific print — flagged as "verify if a release hits.")
+
+**Screened watchlist (hard screen = ≤~$19 affordable + liquid + spread ≲0.5% + not too cheap; ranked by RS vs SPY/QQQ):**
+1. **VALE** — $10.28, +1.05%, spread 0.29% (tight), liquid. **Top pick.** Metals safe-haven leader; clean + affordable; RS+ vs flat SPY / red QQQ. Exactly the 11/25 archetype.
+2. **HL** — $12.88, +3.0% (strongest mover), silver-miner safe-haven. BUT pre-market spread ~2.4% (thin) → MUST confirm it tightens to ≲0.5% at the open before it's tradeable.
+3. **F** — $12.37, +0.41%, spread 0.24% (tight), liquid. Green vs red QQQ; mild RS; cleanest non-miner.
+4. **HBAN** — $14.85, +1.0%, spread ~0.8% (watch), financials green.
+
+**Screened OUT:** KGC/RIOT/NCLH/CCL/KEY/RF (price > ~$19 budget or borderline) · BTG/MARA/SNAP (too low-priced / stop < spread) · CHPT (pre-market spread ~12%, illiquid) · CLF (spread ~3%) · SOFI/RIVN/AAL (red, no RS).
+
+**Decision routine (~14:47Z) will focus on:** VALE (primary), HL (only if spread tightens), F (backup). NOTE: real stays PASS regardless (BP $0) — these drive the PAPER book; real only acts if BP is restored. No trade in this step.
