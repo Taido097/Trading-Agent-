@@ -2885,3 +2885,26 @@ Prep routine fired but **US markets are CLOSED** for Thanksgiving — no session
 **Screened OUT:** KGC/RIOT/NCLH/CCL/KEY/RF (price > ~$19 budget or borderline) · BTG/MARA/SNAP (too low-priced / stop < spread) · CHPT (pre-market spread ~12%, illiquid) · CLF (spread ~3%) · SOFI/RIVN/AAL (red, no RS).
 
 **Decision routine (~14:47Z) will focus on:** VALE (primary), HL (only if spread tightens), F (backup). NOTE: real stays PASS regardless (BP $0) — these drive the PAPER book; real only acts if BP is restored. No trade in this step.
+
+---
+
+## EOD WRAP — Wednesday 2026-12-02 (EST)
+
+**Tape:** Mixed/soft, rotation day. SPY 738.82 (−0.03%, flat) · QQQ 666.24 (−0.56%, Nasdaq red for a second day). Safe-haven metals + financials led intraday while tech/crypto-miners lagged. No trend; chop.
+
+**REAL ••••4713:** FLAT all day. BP $0.00 — **DAY 33** of the buying-power block. **Zero real trades** (open-range PASS + every engine pass PASS). $20 preserved. Note: today was also a genuine low-opportunity tape — even with BP restored, the clean setups were thin and the metals leaders faded at the open. Owner must restore buying power to •4713 to resume real trading.
+
+**PAPER (learning):** 2 trades, both losses — a −1.54R day.
+- **P-0091 HBAN** ORB break-and-hold −1.0R: broke OR high, entered the hold, immediately rolled over through the base. Breakout failed on a flat tape.
+- **P-0090 VALE** ORB reclaim −0.54R: reclaimed OR high on higher-lows (valid, O002-clean), but never extended — dead-money 10.19–10.29 all day, flattened at the close.
+
+**Lessons:**
+1. **Flat/mixed tape punishes breakouts** — reinforced hard today. HBAN's fresh breakout failed outright; VALE's reclaim held structure but got no follow-through. On a day with SPY flat and QQQ red, momentum entries are low-expectancy.
+2. **Time-stop candidate:** a valid RS reclaim that doesn't progress toward target within ~90 min is dead money, not a hold-to-target. VALE bled −0.54R riding a 2:1 that was never coming. Logged as a candidate rule to watch (not adopted unilaterally).
+3. Loss discipline intact: both contained (−1.0R hard stop, −0.54R flatten). No revenge adds; stood aside the rest of the day. A −1.54R day inside the rules is a fine learning day.
+
+**Tally:**
+- PAPER lifetime: **91 closed, 41W/50L, net +4.05R** (−1.54R today). 0 open.
+- REAL lifetime: 2W/6L, −$0.52. FLAT.
+
+**Next:** Thu 2026-12-03 — pre-market prep (~14:15Z), open-range decision (~14:47Z), engine 15–21Z. Real stays PASS until BP > $0.

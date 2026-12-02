@@ -5,7 +5,7 @@
 > intent and status; it is NOT the brokerage record (that comes from
 > reconciliation).
 
-**Last updated:** 2026-12-02 (Wed, 3pm ET engine / 20:04Z, EST). **⚠ BP $0 (DAY 33)** — real FLAT, BLOCKED, $20 preserved; reconciled → PASS. Owner must restore BP to •4713. REGIME firming into close: SPY +0.20% / QQQ -0.16%. PAPER: P-0090 VALE still OPEN — drifted to low end of all-day range, now 10.22 (~-0.31R unreal); stop 10.13 / tgt 10.52 untouched (MFE +0.23R). No new entries (late-day). PAPER lifetime: 90 closed 41W/49L net +4.59R; 1 OPEN (VALE). Lifetime real 2W/6L −$0.52. Options/crypto/margin OFF. Next: 21:04Z post-close EOD flatten (book VALE at close) + day wrap. ⟶
+**Last updated:** 2026-12-02 (Wed, EOD wrap / 21:04Z post-close, EST). **⚠ BP $0 (DAY 33)** — real FLAT all day, BLOCKED, $20 preserved; 0 real trades (PASS every pass; also a genuine low-opportunity tape). Owner must restore BP to •4713. REGIME today: mixed/soft rotation — SPY -0.03% / QQQ -0.56% (Nasdaq red 2nd day); metals/financials led, tech lagged. PAPER: a -1.54R day — P-0091 HBAN -1.0R (OR breakout failed) + P-0090 VALE -0.54R (valid reclaim but dead-money, flattened at close). Lesson: flat/mixed tape punishes breakouts; time-stop candidate for non-trending reclaims. PAPER lifetime: 91 closed 41W/50L net +4.05R; 0 OPEN. Lifetime real 2W/6L −$0.52. Options/crypto/margin OFF. Next: Thu 12-03 prep 14:15Z / open-decision 14:47Z / engine 15-21Z. ⟶
 
 ---
 

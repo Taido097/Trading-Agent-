@@ -2794,3 +2794,8 @@ REAL ••••4713: FLAT, BP $0.00 — DAY 33. STEP A = PASS. Regime firming 
 PAPER — P-0090 VALE still OPEN: drifted to low end of the all-day range, now 10.22 (holding above 10.21 shelf). ~-0.31R unreal. Stop 10.13 / tgt 10.52 untouched (MFE +0.23R, MAE 0.46R). Leave OPEN — 21:04Z post-close pass is the EOD flatten.
 No new entries: late-day (O003), range-bound. Hold to flatten.
 Running tally: 90 closed 41W/49L +4.59R; 1 OPEN (VALE). Real 2W/6L -$0.52, FLAT.
+
+### Wed 2026-12-02 — 4pm ET EOD flatten (21:04Z post-close)
+REAL ••••4713: FLAT all day, BP $0.00, 0 real trades — DAY 33. STEP A = PASS. $20 preserved.
+PAPER — P-0090 VALE flattened at official close 10.19 = -0.54R (-$21.49). Never tagged tgt 10.52 or stop 10.13; dead-money 10.19-10.29 range all day. Valid reclaim, zero follow-through.
+LESSON: a valid-but-non-trending RS reclaim on a mixed tape is a TIME-STOP candidate, not a hold-to-target. VALE held its RS (green vs flat/red tape) but never got follow-through buyers; letting it ride all day for a 2:1 that was never coming just bled -0.54R. Consider: if an RS reclaim hasn't made meaningful progress toward target within ~90 min, cut it or tighten. (Noting as a candidate rule; not adopting unilaterally yet.)
