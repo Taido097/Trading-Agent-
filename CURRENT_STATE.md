@@ -5,7 +5,7 @@
 > intent and status; it is NOT the brokerage record (that comes from
 > reconciliation).
 
-**Last updated:** 2026-12-01 (Tue, EOD wrap / 21:04Z post-close, EST). **⚠ BP $0 (DAY 32)** — real FLAT all day, BLOCKED, $20 preserved; 0 real trades (PASS every pass). Owner must restore BP to •4713 (SOFI was a clean affordable +1R setup the block cost again). REGIME today: risk-on, Nasdaq-led melt-up — SPY 739.13 (+0.85%) / QQQ 670.01 (+1.80%), closed near highs. PAPER: P-0089 SOFI CLOSED +0.5R ($19.95) — ORB break tagged +1R, booked half, runner BE-stopped @13.84 on the afternoon fade (gave back 1.19R MFE but risk-free = textbook partial-save WIN). No other entries. PAPER lifetime: 89 closed 41W/48L net +5.59R; 0 OPEN. Lifetime real 2W/6L −$0.52. Options/crypto/margin OFF. Next: Wed 12-02 prep 14:15Z / open-decision 14:47Z / engine 15-21Z. ⟶
+**Last updated:** 2026-12-02 (Wed, open-range decision / 14:48Z, EST). **⚠ BP $0 (DAY 33)** — real FLAT, BLOCKED, $20 preserved; reconciled → PASS. Owner must restore BP to •4713. OPEN-RANGE: PASS — and a genuine NO-SETUP pass, not just the BP block: all 4 watchlist names FADED at the open. VALE faded below OR high 10.25 (RS collapsed); HL first-bar spike->fade (O002); F broke DOWN (-1.5%); HBAN near OR high but volume too light. Pre-mkt metals leaders mean-reverted on a mixed tape (SPY +0.12% / QQQ -0.40%). Logged 4 REJECTED PASS rows. PAPER lifetime: 89 closed 41W/48L net +5.59R; 0 OPEN. Lifetime real 2W/6L −$0.52. Options/crypto/margin OFF. Next: intraday engine passes 15-21Z (paper scan continues; real stays PASS). ⟶
 
 ---
 
