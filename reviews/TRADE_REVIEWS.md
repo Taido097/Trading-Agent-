@@ -2752,3 +2752,12 @@ PAPER — P-0089 SOFI CLOSED at +0.5R:
   - Final hour: SOFI faded from the 14.09 HOD steadily; 20:50Z bar low 13.83 traded THROUGH the BE stop → runner exited 13.84 = 0R. Blended = +0.5R ($19.95).
   - Verdict: textbook partial-at-+1R saved the trade. The runner gave the whole +1.19R MFE back, but because we'd already booked half AND moved to BE, the give-back cost nothing — exited risk-free with +0.5R locked. This is exactly what the partial rule is for. A WIN.
   - Could a tighter trail have captured more? MFE was 14.09 (+1.19R); a trail at ~14.02 would've locked ~+0.85R blended. Noting it, but BE-trail on a $14 name with 0.21 risk is defensible — chop around 14.00 would've whipsawed a tight trail out early anyway. No rule change.
+
+### Wed 2026-12-02 — 10am ET engine pass (15:04Z)
+REAL ••••4713: FLAT, BP $0.00, no open orders — DAY 33. STEP A = PASS.
+Regime: mixed — SPY +0.14% / QQQ −0.45%. Safe-haven metals + financials bid, tech/crypto-miners red. Rotation day.
+PAPER — opened 2 longs (expressing the rotation; quality over forced volume on a mixed tape):
+  - P-0090 VALE long @10.26 — faded at open to 10.14, staircased higher-lows, RECLAIMED OR high 10.25 (now HOD). Metals safe-haven RS leader, 0.1% spread. Stop 10.13 (below OR low, whipsaw-safe), tgt 10.52 (2:1). O002-clean: entered the reclaim, not the open spike.
+  - P-0091 HBAN long @14.84 — broke OR high 14.835 to 14.895 and held the pullback; financials green (+0.95%) vs red QQQ; volume picked up; 0.07% spread. Stop 14.70, tgt 15.12 (2:1).
+PASSED (documented): KGC (+2.3% but spike-faded below OR high 20.08, chopping — watch for re-break), HL (two failed pushes at 12.80-12.88, O002), CHPT (thin/erratic, wide spread), BTG (low-priced whipsaw risk), F/AAL/SNAP/RIVN (red, no RS).
+Running tally: 89 closed 41W/48L +5.59R; 2 OPEN (VALE, HBAN). Real 2W/6L −$0.52, FLAT.

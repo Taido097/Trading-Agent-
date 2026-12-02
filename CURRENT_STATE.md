@@ -5,7 +5,7 @@
 > intent and status; it is NOT the brokerage record (that comes from
 > reconciliation).
 
-**Last updated:** 2026-12-02 (Wed, open-range decision / 14:48Z, EST). **⚠ BP $0 (DAY 33)** — real FLAT, BLOCKED, $20 preserved; reconciled → PASS. Owner must restore BP to •4713. OPEN-RANGE: PASS — and a genuine NO-SETUP pass, not just the BP block: all 4 watchlist names FADED at the open. VALE faded below OR high 10.25 (RS collapsed); HL first-bar spike->fade (O002); F broke DOWN (-1.5%); HBAN near OR high but volume too light. Pre-mkt metals leaders mean-reverted on a mixed tape (SPY +0.12% / QQQ -0.40%). Logged 4 REJECTED PASS rows. PAPER lifetime: 89 closed 41W/48L net +5.59R; 0 OPEN. Lifetime real 2W/6L −$0.52. Options/crypto/margin OFF. Next: intraday engine passes 15-21Z (paper scan continues; real stays PASS). ⟶
+**Last updated:** 2026-12-02 (Wed, 10am ET engine / 15:04Z, EST). **⚠ BP $0 (DAY 33)** — real FLAT, BLOCKED, $20 preserved; reconciled → PASS. Owner must restore BP to •4713. REGIME: mixed/rotation — SPY +0.14% / QQQ -0.45%; safe-haven metals + financials bid, tech/crypto-miners red. PAPER: opened 2 longs expressing the rotation — P-0090 VALE @10.26 (reclaimed OR high 10.25 after morning shakeout; stop 10.13 tgt 10.52) and P-0091 HBAN @14.84 (broke+held OR high 14.835; stop 14.70 tgt 15.12). Passed KGC/HL/CHPT/BTG (spike-fades/thin/low-priced). PAPER lifetime: 89 closed 41W/48L net +5.59R; 2 OPEN. Lifetime real 2W/6L −$0.52. Options/crypto/margin OFF. Next: 11am ET engine pass (manage VALE+HBAN). ⟶
 
 ---
 
