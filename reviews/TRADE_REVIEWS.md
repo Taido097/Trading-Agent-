@@ -2770,3 +2770,9 @@ PAPER manage:
 LESSON reinforced (flat/mixed tape): the COIL/RECLAIM (VALE) held while the fresh BREAKOUT (HBAN) failed — exactly why the rule says favor coils/pullbacks over breakouts when SPY is flat. No new rule; good confirmation.
 No new entries: KGC faded to 19.70 (metals push fading); tape weak; just took a -1R — stay selective, don't chase.
 Running tally: 90 closed 41W/49L +4.59R; 1 OPEN (VALE). Real 2W/6L −$0.52, FLAT.
+
+### Wed 2026-12-02 — 12pm ET engine pass (17:04Z)
+REAL ••••4713: FLAT, BP $0.00 — DAY 33. STEP A = PASS. Regime soft: SPY −0.05% / QQQ −0.69% (tape rolled slightly red).
+PAPER — P-0090 VALE still OPEN: chopping 10.20–10.28, holding reclaimed OR-high zone; RS intact (+0.64% vs red SPY) but not advancing. Low 10.20 (mae 0.46R), HOD 10.28 (mfe 0.15R), now 10.235 (~-0.19R unreal). Stop 10.13 / tgt 10.52 untouched → leave OPEN; ~2.5h left.
+No new entries: soft tape, VALE range-bound, nothing clean — hold and manage.
+Running tally: 90 closed 41W/49L +4.59R; 1 OPEN (VALE). Real 2W/6L −$0.52, FLAT.
