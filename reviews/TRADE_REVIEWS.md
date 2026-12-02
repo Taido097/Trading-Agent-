@@ -2761,3 +2761,12 @@ PAPER — opened 2 longs (expressing the rotation; quality over forced volume on
   - P-0091 HBAN long @14.84 — broke OR high 14.835 to 14.895 and held the pullback; financials green (+0.95%) vs red QQQ; volume picked up; 0.07% spread. Stop 14.70, tgt 15.12 (2:1).
 PASSED (documented): KGC (+2.3% but spike-faded below OR high 20.08, chopping — watch for re-break), HL (two failed pushes at 12.80-12.88, O002), CHPT (thin/erratic, wide spread), BTG (low-priced whipsaw risk), F/AAL/SNAP/RIVN (red, no RS).
 Running tally: 89 closed 41W/48L +5.59R; 2 OPEN (VALE, HBAN). Real 2W/6L −$0.52, FLAT.
+
+### Wed 2026-12-02 — 11am ET engine pass (16:04Z)
+REAL ••••4713: FLAT, BP $0.00 — DAY 33. STEP A = PASS. Regime weakening: SPY 0.00% / QQQ −0.68%.
+PAPER manage:
+  - P-0091 HBAN CLOSED −1.0R (−$39.90): stop 14.70 hit (15:55Z low 14.685). OR break-and-hold FAILED — entered the hold at 14.84 but it was the local top; faded straight back through the base. Clean stop, contained loss.
+  - P-0090 VALE still OPEN: held a tight bull-flag 10.22–10.28 above the reclaimed OR high; HOD 10.28 (MFE +0.15R), now 10.255 (~flat). Stop 10.13 / tgt 10.52 both far. Leave open — structure intact.
+LESSON reinforced (flat/mixed tape): the COIL/RECLAIM (VALE) held while the fresh BREAKOUT (HBAN) failed — exactly why the rule says favor coils/pullbacks over breakouts when SPY is flat. No new rule; good confirmation.
+No new entries: KGC faded to 19.70 (metals push fading); tape weak; just took a -1R — stay selective, don't chase.
+Running tally: 90 closed 41W/49L +4.59R; 1 OPEN (VALE). Real 2W/6L −$0.52, FLAT.

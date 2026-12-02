@@ -5,7 +5,7 @@
 > intent and status; it is NOT the brokerage record (that comes from
 > reconciliation).
 
-**Last updated:** 2026-12-02 (Wed, 10am ET engine / 15:04Z, EST). **⚠ BP $0 (DAY 33)** — real FLAT, BLOCKED, $20 preserved; reconciled → PASS. Owner must restore BP to •4713. REGIME: mixed/rotation — SPY +0.14% / QQQ -0.45%; safe-haven metals + financials bid, tech/crypto-miners red. PAPER: opened 2 longs expressing the rotation — P-0090 VALE @10.26 (reclaimed OR high 10.25 after morning shakeout; stop 10.13 tgt 10.52) and P-0091 HBAN @14.84 (broke+held OR high 14.835; stop 14.70 tgt 15.12). Passed KGC/HL/CHPT/BTG (spike-fades/thin/low-priced). PAPER lifetime: 89 closed 41W/48L net +5.59R; 2 OPEN. Lifetime real 2W/6L −$0.52. Options/crypto/margin OFF. Next: 11am ET engine pass (manage VALE+HBAN). ⟶
+**Last updated:** 2026-12-02 (Wed, 11am ET engine / 16:04Z, EST). **⚠ BP $0 (DAY 33)** — real FLAT, BLOCKED, $20 preserved; reconciled → PASS. Owner must restore BP to •4713. REGIME weakening: SPY 0.00% / QQQ -0.68% (tech leaking; rotation intact). PAPER: P-0091 HBAN CLOSED -1.0R (stop 14.70; OR breakout FAILED/faded back through base); P-0090 VALE still OPEN (tight bull-flag 10.22-10.28 above reclaimed OR high; HOD 10.28; stop 10.13 tgt 10.52). Lesson reinforced: coil/reclaim held while fresh breakout failed on flat tape. No new entries (KGC faded; stay selective). PAPER lifetime: 90 closed 41W/49L net +4.59R; 1 OPEN (VALE). Lifetime real 2W/6L −$0.52. Options/crypto/margin OFF. Next: 12pm ET engine pass (manage VALE). ⟶
 
 ---
 
