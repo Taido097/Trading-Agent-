@@ -2776,3 +2776,9 @@ REAL ••••4713: FLAT, BP $0.00 — DAY 33. STEP A = PASS. Regime soft: SP
 PAPER — P-0090 VALE still OPEN: chopping 10.20–10.28, holding reclaimed OR-high zone; RS intact (+0.64% vs red SPY) but not advancing. Low 10.20 (mae 0.46R), HOD 10.28 (mfe 0.15R), now 10.235 (~-0.19R unreal). Stop 10.13 / tgt 10.52 untouched → leave OPEN; ~2.5h left.
 No new entries: soft tape, VALE range-bound, nothing clean — hold and manage.
 Running tally: 90 closed 41W/49L +4.59R; 1 OPEN (VALE). Real 2W/6L −$0.52, FLAT.
+
+### Wed 2026-12-02 — 1pm ET engine pass (18:04Z)
+REAL ••••4713: FLAT, BP $0.00 — DAY 33. STEP A = PASS. Regime firmed: SPY +0.22% (green) / QQQ -0.26% (recovering off midday lows).
+PAPER — P-0090 VALE still OPEN: held a tight 3-hour base 10.20-10.29 at the highs; poked fresh 10.29 as tape recovered (MFE +0.23R); now 10.265 (~BE). Still RS leader (+0.93% vs SPY). Stop 10.13 / tgt 10.52 untouched -> leave OPEN; ~2h to EOD. Patient base-holder; a push through 10.29-10.30 opens the run to target.
+No new entries: VALE is the clean expression; tape firming but nothing new with a fresh 2:1 - hold and manage.
+Running tally: 90 closed 41W/49L +4.59R; 1 OPEN (VALE). Real 2W/6L -$0.52, FLAT.

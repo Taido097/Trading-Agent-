@@ -5,7 +5,7 @@
 > intent and status; it is NOT the brokerage record (that comes from
 > reconciliation).
 
-**Last updated:** 2026-12-02 (Wed, 12pm ET engine / 17:04Z, EST). **⚠ BP $0 (DAY 33)** — real FLAT, BLOCKED, $20 preserved; reconciled → PASS. Owner must restore BP to •4713. REGIME soft: SPY -0.05% / QQQ -0.69% (rolled slightly red). PAPER: P-0090 VALE still OPEN — chopping 10.20-10.28, holding reclaimed OR-high zone, RS intact (+0.64% vs red SPY) but range-bound; stop 10.13 / tgt 10.52 untouched (now 10.235). No new entries (soft tape). PAPER lifetime: 90 closed 41W/49L net +4.59R; 1 OPEN (VALE). Lifetime real 2W/6L −$0.52. Options/crypto/margin OFF. Next: 1pm ET engine pass (manage VALE). ⟶
+**Last updated:** 2026-12-02 (Wed, 1pm ET engine / 18:04Z, EST). **⚠ BP $0 (DAY 33)** — real FLAT, BLOCKED, $20 preserved; reconciled → PASS. Owner must restore BP to •4713. REGIME firmed: SPY +0.22% (green) / QQQ -0.26% (recovering). PAPER: P-0090 VALE still OPEN — held tight 3-hr base 10.20-10.29 at highs, poked fresh 10.29 on tape recovery (MFE +0.23R), now 10.265 (~BE); RS leader (+0.93% vs SPY); stop 10.13 / tgt 10.52 untouched. No new entries. PAPER lifetime: 90 closed 41W/49L net +4.59R; 1 OPEN (VALE). Lifetime real 2W/6L −$0.52. Options/crypto/margin OFF. Next: 2pm ET engine pass (manage VALE). ⟶
 
 ---
 
