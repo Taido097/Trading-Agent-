@@ -2788,3 +2788,9 @@ REAL ••••4713: FLAT, BP $0.00 — DAY 33. STEP A = PASS. Regime mixed/ho
 PAPER — P-0090 VALE still OPEN: tight all-day range 10.21-10.29 persists; now 10.235 (~-0.19R unreal). RS intact but dead-money (no momentum). Stop 10.13 / tgt 10.52 untouched (MFE +0.23R, MAE 0.46R). Leave OPEN; 1h to the 21:04Z post-close EOD flatten.
 No new entries: late-day (O003), VALE range-bound, nothing clean. Hold.
 Running tally: 90 closed 41W/49L +4.59R; 1 OPEN (VALE). Real 2W/6L -$0.52, FLAT.
+
+### Wed 2026-12-02 — 3pm ET engine pass (20:04Z)
+REAL ••••4713: FLAT, BP $0.00 — DAY 33. STEP A = PASS. Regime firming into close: SPY +0.20% / QQQ -0.16% (recovering).
+PAPER — P-0090 VALE still OPEN: drifted to low end of the all-day range, now 10.22 (holding above 10.21 shelf). ~-0.31R unreal. Stop 10.13 / tgt 10.52 untouched (MFE +0.23R, MAE 0.46R). Leave OPEN — 21:04Z post-close pass is the EOD flatten.
+No new entries: late-day (O003), range-bound. Hold to flatten.
+Running tally: 90 closed 41W/49L +4.59R; 1 OPEN (VALE). Real 2W/6L -$0.52, FLAT.
