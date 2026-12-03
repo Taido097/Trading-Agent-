@@ -2908,3 +2908,26 @@ Prep routine fired but **US markets are CLOSED** for Thanksgiving — no session
 - REAL lifetime: 2W/6L, −$0.52. FLAT.
 
 **Next:** Thu 2026-12-03 — pre-market prep (~14:15Z), open-range decision (~14:47Z), engine 15–21Z. Real stays PASS until BP > $0.
+
+---
+
+## PRE-MARKET PREP — Thursday 2026-12-03 (EST, ~9:16 ET / 14:16Z)
+
+**Reconcile ••••4713:** FLAT. Total $0, BP **$0.00**, no positions/orders — matches internal state. **DAY 34** of the BP block. Real = PASS until BP > $0.
+
+**Regime (pre-market, last_non_reg vs 12/02 close): RISK-OFF.**
+- SPY 733.82 (−0.68%) · QQQ 663.55 (−0.41%) — both red, genuine risk-off (not yesterday's mixed chop).
+- **Clean safe-haven rotation:** precious-metals miners strongly bid — HL +3.1%, BTG +3.3%, KGC +3.0%, CLF +1.8%, VALE +1.0%. Risk assets dumping — MARA −8.5%, SOFI −3.0%, RIOT −2.7%, RIVN −1.7%, RF −2.6%, HBAN −2.4%.
+- This is the archetype of the edge that produced VALE +1.5R (11/25): metals leading GREEN on a red tape. Today's risk-off is cleaner/stronger than yesterday's; the safe-haven bid tends to be stickier when both indices are red. CAVEAT: yesterday the metals leaders still faded at the open — confirm follow-through at the open before entering (O002; don't chase the pre-market spike).
+
+**Event risk:** Day before NFP (payrolls Fri Dec 4). Weekly jobless claims likely printed 8:30 ET and may be driving the risk-off (not fabricating the figure — verify). FOMC ~Dec 15-16. Expect pre-NFP positioning; normal-to-elevated caution.
+
+**Screened watchlist (≤~$19 affordable + liquid + spread ≲0.5% + not too cheap; ranked by RS):**
+1. **VALE** — $10.30, +0.98%, spread 0.2% (tight), liquid. Top affordable pick; metals safe-haven leader; cleanest spread. (Watch: chopped/faded yesterday — needs follow-through this time.)
+2. **HL** — $12.96, +3.1% (strongest affordable mover), silver. Pre-mkt spread ~0.85% → confirm tightens to ≲0.5% at open.
+3. **CLF** — $12.30, +1.8%, steel/materials. Pre-mkt spread ~1.1% → confirm tightens.
+4. **KGC** — +3.0% strong but $20.16 > $19 (fails real affordability; paper-eligible as the strongest trend metal).
+
+**Screened OUT:** KGC/RIOT/CCL/KEY/RF/NCLH (price > ~$19 or borderline) · BTG/SNAP/MARA (too low-priced / stop < spread) · CHPT (spread ~4%, illiquid) · SOFI/RIVN/F/HBAN (red, no RS — the stuff being sold).
+
+**Decision routine (~14:47Z) focus:** VALE (primary), HL + CLF (if spreads tighten), KGC (paper). Real stays PASS (BP $0). No trade this step.
