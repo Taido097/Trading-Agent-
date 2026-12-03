@@ -5,7 +5,7 @@
 > intent and status; it is NOT the brokerage record (that comes from
 > reconciliation).
 
-**Last updated:** 2026-12-02 (Wed, EOD wrap / 21:04Z post-close, EST). **⚠ BP $0 (DAY 33)** — real FLAT all day, BLOCKED, $20 preserved; 0 real trades (PASS every pass; also a genuine low-opportunity tape). Owner must restore BP to •4713. REGIME today: mixed/soft rotation — SPY -0.03% / QQQ -0.56% (Nasdaq red 2nd day); metals/financials led, tech lagged. PAPER: a -1.54R day — P-0091 HBAN -1.0R (OR breakout failed) + P-0090 VALE -0.54R (valid reclaim but dead-money, flattened at close). Lesson: flat/mixed tape punishes breakouts; time-stop candidate for non-trending reclaims. PAPER lifetime: 91 closed 41W/50L net +4.05R; 0 OPEN. Lifetime real 2W/6L −$0.52. Options/crypto/margin OFF. Next: Thu 12-03 prep 14:15Z / open-decision 14:47Z / engine 15-21Z. ⟶
+**Last updated:** 2026-12-03 (Thu, open-range decision / 14:48Z, EST). **⚠ BP $0 (DAY 34)** — real FLAT, BLOCKED, $20 preserved; reconciled → PASS. Owner must restore BP to •4713. OPEN-RANGE: PASS (genuine no-setup). Risk-off tape (SPY -0.65% / QQQ -0.13%) but the pre-mkt metals leaders FADED at the open AGAIN (2nd straight day): VALE spiked 10.37->10.30 below OR high; HL spike-fade 13.04->12.93 (O002); CLF reversed to red (-0.46%); KGC held best but >$19 + below OR high. Gap-and-fade, not a trend. Logged 4 REJECTED PASS rows. PAPER lifetime: 91 closed 41W/50L net +4.05R; 0 OPEN. Lifetime real 2W/6L −$0.52. Options/crypto/margin OFF. Next: engine passes 15-21Z (paper scan; real stays PASS). ⟶
 
 ---
 
