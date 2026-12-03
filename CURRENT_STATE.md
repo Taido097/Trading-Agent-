@@ -5,7 +5,7 @@
 > intent and status; it is NOT the brokerage record (that comes from
 > reconciliation).
 
-**Last updated:** 2026-12-03 (Thu, 1pm ET engine / 18:04Z, EST). **⚠ BP $0 (DAY 34)** — real FLAT, BLOCKED, $20 preserved; reconciled → PASS. Owner must restore BP to •4713. REGIME: risk-on holding — SPY +0.17% / QQQ +1.16% (move concentrated in big-cap tech; sub-$19 universe not trending). PAPER: NO new entries — HL/KGC chopping at highs, RIOT faded; nothing clean. Staying selective. 0 OPEN. PAPER lifetime: 92 closed 41W/51L net +3.05R. Lifetime real 2W/6L −$0.52. Options/crypto/margin OFF. Next: 2pm ET engine pass. ⟶
+**Last updated:** 2026-12-03 (Thu, 2pm ET engine / 19:04Z, EST). **⚠ BP $0 (DAY 34)** — real FLAT, BLOCKED, $20 preserved; reconciled → PASS. Owner must restore BP to •4713. REGIME: chop — SPY -0.07% / QQQ +0.69% (midday bounce now fading; 3 direction changes today). PAPER: NO new entries (everything chopping/fading, late-day O003). 0 OPEN. PAPER lifetime: 92 closed 41W/51L net +3.05R. Lifetime real 2W/6L −$0.52. Options/crypto/margin OFF. Next: 3pm ET engine pass, then 21:04Z EOD day wrap (nothing open to flatten). ⟶
 
 ---
 
