@@ -2808,3 +2808,11 @@ PAPER — opened 1 long (quality over volume; only the confirmed re-break taken)
 PASSED: HL (choppy, repeated rejection at OR high 13.04), VALE (dead chop below OR high 10.37 - 2nd day), BTG (+5.3% but low-priced $5 whipsaw profile - theme-confirmer only), risk assets (SOFI/RIOT/HBAN red).
 NOTE: after 2 days of metals gap-and-fade, KGC is the first to actually COIL-then-break rather than spike-then-fade - the structural difference the playbook keys on.
 Running tally: 91 closed 41W/50L +4.05R; 1 OPEN (KGC). Real 2W/6L -$0.52, FLAT.
+
+### Thu 2026-12-03 — 11am ET engine pass (16:04Z)
+REAL ••••4713: FLAT, BP $0.00 — DAY 34. STEP A = PASS.
+Regime FLIP: SPY -0.04% (back to flat) / QQQ +1.10% (ripped from -0.4% risk-off to risk-ON). Full intraday reversal.
+PAPER — P-0092 KGC CLOSED -1.0R (-$40): stop 20.10 hit (15:50Z low 20.085). Made new HOD 20.40 (+0.5R MFE) right after entry, then rolled over as QQQ reversed and the safe-haven gold bid bled out. Clean entry, thesis invalidated by regime flip. Stop honored.
+LESSON: safe-haven / inverse-correlation longs carry REGIME RISK the chart can't see. A valid coil-break entry still lost because the macro flipped risk-off->risk-on within the hour, pulling the driver out from under gold. Not an entry error - a thesis-invalidation. (3 straight paper losses now across a treacherous two-sided chop/reversal tape - the common thread is NO SUSTAINED MOMENTUM in either direction.)
+No new entries: just took -1R into a violent reversal; chasing a fresh risk-on breakout 90min after a risk-off open = whipsaw territory. Stay flat, reassess next pass with cleaner structure.
+Running tally: 92 closed 41W/51L +3.05R; 0 OPEN. Real 2W/6L -$0.52, FLAT.

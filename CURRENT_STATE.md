@@ -5,7 +5,7 @@
 > intent and status; it is NOT the brokerage record (that comes from
 > reconciliation).
 
-**Last updated:** 2026-12-03 (Thu, 10am ET engine / 15:04Z, EST). **⚠ BP $0 (DAY 34)** — real FLAT, BLOCKED, $20 preserved; reconciled → PASS. Owner must restore BP to •4713. REGIME risk-off recovering: SPY -0.42% / QQQ +0.19% (green); gold/metals complex reasserting (KGC +3.7%, HL +3.5%, BTG +5.3%). PAPER: opened 1 long — P-0092 KGC @20.30 (coiled above OR then broke OR high 20.27 to new HOD on volume; stop 20.10 tgt 20.70; O002-clean re-break; paper-only >$19). Passed HL/VALE/BTG (choppy/low-priced). First metal to COIL-then-break vs the 2-day gap-and-fade. PAPER lifetime: 91 closed 41W/50L net +4.05R; 1 OPEN (KGC). Lifetime real 2W/6L −$0.52. Options/crypto/margin OFF. Next: 11am ET engine pass (manage KGC). ⟶
+**Last updated:** 2026-12-03 (Thu, 11am ET engine / 16:04Z, EST). **⚠ BP $0 (DAY 34)** — real FLAT, BLOCKED, $20 preserved; reconciled → PASS. Owner must restore BP to •4713. REGIME FLIP: SPY -0.04% / QQQ +1.10% (reversed from risk-off open to risk-ON midday). PAPER: P-0092 KGC CLOSED -1.0R (stop 20.10; made +0.5R HOD then rolled over as the safe-haven gold bid bled out on the risk-on reversal - thesis invalidated by regime flip, not an entry error). 3 straight paper losses on a treacherous two-sided chop tape (no sustained momentum). No new entries (don't chase the reversal). PAPER lifetime: 92 closed 41W/51L net +3.05R; 0 OPEN. Lifetime real 2W/6L −$0.52. Options/crypto/margin OFF. Next: 12pm ET engine pass. ⟶
 
 ---
 
