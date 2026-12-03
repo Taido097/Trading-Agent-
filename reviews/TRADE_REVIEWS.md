@@ -2799,3 +2799,12 @@ Running tally: 90 closed 41W/49L +4.59R; 1 OPEN (VALE). Real 2W/6L -$0.52, FLAT.
 REAL ••••4713: FLAT all day, BP $0.00, 0 real trades — DAY 33. STEP A = PASS. $20 preserved.
 PAPER — P-0090 VALE flattened at official close 10.19 = -0.54R (-$21.49). Never tagged tgt 10.52 or stop 10.13; dead-money 10.19-10.29 range all day. Valid reclaim, zero follow-through.
 LESSON: a valid-but-non-trending RS reclaim on a mixed tape is a TIME-STOP candidate, not a hold-to-target. VALE held its RS (green vs flat/red tape) but never got follow-through buyers; letting it ride all day for a 2:1 that was never coming just bled -0.54R. Consider: if an RS reclaim hasn't made meaningful progress toward target within ~90 min, cut it or tighten. (Noting as a candidate rule; not adopting unilaterally yet.)
+
+### Thu 2026-12-03 — 10am ET engine pass (15:04Z)
+REAL ••••4713: FLAT, BP $0.00 — DAY 34. STEP A = PASS.
+Regime: risk-off recovering — SPY -0.42% / QQQ +0.19% (turned green). Gold/metals complex reasserting (KGC +3.7%, HL +3.5%, BTG +5.3%) as tech bounces.
+PAPER — opened 1 long (quality over volume; only the confirmed re-break taken):
+  - P-0092 KGC long @20.30 — coiled above OR 30min (higher-lows 20.12-20.27) then broke OR high 20.27 to new HOD 20.315 on volume. Strongest RS metal on a risk-off day; 0.05% spread. Stop 20.10 (below coil base), tgt 20.70 (2:1). O002-clean re-break, not the open spike. Paper-only (>$19).
+PASSED: HL (choppy, repeated rejection at OR high 13.04), VALE (dead chop below OR high 10.37 - 2nd day), BTG (+5.3% but low-priced $5 whipsaw profile - theme-confirmer only), risk assets (SOFI/RIOT/HBAN red).
+NOTE: after 2 days of metals gap-and-fade, KGC is the first to actually COIL-then-break rather than spike-then-fade - the structural difference the playbook keys on.
+Running tally: 91 closed 41W/50L +4.05R; 1 OPEN (KGC). Real 2W/6L -$0.52, FLAT.

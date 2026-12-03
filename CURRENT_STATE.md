@@ -5,7 +5,7 @@
 > intent and status; it is NOT the brokerage record (that comes from
 > reconciliation).
 
-**Last updated:** 2026-12-03 (Thu, open-range decision / 14:48Z, EST). **⚠ BP $0 (DAY 34)** — real FLAT, BLOCKED, $20 preserved; reconciled → PASS. Owner must restore BP to •4713. OPEN-RANGE: PASS (genuine no-setup). Risk-off tape (SPY -0.65% / QQQ -0.13%) but the pre-mkt metals leaders FADED at the open AGAIN (2nd straight day): VALE spiked 10.37->10.30 below OR high; HL spike-fade 13.04->12.93 (O002); CLF reversed to red (-0.46%); KGC held best but >$19 + below OR high. Gap-and-fade, not a trend. Logged 4 REJECTED PASS rows. PAPER lifetime: 91 closed 41W/50L net +4.05R; 0 OPEN. Lifetime real 2W/6L −$0.52. Options/crypto/margin OFF. Next: engine passes 15-21Z (paper scan; real stays PASS). ⟶
+**Last updated:** 2026-12-03 (Thu, 10am ET engine / 15:04Z, EST). **⚠ BP $0 (DAY 34)** — real FLAT, BLOCKED, $20 preserved; reconciled → PASS. Owner must restore BP to •4713. REGIME risk-off recovering: SPY -0.42% / QQQ +0.19% (green); gold/metals complex reasserting (KGC +3.7%, HL +3.5%, BTG +5.3%). PAPER: opened 1 long — P-0092 KGC @20.30 (coiled above OR then broke OR high 20.27 to new HOD on volume; stop 20.10 tgt 20.70; O002-clean re-break; paper-only >$19). Passed HL/VALE/BTG (choppy/low-priced). First metal to COIL-then-break vs the 2-day gap-and-fade. PAPER lifetime: 91 closed 41W/50L net +4.05R; 1 OPEN (KGC). Lifetime real 2W/6L −$0.52. Options/crypto/margin OFF. Next: 11am ET engine pass (manage KGC). ⟶
 
 ---
 
