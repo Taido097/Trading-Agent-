@@ -2822,3 +2822,9 @@ REAL ••••4713: FLAT, BP $0.00 — DAY 34. STEP A = PASS.
 Regime: full risk-ON now — SPY +0.12% / QQQ +1.17% (reversal from the risk-off open complete; Nasdaq leading).
 PAPER — NO new entries (PASS). After 3 straight losses on a whippy two-sided tape, nothing offers a clean fresh entry: tech already bounced ~1.5% off the lows (chasing the top), the metals that held (HL +3.6%) have chopped all day with repeated rejections, leadership scattered (RIOT green / MARA-SOFI-F red). Forcing a trade here to recover losses = the revenge-trade trap. Discipline: tighten criteria on a non-trending tape; stay flat; reassess next pass.
 0 open. Running tally: 92 closed 41W/51L +3.05R. Real 2W/6L -$0.52, FLAT.
+
+### Thu 2026-12-03 — 1pm ET engine pass (18:04Z)
+REAL ••••4713: FLAT, BP $0.00 — DAY 34. STEP A = PASS.
+Regime: risk-on holding — SPY +0.17% / QQQ +1.16%. But the move is concentrated in big-cap tech (outside the affordable universe); the sub-$19 names I trade are not trending.
+PAPER — NO new entries (PASS). HL/KGC chopping dead at their highs (+3.5%/+2.8% but sideways all day), RIOT faded back from the midday pop (20.97->20.54). Nothing offers a clean fresh entry. Continue to stay selective; no forcing.
+0 open. Running tally: 92 closed 41W/51L +3.05R. Real 2W/6L -$0.52, FLAT.
