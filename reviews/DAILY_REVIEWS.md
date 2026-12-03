@@ -2931,3 +2931,27 @@ Prep routine fired but **US markets are CLOSED** for Thanksgiving — no session
 **Screened OUT:** KGC/RIOT/CCL/KEY/RF/NCLH (price > ~$19 or borderline) · BTG/SNAP/MARA (too low-priced / stop < spread) · CHPT (spread ~4%, illiquid) · SOFI/RIVN/F/HBAN (red, no RS — the stuff being sold).
 
 **Decision routine (~14:47Z) focus:** VALE (primary), HL + CLF (if spreads tighten), KGC (paper). Real stays PASS (BP $0). No trade this step.
+
+---
+
+## EOD WRAP — Thursday 2026-12-03 (EST)
+
+**Tape:** Wild, trendless chop with THREE direction changes. Risk-off open (SPY -0.68% / QQQ -0.41%) → risk-on midday bounce (QQQ +1.17%) → faded into the close. Final: SPY 739.08 (+0.03%, flat) · QQQ 672.11 (+0.88%). Safe-haven metals gapped up, faded at the open (2nd straight day), briefly reasserted midday, then drifted off highs (HL +2.5%, KGC +2.3%, VALE +0.3% at the close). No sustained trend in either direction all day.
+
+**REAL ••••4713:** FLAT all day. BP $0.00 — **DAY 34** of the block. **Zero real trades** (open-range PASS + every engine pass PASS). $20 preserved. Also a genuinely low-quality tape even if BP were live. Owner must restore buying power to resume real trading.
+
+**PAPER (learning):** 1 trade, 1 loss — a −1.0R day.
+- **P-0092 KGC** ORB coil-rebreak −1.0R: the only metal to coil-then-break (vs the gap-and-fade). Valid entry, made +0.5R HOD, then the macro regime flipped risk-off→risk-on within the hour and the safe-haven gold bid bled out; stopped at BE... no, at the hard stop −1R. Thesis invalidated by regime flip, not a bad entry.
+- Then PASSED 4 straight passes (noon–3pm) as the chop offered nothing clean.
+
+**Lessons:**
+1. **Regime-flip risk on inverse-correlation/safe-haven longs** — the chart can't see a macro reversal. KGC's valid coil-break still lost because risk-off→risk-on pulled the driver out. New standing note.
+2. **Metals gap-and-fade, 2 days running** — pre-market precious-metals strength has been sold into at the open both Wed and Thu. The reclaim/coil-break is the only version worth taking, and even that carries regime risk.
+3. **Discipline (positive):** after the KGC −1R, correctly stood aside the rest of the day — no revenge trade into a treacherous chop. That restraint is the job on a day like this.
+
+**Tally:**
+- PAPER lifetime: **92 closed, 41W/51L, net +3.05R** (−1.0R today). 0 open.
+- REAL lifetime: 2W/6L, −$0.52. FLAT.
+- Week so far (Mon–Thu): paper gave back from +5.59R to +3.05R (−2.54R) on a trendless/whippy stretch — but every loss contained ≤1R, no revenge trades, theses documented. The regime, not the process, is the drag.
+
+**Next:** Fri 2026-12-04 — **NFP / payrolls day** (8:30 ET print, elevated volatility/gap risk). Pre-market prep ~14:15Z, open-range ~14:47Z, engine 15–21Z. Real stays PASS until BP > $0; be extra-selective around the number.

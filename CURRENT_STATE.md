@@ -5,7 +5,7 @@
 > intent and status; it is NOT the brokerage record (that comes from
 > reconciliation).
 
-**Last updated:** 2026-12-03 (Thu, 3pm ET engine / 20:04Z, EST). **⚠ BP $0 (DAY 34)** — real FLAT, BLOCKED, $20 preserved; reconciled → PASS. Owner must restore BP to •4713. REGIME: chop into final hour — SPY -0.11% / QQQ +0.72% (off highs); metals fading. PAPER: NO entries (late-day O003, nothing clean); flat into close, 0 OPEN. PAPER lifetime: 92 closed 41W/51L net +3.05R. Lifetime real 2W/6L −$0.52. Options/crypto/margin OFF. Next: 21:04Z post-close EOD day wrap (nothing to flatten). ⟶
+**Last updated:** 2026-12-03 (Thu, EOD wrap / 21:04Z post-close, EST). **⚠ BP $0 (DAY 34)** — real FLAT all day, BLOCKED, $20 preserved; 0 real trades (PASS every pass). Owner must restore BP to •4713. REGIME today: wild trendless chop, 3 direction changes (risk-off open -> risk-on midday QQQ +1.17% -> faded); close SPY +0.03% / QQQ +0.88%. PAPER: a -1.0R day — P-0092 KGC coil-rebreak stopped -1R (valid entry, made +0.5R then regime flipped risk-off->risk-on and safe-haven bid bled out); then 4 PASS passes (no revenge trade into chop). Lessons: regime-flip risk on safe-haven longs; metals gap-and-fade 2 days running. PAPER lifetime: 92 closed 41W/51L net +3.05R; 0 OPEN. Lifetime real 2W/6L −$0.52. Week gave back +5.59R->+3.05R on trendless tape (discipline intact). Options/crypto/margin OFF. Next: Fri 12-04 NFP/payrolls day — prep 14:15Z / open 14:47Z / engine 15-21Z; be extra-selective around the 8:30 ET print. ⟶
 
 ---
 
