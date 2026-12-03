@@ -2816,3 +2816,9 @@ PAPER — P-0092 KGC CLOSED -1.0R (-$40): stop 20.10 hit (15:50Z low 20.085). Ma
 LESSON: safe-haven / inverse-correlation longs carry REGIME RISK the chart can't see. A valid coil-break entry still lost because the macro flipped risk-off->risk-on within the hour, pulling the driver out from under gold. Not an entry error - a thesis-invalidation. (3 straight paper losses now across a treacherous two-sided chop/reversal tape - the common thread is NO SUSTAINED MOMENTUM in either direction.)
 No new entries: just took -1R into a violent reversal; chasing a fresh risk-on breakout 90min after a risk-off open = whipsaw territory. Stay flat, reassess next pass with cleaner structure.
 Running tally: 92 closed 41W/51L +3.05R; 0 OPEN. Real 2W/6L -$0.52, FLAT.
+
+### Thu 2026-12-03 — 12pm ET engine pass (17:05Z)
+REAL ••••4713: FLAT, BP $0.00 — DAY 34. STEP A = PASS.
+Regime: full risk-ON now — SPY +0.12% / QQQ +1.17% (reversal from the risk-off open complete; Nasdaq leading).
+PAPER — NO new entries (PASS). After 3 straight losses on a whippy two-sided tape, nothing offers a clean fresh entry: tech already bounced ~1.5% off the lows (chasing the top), the metals that held (HL +3.6%) have chopped all day with repeated rejections, leadership scattered (RIOT green / MARA-SOFI-F red). Forcing a trade here to recover losses = the revenge-trade trap. Discipline: tighten criteria on a non-trending tape; stay flat; reassess next pass.
+0 open. Running tally: 92 closed 41W/51L +3.05R. Real 2W/6L -$0.52, FLAT.
