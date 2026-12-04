@@ -7,7 +7,7 @@ TRW reinforces most of these. They remain hard rules unless Tai explicitly says 
 - Only account 563174713 (Agentic ••••4713). Real trading BLOCKED while buying power = $0 (currently day 34).
 - A broker-held HARD STOP after every real fill, stop defined FIRST (TRW §6.3 agrees: hard stop every time, risk-first).
 - Never hold the real $20 overnight.
-- options / crypto / margin currently OFF (see OPEN FORK below — TRW is a crypto system, so this is the key tension).
+- As of 2026-12-04 Tai enabled CRYPTO (spot long-only). **Margin/leverage and options stay OFF; no shorting.**
 - Scheduled triggers are not consent; never force a trade (TRW §7.1 The Challenge agrees).
 
 ## What TRW CHANGES vs the ad-hoc system I was running
@@ -30,9 +30,21 @@ TRW reinforces most of these. They remain hard rules unless Tai explicitly says 
 - Funding rates, Open Interest, CVD, order-flow/footprint on crypto perps (§3.9-3.12) — no equivalent in the current equity toolset/universe.
 - 4-year/halving cycle, 80/20 BTC portfolio, PvE/PvP, tokenomics, no-leverage spot-crypto path (§8).
 
-## OPEN FORK (Tai to decide — cannot resolve unilaterally)
-TRW is fundamentally a CRYPTO system; the live account + paper engine currently trade US EQUITIES with crypto HARD-OFF. Pending Tai's answer:
-1. Asset class — keep US equities (adapt the transferable TRW rules), pivot to crypto (apply TRW fully), or both.
-2. If crypto: that requires lifting the standing "crypto OFF" safety constraint — needs Tai's explicit go-ahead; not done unilaterally.
-3. Replace vs layer — fully replace the accrued ad-hoc lessons (O002/O003/whipsaw/etc.) with TRW, or keep them as sub-notes under the TRW framework.
-Until answered: continue current cadence, but decisions are graded against TRW; no asset-class change and no crypto enablement without explicit confirmation.
+## RESOLVED (Tai, 2026-12-04)
+1. **Asset class = CRYPTO. Apply TRW fully.** Tai chose "Crypto (apply TRW fully)", which authorized enabling crypto on ••••4713. Crypto is ON for the agentic account. **Spot long-only** (TRW §1.8, US/restricted). **Margin/leverage OFF, no shorting.** The equities engine is retired as primary (may be revisited).
+2. **Layer, not replace.** TRW governs; the accrued lessons (O002, O003, whipsaw/wider-stop, regime-is-ceiling, partial-at-+1R, BLOCKED_BP tracking) stay as sub-notes where they don't conflict with TRW.
+
+## CRYPTO CAPABILITY ON ••••4713 (verified 2026-12-04) — what TRW can/can't execute
+Account 563174713 ("MCP"), Crypto Account ••••3265, already onboarded, crypto positions FLAT.
+- **CAN:** real-time crypto quotes (bid/ask/mark + previous close), positions, order history, spot buy/sell orders, the Robinhood pair catalog.
+- **CANNOT (hard gaps):**
+  - **No crypto candle/OHLC history** → cannot do candle-CLOSE confirmation, BOS/MSB/structure, ranges, order blocks, or bar-replay backtesting on crypto from Robin data. Guts most intraday TRW §2/§4.
+  - **No funding / OI / CVD / order-flow** → the whole positioning-flow module (§2.9, §3.9–3.12) and morning data checklist part 2 (§3.16) are not executable here.
+  - **Spread:** account routes Market-Maker only, ~1.9% bid/ask (e.g. BTC 52,477/53,477). TRW wants ≤0.3–0.5%. A scalp round-trip loses ~2%+ → structurally −EV; only swing/position holds (50%+ moves) survive — matches §1.8 and §8.
+- **Real BP = $0 (day 34)** → no real crypto buys until funded.
+
+## EXECUTABLE PLAN under TRW + these limits
+- **No real crypto trade now:** BP $0, AND TRW gates — backtest 100 (§1.5) + The Challenge (§7.1) + start $1 risk (§1.8) — precede any real crypto trade even once funded.
+- **Run TRW in PAPER on crypto** as swing/position trades (not intraday scalps): BTC/ETH/SOL + a few liquid Robinhood pairs, framed on DAILY change/levels from quotes. Each journal entry states which TRW rule is fully applied vs approximated.
+- **Missing, flagged:** intraday candle-close setups + flow module need external data (TradingView/Coinalyze/API) or are dropped for the higher-timeframe-only subset — Tai's call.
+- **Cadence:** crypto is 24/7, so the weekday 15–21Z intraday engine + 14:15/14:47Z equity-open routines no longer fit. Proposed: once/twice-daily higher-timeframe crypto check. Trigger rewrite pending Tai's OK (automation not changed unilaterally yet).
