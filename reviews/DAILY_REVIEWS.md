@@ -2955,3 +2955,18 @@ Prep routine fired but **US markets are CLOSED** for Thanksgiving — no session
 - Week so far (Mon–Thu): paper gave back from +5.59R to +3.05R (−2.54R) on a trendless/whippy stretch — but every loss contained ≤1R, no revenge trades, theses documented. The regime, not the process, is the drag.
 
 **Next:** Fri 2026-12-04 — **NFP / payrolls day** (8:30 ET print, elevated volatility/gap risk). Pre-market prep ~14:15Z, open-range ~14:47Z, engine 15–21Z. Real stays PASS until BP > $0; be extra-selective around the number.
+
+---
+
+## SYSTEM CHANGE — 2026-12-04: pivot to crypto under TRW
+
+Tai uploaded the TRW Trading Knowledge (knowledge/TRW-Trading-Knowledge-Part1.md), set it as the governing ruleset (knowledge/RULESET.md), and chose: **asset = crypto, apply TRW fully** (crypto now ENABLED on ••••4713, SPOT LONG-ONLY; margin/leverage/options OFF, no shorting); **layer** accrued lessons under TRW. Equities engine retired as primary.
+
+**Data verification (done):** external crypto APIs (CoinGecko, Binance, CryptoCompare) are BLOCKED by the egress policy (403 CONNECT). Not routed around. So no external candles/funding/OI/CVD. Robin exposes crypto QUOTES + spot orders only (no candle history), with ~1.9% market-maker spread. → Executable TRW = higher-timeframe SWING/POSITION in PAPER, building our own daily-close series by sampling quotes each check. Intraday candle setups, backtesting, and the flow module are NOT executable here (flagged).
+
+**Automation reshaped:**
+- trig_01DxhhcHeMEp8MfYbWA3GkbE → "TRW crypto — morning analysis", daily 13:13Z (8:13 ET).
+- trig_01PeG9M9ySyhQ2rxdfxvtPcj → "TRW crypto — evening review + manage", daily 22:23Z (5:23 ET).
+- trig_01H5y5RVG9pZuVNxudqXfmnt (open-range decision) → DISABLED (no open in 24/7 crypto).
+
+**Gates before any REAL crypto trade:** account funded (BP > $0; currently $0), TRW backtest discipline, The Challenge (30 perfect trades), start $1 risk. Real crypto overnight-hold handling TBD at funding — no real trade without it.
