@@ -2984,3 +2984,13 @@ Regime (CoinGecko daily, verified vs Robin): **hard daily DOWNTREND across the b
 Decision: **PASS — no swing long.** Long-only (can't short), and TRW forbids buying a red-daily downtrend / catching a falling knife ("deeply oversold can stay oversold"; "all the ones you die in are red"). No A/B setup exists; forcing the $10 in here would be the exact mistake the ruleset guards against. Need a change of character first — a daily bullish MSB / reclaim — before any long.
 BTC core: hold through the drawdown per §8 (long-term cycle position, no stop). Expect more wobble.
 No place/close → no ping to Tai. Next check: evening 22:23Z.
+
+---
+
+## TRW CRYPTO — evening review Fri 2026-12-04 (22:23Z)
+
+Reconcile ••••4713: BTC core 0.00075129 BTC (cost $40) now ~$36.06 (BTC mark ~$47,990) = −$3.94 (−9.9%). Cash $10. No open orders. Total ~$46.06.
+Structure: downtrend ACCELERATED — BTC ~$51.8k this morning → ~$48.0k now (−7% on the day), 4H printing fresh lows (~$48.6k low, close 48,671). No bullish MSB, no reclaim — still a falling knife.
+Manage: BTC core = HOLD, no stop (long-term §8 cycle position; drawdowns are expected and I warned of this). $10 dry powder = PASS again (no A/B long into an accelerating downtrend; TRW survival rule). 
+Journal (§7.3): no trade, no mistakes — discipline correct (not catching the knife). Emotion: neutral; the core drawdown is within plan. Narrative: broad crypto risk-off / deleveraging, no bottom signal yet. Will keep watching for a daily change-of-character before deploying the $10.
+No place/close → no ping. Next check: Sat morning 13:13Z.

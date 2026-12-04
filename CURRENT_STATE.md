@@ -5,7 +5,7 @@
 > intent and status; it is NOT the brokerage record (that comes from
 > reconciliation).
 
-**Last updated:** 2026-12-04 (morning analysis / 13:13Z). ••••4713: BTC core 0.00075129 (cost $40) ~$38.89 (BTC ~$51.8k, −$1.11/−2.8%, hold no stop §8) + $10 cash dry powder; no open orders; total ~$48.89. REGIME: hard daily DOWNTREND BTC/ETH/SOL (all near 90d lows, no bullish MSB) → PASS, no swing long (long-only can't short; don't buy a red-daily falling knife — TRW survival rule). $10 stays dry until a daily change-of-character/reclaim. Data via CoinGecko (matches Robin). Standing auth + guardrails in RULESET; ping Tai ONLY on place/close. Cadence morning 13:13Z + evening 22:23Z. Next: evening review 22:23Z (manage core, re-scan for a bullish MSB). ⟶
+**Last updated:** 2026-12-04 (evening review / 22:23Z). ••••4713: BTC core 0.00075129 (cost $40) ~$36.06 (BTC ~$48.0k, −$3.94/−9.9%) + $10 cash; no open orders; total ~$46.06. REGIME: downtrend ACCELERATED (BTC −~7% on the day, fresh 4H lows, no bullish MSB) → PASS again, $10 stays dry (no knife-catching per TRW survival rule). BTC core HELD per §8 (no stop, drawdown expected/within plan). Data CoinGecko (matches Robin). Ping Tai ONLY on place/close. Cadence 13:13Z + 22:23Z. Next: Sat 13:13Z morning analysis — watch for a daily change-of-character/reclaim before deploying the $10. ⟶
 
 ---
 
