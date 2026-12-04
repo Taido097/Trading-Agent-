@@ -2970,3 +2970,17 @@ Tai uploaded the TRW Trading Knowledge (knowledge/TRW-Trading-Knowledge-Part1.md
 - trig_01H5y5RVG9pZuVNxudqXfmnt (open-range decision) → DISABLED (no open in 24/7 crypto).
 
 **Gates before any REAL crypto trade:** account funded (BP > $0; currently $0), TRW backtest discipline, The Challenge (30 perfect trades), start $1 risk. Real crypto overnight-hold handling TBD at funding — no real trade without it.
+
+---
+
+## TRW CRYPTO — morning analysis Fri 2026-12-04 (13:13Z)
+
+Reconcile ••••4713: BTC core 0.00075129 BTC (cost $40) now ~$38.89 (BTC mark ~$51,769) = −$1.11 (−2.8%, spread + drift; long-term hold, no action). Cash $10 (dry powder). No open orders. Total ~$48.89.
+
+Regime (CoinGecko daily, verified vs Robin): **hard daily DOWNTREND across the board.**
+- BTC ~81k → ~52k over ~12 sessions; 90d range 55.3k–87.3k, ~13% of range (near lows). 4H still printing lower (~50–52k).
+- ETH 2,400 → ~1,570 (10% of range). SOL 103 → ~66 (12% of range). Lower highs + lower lows, no bullish MSB anywhere.
+
+Decision: **PASS — no swing long.** Long-only (can't short), and TRW forbids buying a red-daily downtrend / catching a falling knife ("deeply oversold can stay oversold"; "all the ones you die in are red"). No A/B setup exists; forcing the $10 in here would be the exact mistake the ruleset guards against. Need a change of character first — a daily bullish MSB / reclaim — before any long.
+BTC core: hold through the drawdown per §8 (long-term cycle position, no stop). Expect more wobble.
+No place/close → no ping to Tai. Next check: evening 22:23Z.

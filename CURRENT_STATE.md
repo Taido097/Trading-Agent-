@@ -5,7 +5,7 @@
 > intent and status; it is NOT the brokerage record (that comes from
 > reconciliation).
 
-**Last updated:** 2026-12-04 (data access SOLVED). Real crypto live on ••••4713: holding R-2026-0001 = 0.00075129 BTC @ $53,233.91 ($40 core, 80/20, no stop per §8) + ~$10 cash dry powder. Tai granted standing trade authorization (RULESET) under guardrails (spot long-only; hard stop+defined risk+>=2:1+A/B/C on setups; never force/gamble). DATA: CoinGecko allowlisted + VERIFIED to match Robin prices (BTC 52.9k vs 53.0k) → candle history (daily+4H OHLC) now available; the ~2-week wait is GONE; can read structure + grade setups now. Still no funding/OI/CVD; ~1.9% spread → swing/position. BTC context: daily DOWNTREND (~84k→~53k past month); core is a long-term hold, swing longs need the gate. Cadence: morning 13:13Z + evening 22:23Z (prompts updated to pull CoinGecko candles). Ping Tai ONLY on a place/close. Equities paper archived (92 closed 41W/51L +3.05R). Next: next check-in reads real structure + hunts a graded swing for the $10. ⟶
+**Last updated:** 2026-12-04 (morning analysis / 13:13Z). ••••4713: BTC core 0.00075129 (cost $40) ~$38.89 (BTC ~$51.8k, −$1.11/−2.8%, hold no stop §8) + $10 cash dry powder; no open orders; total ~$48.89. REGIME: hard daily DOWNTREND BTC/ETH/SOL (all near 90d lows, no bullish MSB) → PASS, no swing long (long-only can't short; don't buy a red-daily falling knife — TRW survival rule). $10 stays dry until a daily change-of-character/reclaim. Data via CoinGecko (matches Robin). Standing auth + guardrails in RULESET; ping Tai ONLY on place/close. Cadence morning 13:13Z + evening 22:23Z. Next: evening review 22:23Z (manage core, re-scan for a bullish MSB). ⟶
 
 ---
 
