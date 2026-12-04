@@ -2,6 +2,14 @@
 
 **Status:** As of 2026-12-04, Tai uploaded `knowledge/TRW-Trading-Knowledge-Part1.md` and instructed: "use these rules only." This TRW system is now the governing trading framework. Source of truth for method = that file. This doc maps it onto the live operation and records the integration decision.
 
+## STANDING AUTHORIZATION (Tai, 2026-12-04)
+Tai: "I don't know anything, you have my permission to trade, just whatever wins and gets me money." = durable discretion to place trades on ••••4713 to grow the account, WITHOUT re-asking per trade — but ONLY inside the guardrails below. This is authority to trade, not a waiver of risk rules. Tai is not setup-literate, so: never exploit the open mandate to over-trade or gamble, be honest that no trade is a guaranteed win, protect capital first, and keep plain-language reporting.
+Guardrails that bind every trade taken under this authorization:
+- Spot long-only; no leverage, margin, options, futures, shorting. Max possible loss = cash deployed (account can never go negative).
+- Every SETUP/swing trade: defined risk FIRST, a hard stop on the exchange, target >=2:1, graded A/B/C (skip C), risk ~1-2% of account per trade, daily loss limit ~1%. The BTC 80/20 CORE hold is the exception (no stop — long-term stack, §8).
+- Never force a trade; a no-trade day is fine (§7.1). Given the ~1.9% spread + no candle data, trade few high-conviction swings, not many small ones.
+- Big/irreversible or mandate-expanding moves still get a check-in (e.g. deploying a large fraction at once, anything outside these guardrails, or lifting a safety rule).
+
 ## Standing SAFETY constraints are NOT overridden by TRW (they still bind)
 TRW reinforces most of these. They remain hard rules unless Tai explicitly says otherwise:
 - Only account 563174713 (Agentic ••••4713). Real trading BLOCKED while buying power = $0 (currently day 34).
