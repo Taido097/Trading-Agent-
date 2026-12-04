@@ -56,3 +56,12 @@ Account 563174713 ("MCP"), Crypto Account ••••3265, already onboarded, c
 - **Run TRW in PAPER on crypto** as swing/position trades (not intraday scalps): BTC/ETH/SOL + a few liquid Robinhood pairs, framed on DAILY change/levels from quotes. Each journal entry states which TRW rule is fully applied vs approximated.
 - **Missing, flagged:** intraday candle-close setups + flow module need external data (TradingView/Coinalyze/API) or are dropped for the higher-timeframe-only subset — Tai's call.
 - **Cadence:** crypto is 24/7, so the weekday 15–21Z intraday engine + 14:15/14:47Z equity-open routines no longer fit. Proposed: once/twice-daily higher-timeframe crypto check. Trigger rewrite pending Tai's OK (automation not changed unilaterally yet).
+
+## DATA UPDATE (2026-12-04) — candle data now AVAILABLE
+Tai approved adding api.coingecko.com + api.binance.com to the environment allowlist. Verified live:
+- CoinGecko (api.coingecko.com) reachable (HTTP 200). Binance geo-blocked (451) — ignore, CoinGecko suffices.
+- **Robin's crypto prices MATCH the real market** (BTC CoinGecko $52,941 vs Robin ~$53,007; ETH 1,610 vs 1,614; SOL 69.2 vs 69.3). So external candles line up with what we trade — the sandbox-price worry is RESOLVED.
+- OHLC endpoint works: /api/v3/coins/{id}/ohlc?vs_currency=usd&days=90 (daily) and days=30 (4-hourly). [ts,O,H,L,C].
+=> The earlier "no candle history" limit is LIFTED. I can now read daily/4H structure (trend/range, BOS/MSB, levels) and grade real TRW setups NOW — no multi-week wait. Still missing: funding/OI/CVD (flow module stays off). Execution/stops remain on Robin (spot long-only; ~1.9% spread still favors swing/position over scalps).
+- Coin id map (CoinGecko): BTC=bitcoin, ETH=ethereum, SOL=solana, LINK=chainlink, AVAX=avalanche-2, SUI=sui, ARB=arbitrum, OP=optimism, AAVE=aave, INJ=injective. Build others via the /coins/list lookup as needed.
+- NOTE: BTC is in a daily DOWNTREND here (~$84k a month ago -> ~$53k, ~-37%). The $40 BTC core is a long-term §8 hold (held through drawdowns by design) — not invalidated by the downtrend, but expect short-term drawdown; swing longs still require the per-trade gate + hard stop.
