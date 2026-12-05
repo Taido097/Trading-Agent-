@@ -5,7 +5,7 @@
 > intent and status; it is NOT the brokerage record (that comes from
 > reconciliation).
 
-**Last updated:** 2026-12-04 (evening review / 22:23Z). ••••4713: BTC core 0.00075129 (cost $40) ~$36.06 (BTC ~$48.0k, −$3.94/−9.9%) + $10 cash; no open orders; total ~$46.06. REGIME: downtrend ACCELERATED (BTC −~7% on the day, fresh 4H lows, no bullish MSB) → PASS again, $10 stays dry (no knife-catching per TRW survival rule). BTC core HELD per §8 (no stop, drawdown expected/within plan). Data CoinGecko (matches Robin). Ping Tai ONLY on place/close. Cadence 13:13Z + 22:23Z. Next: Sat 13:13Z morning analysis — watch for a daily change-of-character/reclaim before deploying the $10. ⟶
+**Last updated:** 2026-12-05 (Sat morning / 13:13Z). ••••4713: BTC core 0.00075129 (cost $40) ~$31.30 (BTC ~$41.7k) = −$8.70 / −21.7%; $10 cash untouched; total ~$41.30 (−$8.70 vs $50 in). No open orders. REGIME: broad crypto CRASH accelerating (BTC 59.5k→45.3k→~41.7k; ETH/SOL down hard), fresh lows, no bullish MSB → PASS, $10 stays dry (no knife-catch). BTC core: HOLD per §8 (long-term, no stop, designed to withstand 20–50% drawdowns; not panic-selling into the crash). FLAGGED to Tai this turn despite quiet rule (material >20% drawdown, beginner, real money) + re-offered choice: hold vs cut vs set a protective floor. Data CoinGecko (matches Robin). Cadence 13:13Z + 22:23Z. Next: await any Tai decision; else hold + evening review. ⟶
 
 ---
 

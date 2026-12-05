@@ -2994,3 +2994,13 @@ Structure: downtrend ACCELERATED — BTC ~$51.8k this morning → ~$48.0k now (�
 Manage: BTC core = HOLD, no stop (long-term §8 cycle position; drawdowns are expected and I warned of this). $10 dry powder = PASS again (no A/B long into an accelerating downtrend; TRW survival rule). 
 Journal (§7.3): no trade, no mistakes — discipline correct (not catching the knife). Emotion: neutral; the core drawdown is within plan. Narrative: broad crypto risk-off / deleveraging, no bottom signal yet. Will keep watching for a daily change-of-character before deploying the $10.
 No place/close → no ping. Next check: Sat morning 13:13Z.
+
+---
+
+## TRW CRYPTO — morning analysis Sat 2026-12-05 (13:13Z)
+
+Reconcile ••••4713: BTC core 0.00075129 BTC (cost $40) now ~$31.30 (BTC mark ~$41,682) = −$8.70 (−21.7%). Cash $10 (untouched). Total ~$41.30 (−$8.70 vs the $50 deposited; all loss is the BTC core, cash safe). No open orders.
+Structure: CRASH continuing/accelerating — BTC daily closes 59,553 → 45,316 → now ~41.7k; ETH ~1,277 (−9% on day), SOL ~54 (−5%). Fresh lows, no reclaim, no bullish MSB anywhere. Clear broad crypto deleveraging.
+Manage: BTC core — per TRW §8 this is a long-term cycle hold meant to withstand 20–50% drawdowns; the rule is HOLD / do not panic-sell the core into a crash. No stop by design. $10 dry powder — PASS (absolutely no long into an accelerating crash; TRW survival rule; also a weekend, §5.2 low-conviction). 
+Judgment: this is now a material drawdown (>20% on the core, day 2). It is WITHIN what TRW says to expect for the core, but it is real money and Tai is a beginner — surfacing it to Tai this turn despite the ping-only-on-fill rule, and re-offering the choice (keep holding per plan vs cut vs set a protective floor). Not selling unilaterally: selling at −21% into a crash would lock the loss and is the exact TRW mistake + outside the agreed "core rides" plan.
+No place/close.
