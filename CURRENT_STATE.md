@@ -5,7 +5,7 @@
 > intent and status; it is NOT the brokerage record (that comes from
 > reconciliation).
 
-**Last updated:** 2026-12-06 (Sun morning / 13:13Z). ••••4713: BTC core 0.00075129 (cost $40) ~$35.08 (BTC ~$46.7k) = −$4.92 / −12.3% (recovering from −18% last night); $10 cash untouched; total ~$45.08. No open orders. REGIME: BTC bouncing off the ~$41k low to ~$46.7k, 4H higher-lows, but still a relief bounce inside a daily downtrend — NO confirmed daily bullish MSB yet → PASS, $10 stays dry (watching for a real change-of-character before a swing long). BTC core HELD per §8. Awaiting Tai hold/cut/floor choice; holding as default. Data CoinGecko. Cadence 13:13Z + 22:23Z. Next: evening review 22:23Z — look for a 4H/daily bullish MSB to set up the $10. ⟶
+**Last updated:** 2026-12-06 (Sun evening / 22:23Z). ••••4713: BTC core 0.00075129 (cost $40) ~$34.77 (BTC ~$46.3k) = −$5.23 / −13.1%; $10 cash; total ~$44.77. No open orders. REGIME: BTC chopping $44–48k, 4H bounce (higher-lows) intact but daily still downtrend, no daily bullish MSB → PASS, $10 dry (need a daily change-of-character; 4H bounce alone isn't the gate). BTC core HELD per §8. Tai hold/cut/floor choice still open; holding as default. Cadence 13:13Z + 22:23Z. Next: Mon 13:13Z morning analysis — watch for a daily reclaim to deploy the $10. ⟶
 
 ---
 
