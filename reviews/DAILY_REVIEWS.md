@@ -3010,3 +3010,9 @@ Reconcile ••••4713: BTC core 0.00075129 (cost $40) ~$32.75 (BTC mark ~$4
 Structure: BTC bounced off the ~$41k low back to ~$43.6k (4H lows 42,212→43,158), but NO bullish MSB / no reclaim of a prior swing high — still a downtrend, just a dead-cat bounce so far. ETH/SOL similar.
 Manage: BTC core HOLD per §8 (slight recovery from this morning's −21.7% to −18.1%; no action). $10 dry powder PASS — a bounce is not a change of character; need a confirmed daily bullish MSB before any long. No knife-catching, no weekend forcing (§5.2).
 Tai has not yet answered the hold/cut/floor question from this morning → holding per the agreed plan (default). No place/close → no new ping (situation slightly improved vs this morning's flag).
+
+## TRW CRYPTO — morning analysis Sun 2026-12-06 (13:13Z)
+Reconcile ••••4713: BTC core 0.00075129 (cost $40) ~$35.08 (BTC mark ~$46,689) = −$4.92 (−12.3%, improving from −18% last night). Cash $10 untouched. Total ~$45.08. No open orders.
+Structure: BTC bouncing hard off the ~$41k capitulation low → ~$46.7k (+6% vs daily open 43,997); 4H printing higher lows + higher closes (42.2k→43.0k→44.0k→45.0k→now ~46.7k). BUT daily still lower-lows overall and NO confirmed daily bullish MSB / no reclaim of a prior daily swing high (~59–60k) — this is a relief bounce inside a daily downtrend, which TRW warns usually fails.
+Manage: BTC core HOLD per §8 (recovering; no action). $10 dry powder PASS — a bounce is not a change of character; buying a dead-cat in a daily downtrend is the exact mean-reversion-in-a-trend mistake. Watching for a genuine 4H→daily bullish MSB with a definable stop before deploying; tone is improving but not there yet.
+No place/close. Awaiting Tai's hold/cut/floor choice (holding per plan as default).
