@@ -5,7 +5,7 @@
 > intent and status; it is NOT the brokerage record (that comes from
 > reconciliation).
 
-**Last updated:** 2026-12-06 (Sun evening / 22:23Z). ••••4713: BTC core 0.00075129 (cost $40) ~$34.77 (BTC ~$46.3k) = −$5.23 / −13.1%; $10 cash; total ~$44.77. No open orders. REGIME: BTC chopping $44–48k, 4H bounce (higher-lows) intact but daily still downtrend, no daily bullish MSB → PASS, $10 dry (need a daily change-of-character; 4H bounce alone isn't the gate). BTC core HELD per §8. Tai hold/cut/floor choice still open; holding as default. Cadence 13:13Z + 22:23Z. Next: Mon 13:13Z morning analysis — watch for a daily reclaim to deploy the $10. ⟶
+**Last updated:** 2026-12-07 (Mon morning / 13:13Z). ••••4713: BTC core 0.00075129 (cost $40) ~$34.93 (BTC ~$46.5k) = −$5.07 / −12.7%; $10 cash (deposit fully settled); total ~$44.93. No open orders. REGIME: broad 4H bounce intact (higher-lows BTC/ETH/SOL) but PULLING BACK from the bounce high and still under a daily downtrend (no daily MSB) → PASS. Objective trigger to deploy $10: a 4H close back above ~$48.7k that holds OR a daily reclaim, stop below last 4H higher-low, tgt >=2:1. BTC core HELD per §8. Ping Tai ONLY on place/close. Cadence 13:13Z + 22:23Z. Next: evening review 22:23Z. ⟶
 
 ---
 

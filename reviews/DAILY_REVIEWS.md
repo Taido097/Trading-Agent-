@@ -3022,3 +3022,9 @@ Reconcile ••••4713: BTC core 0.00075129 (cost $40) ~$34.77 (BTC mark ~$4
 Structure: BTC chopping $44–48k; 4H holding higher-lows off the $41k low (bounce intact), but daily still downtrend — no daily bullish MSB / no reclaim of ~59–60k. Lower-timeframe bounce against a higher-timeframe downtrend = still not a TRW long.
 Manage: BTC core HOLD per §8 (steady ~−13%). $10 dry powder PASS — need a daily change-of-character before deploying; a 4H bounce alone isn't the gate. Weekend low-conviction (§5.2) reinforces patience.
 No place/close. Holding core per plan (default; Tai's hold/cut/floor choice still open).
+
+## TRW CRYPTO — morning analysis Mon 2026-12-07 (13:13Z)
+Reconcile ••••4713: BTC core 0.00075129 (cost $40) ~$34.93 (BTC mark ~$46,496) = −$5.07 (−12.7%). Cash $10. Total ~$44.93. Deposit fully settled (pending_deposits now $0). No open orders.
+Structure: 4H bounce intact & broad (BTC 43k→48.7k then pulling back to ~46.5k; ETH & SOL same shape — higher-lows off the capitulation low). BUT: (a) daily still a downtrend, no daily bullish MSB; (b) right now price is PULLING BACK from the bounce high, not breaking out. So still not an A/B long.
+Watch-trigger (objective, so next pass can act): deploy the $10 on a confirmed continuation — a 4H close back above the bounce's local high (~BTC $48.7k) that holds, OR a daily reclaim of a prior daily swing high; stop below the last 4H higher-low; target >=2:1. Until one of those prints = PASS.
+Manage: BTC core HOLD per §8. $10 PASS. No place/close. (Tai hold/cut/floor choice still open; holding as default.)
