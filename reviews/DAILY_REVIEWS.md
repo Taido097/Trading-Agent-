@@ -3028,3 +3028,9 @@ Reconcile ••••4713: BTC core 0.00075129 (cost $40) ~$34.93 (BTC mark ~$4
 Structure: 4H bounce intact & broad (BTC 43k→48.7k then pulling back to ~46.5k; ETH & SOL same shape — higher-lows off the capitulation low). BUT: (a) daily still a downtrend, no daily bullish MSB; (b) right now price is PULLING BACK from the bounce high, not breaking out. So still not an A/B long.
 Watch-trigger (objective, so next pass can act): deploy the $10 on a confirmed continuation — a 4H close back above the bounce's local high (~BTC $48.7k) that holds, OR a daily reclaim of a prior daily swing high; stop below the last 4H higher-low; target >=2:1. Until one of those prints = PASS.
 Manage: BTC core HOLD per §8. $10 PASS. No place/close. (Tai hold/cut/floor choice still open; holding as default.)
+
+## TRW CRYPTO — evening review Mon 2026-12-07 (22:23Z)
+Reconcile ••••4713: BTC core 0.00075129 (cost $40) ~$35.82 (BTC mark ~$47,673) = −$4.18 (−10.5%). Cash $10. Total ~$45.82. No open orders.
+Structure: BTC coiling tight ~47.5–47.7k just UNDER the ~$48.7k bounce-high resistance; 4H uptrend intact but no breakout and no daily reclaim yet. Trigger (4H close >~$48.7k hold OR daily reclaim) NOT met.
+Manage: BTC core HOLD per §8 (recovered to ~−10.5%). $10 dry powder PASS — coiling under resistance is a watch, not an entry. If it breaks ~$48.7k and holds, that's the B-setup to deploy with a stop under ~$45.5k.
+No place/close. Holding core per plan.
