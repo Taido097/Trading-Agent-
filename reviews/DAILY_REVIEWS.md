@@ -3034,3 +3034,9 @@ Reconcile ••••4713: BTC core 0.00075129 (cost $40) ~$35.82 (BTC mark ~$4
 Structure: BTC coiling tight ~47.5–47.7k just UNDER the ~$48.7k bounce-high resistance; 4H uptrend intact but no breakout and no daily reclaim yet. Trigger (4H close >~$48.7k hold OR daily reclaim) NOT met.
 Manage: BTC core HOLD per §8 (recovered to ~−10.5%). $10 dry powder PASS — coiling under resistance is a watch, not an entry. If it breaks ~$48.7k and holds, that's the B-setup to deploy with a stop under ~$45.5k.
 No place/close. Holding core per plan.
+
+## TRW CRYPTO — morning analysis Tue 2026-12-08 (13:13Z)
+Reconcile ••••4713: BTC core 0.00075129 (cost $40) ~$35.65 (BTC mark ~$47,451) = −$4.35 (−10.9%). Cash $10. Total ~$45.65. No open orders.
+Structure: BTC still coiling ~47–48k just UNDER the ~$48.7k bounce-high resistance (4H last-10 closes ~46.4k→47.8k; window lo ~45.6k / hi ~48.7k). 4H uptrend intact but NO breakout and NO daily reclaim — the coil is now 24h+ without resolving up, and the broker spread is wide (bid 46,998 / ask 47,904). ETH ~1,458 and SOL faded a touch (~60.3 from 62.9) — no leadership. Trigger (4H close >~$48.7k that holds OR daily reclaim) NOT met.
+Manage: BTC core HOLD per §8. $10 dry powder PASS — a tightening coil under resistance is a watch, not an entry; buying inside the range (not on the breakout) is the exact mistake TRW warns against. If it breaks ~$48.7k and a 4H closes/holds above, that's the B-setup to deploy $10 with a hard stop under ~$45.5k, tgt >=2:1.
+No place/close. Holding core per plan (Tai's hold/cut/floor choice still open; holding as default).
