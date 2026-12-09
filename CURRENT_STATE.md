@@ -5,7 +5,7 @@
 > intent and status; it is NOT the brokerage record (that comes from
 > reconciliation).
 
-**Last updated:** 2026-12-08 (Tue evening / 22:23Z). ••••4713: BTC core 0.00075129 (cost $40) ~$35.58 (BTC ~$47.36k) = −$4.42 / −11.0%; $10 cash; total ~$45.58. No open orders. REGIME: BTC range-bound ~46.4–47.9k under ~$48.7k resistance (36h+ unresolved; highest 4H close all day 47.85k); daily still a firm downtrend, NO reclaim; ETH/SOL weakening into the close, no leadership → PASS, $10 dry (2nd session running). Trigger to deploy: 4H close >~$48.7k that holds (stop <~$45.5k, tgt >=2:1) OR daily reclaim. BTC core HELD per §8. Ping Tai ONLY on place/close. Cadence 13:13Z + 22:23Z. Next: Wed 13:13Z morning analysis. ⟶
+**Last updated:** 2026-12-09 (Wed morning / 13:13Z). ••••4713: BTC core 0.00075129 (cost $40) ~$37.27 (BTC ~$49.6k) = −$2.73 / −6.8% (recovering); $10 cash; total ~$47.27. No open orders. REGIME: BTC BREAKING ~$48.7k ceiling LIVE (mark 49.6k) — but last CLOSED 4H candle 48,241 (still under); 12:00–16:00Z 4H candle in progress, closes 16:00Z. Level rejected 12-07, so intra-candle poke ≠ confirmation → PASS (rule = 4H CLOSE >~$48.7k that holds). ETH +3.7% / SOL +4% confirming. ACTIVE WATCH: self-check scheduled ~16:30Z (after 16:00Z 4H close); if a 4H closes >~$48.7k and HOLDS → deploy $10 B-swing, stop <~$46.8k (last 4H higher-low), tgt >=2:1 ONLY if R:R still clears 2:1 at entry (watch wide spread + 56–60k overhead). BTC core HELD per §8. Ping Tai ONLY on place/close. Cadence 13:13Z + 22:23Z + ad-hoc 16:30Z check today. Next: 16:30Z breakout-confirmation check. ⟶
 
 ---
 
