@@ -3082,3 +3082,11 @@ Structure: DAILY (4-day) still a clear DOWNTREND — recent closes 73.7k→64k�
 GATE 0 (WITH-THE-TREND, mandatory): daily is a downtrend → BLOCKED. No swing long permitted regardless of any 4H signal. → PASS.
 Decision: PASS. This is the new gate working exactly as intended — and it's immediately vindicated: price rolled back under the breakout level, so a counter-trend 4H dip-buy here (the Dec 9 mistake) would be walking into the same loss. Hold the $9.52 dry. BTC core HOLD per §8 (no weekly top signal; just riding the recovery/chop). ETH ~$1,477 / SOL ~$60.2 — soft, no leadership. No place/close → no ping.
 Next buy requires the DAILY to flip: a daily close reclaiming a prior daily swing high that holds (change-of-character up), THEN a 4H A/B entry. Until then, PASS every pass.
+
+## TRW CRYPTO — evening review Thu 2026-12-10 (22:23Z)
+Reconcile ••••4713: BTC core 0.00075129 (cost $40) ~$35.61 (BTC mark ~$47,405) = −$4.39 (−11.0%). Cash $9.52. Total ~$45.13. Overall vs $50 ≈ −$4.87. No open swings/orders.
+Structure: DAILY still a DOWNTREND, pressing lower — BTC faded from ~$48.4k (AM) to ~$47.4k (−2.8% on the day), back toward the lower end of the post-capitulation range. Price is below the 50/100/200 EMAs (all sloping down, fanned bearishly). 4H lower-highs continuing (50.5k→47.4k). ETH ~$1,462 / SOL ~$58.9 — both down ~1–3%, no leadership.
+GATE 0 (with-the-trend): daily downtrend → BLOCKED → PASS. No swing. Second clean PASS of the day under the new gate; it keeps us out of a knife that's still falling.
+Emotion/discipline (§7.3): calm, zero FOMO, no urge to "do something" on a red day — exactly right. The right move on a downtrend day is nothing. Win = patience + capital preserved. No open trades to grade.
+Manage: BTC core HOLD per §8 (long-term stack rides the drawdown; no weekly top signal — this is a continuation of the existing down-leg, not a new top). $9.52 stays dry. No place/close → no ping.
+Next buy still requires a DAILY change-of-character up (daily close reclaiming a prior swing high that holds) → then a 4H A/B entry. Until then, PASS.
