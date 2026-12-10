@@ -2,6 +2,8 @@
 
 **Status:** As of 2026-12-04, Tai uploaded `knowledge/TRW-Trading-Knowledge-Part1.md` and instructed: "use these rules only." This TRW system is now the governing trading framework. Source of truth for method = that file. This doc maps it onto the live operation and records the integration decision.
 
+**Part 2 added 2026-12-10:** Tai uploaded `knowledge/TRW-Trading-Knowledge-Part2-Updated.md` (the Dec 7 Part 2 delivery + Dec 6–9 lessons appended as §12–16). It is the application layer — daily/weekly/workshop lessons, backtesting discipline (White/Blue Belt, 100-backtest rule, change-one-thing iteration), event-driven setups, cycle/portfolio framework, and dated market reads. PRECEDENCE: Part 1 governs the core method; Part 2 refines/adds and does not replace Part 1 unless a Part 2 section explicitly revises it. All dated levels in Part 2 are examples as of their recording date (mostly Oct 2024–Dec 2026) — re-derive from live charts before trading, never trade a stale level. Known gaps flagged in the file itself (see its §16); treat anything not in the file as not-yet-known, not as license to improvise.
+
 ## STANDING AUTHORIZATION (Tai, 2026-12-04)
 Tai: "I don't know anything, you have my permission to trade, just whatever wins and gets me money." = durable discretion to place trades on ••••4713 to grow the account, WITHOUT re-asking per trade — but ONLY inside the guardrails below. This is authority to trade, not a waiver of risk rules. Tai is not setup-literate, so: never exploit the open mandate to over-trade or gamble, be honest that no trade is a guaranteed win, protect capital first, and keep plain-language reporting.
 Guardrails that bind every trade taken under this authorization:
