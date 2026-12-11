@@ -3090,3 +3090,11 @@ GATE 0 (with-the-trend): daily downtrend → BLOCKED → PASS. No swing. Second 
 Emotion/discipline (§7.3): calm, zero FOMO, no urge to "do something" on a red day — exactly right. The right move on a downtrend day is nothing. Win = patience + capital preserved. No open trades to grade.
 Manage: BTC core HOLD per §8 (long-term stack rides the drawdown; no weekly top signal — this is a continuation of the existing down-leg, not a new top). $9.52 stays dry. No place/close → no ping.
 Next buy still requires a DAILY change-of-character up (daily close reclaiming a prior swing high that holds) → then a 4H A/B entry. Until then, PASS.
+
+## TRW CRYPTO — morning analysis Fri 2026-12-11 (13:13Z)
+Reconcile ••••4713: BTC core 0.00075129 (cost $40) ~$35.11 (BTC mark ~$46,740) = −$4.89 (−12.2%). Cash $9.52. Total ~$44.64. Overall vs $50 ≈ −$5.36. No open swings/orders.
+Structure: DAILY DOWNTREND continuing — BTC drifted down overnight ~$47.4k→$46.7k, now grinding toward the lower post-capitulation range ($41–45k). Price below the 50/100/200 EMAs (still fanned bearishly, all down-sloping). No higher-high, no daily reclaim, no change-of-character. 4H lower-highs intact. ETH ~$1,452 / SOL ~$57.3 — both still soft/leaking, SOL notably weak.
+GATE 0 (with-the-trend): daily downtrend → BLOCKED → PASS. No swing. 3rd straight PASS under the gate; all three correct — price has only gone lower, so every PASS saved a loss.
+Emotion/discipline (§7.3): steady. A multi-day grind-down is precisely when discipline pays — no boredom trades, no bottom-picking. "Don't catch a falling knife" (§8) in force. Win = capital preserved through a −3 to −4% week in BTC. No open trades to grade.
+Manage: BTC core HOLD per §8 (down-leg continuation, not a new top; long-term stack rides it). $9.52 dry. No place/close → no ping.
+Still waiting on a DAILY change-of-character up (daily close reclaiming a prior swing high that holds) before any 4H A/B entry. Until then, PASS.
