@@ -3114,3 +3114,11 @@ GATE 0 (with-the-trend): daily downtrend → BLOCKED → PASS. 5th straight PASS
 Emotion/discipline (§7.3): a small green bounce is the tempting trap — this is exactly when the gate earns its keep. Not chasing. Weekend low-conviction (§5.2) another reason to sit. Win = discipline, capital intact. No open trades to grade.
 Manage: BTC core HOLD per §8 (down-leg; stack rides). $9.52 dry. No place/close → no ping.
 WATCH: if the current 4-day candle can CLOSE back above ~$48.7k (the last lower-high) and hold, that would be the first daily change-of-character — only THEN hunt a 4H A/B entry. Not there yet.
+
+## TRW CRYPTO — evening review Sat 2026-12-12 (22:23Z)
+Reconcile ••••4713: BTC core 0.00075129 (cost $40) ~$36.09 (BTC mark ~$48,041) = −$3.91 (−9.8%). Cash $9.52. Total ~$45.61. Overall vs $50 ≈ −$4.39. No open swings/orders.
+Structure: bounce extended slightly — BTC ~$47.7k→$48.0k through the day, now creeping toward the ~$48.7k watch line (the last daily lower-high). Still BELOW it; DAILY remains a downtrend (no higher-high, no reclaim, no change-of-character yet). 4H is grinding up off the lows but it's a counter-trend bounce until the daily flips. ETH ~$1,468 / SOL ~$57.5 — firmer but no leadership.
+GATE 0 (with-the-trend): daily downtrend → BLOCKED → PASS. 6th straight PASS.
+Status: "getting warmer" — BTC is within ~$650 of the $48.7k trigger level. This is the first pass where the watch level is genuinely in reach. Still NOT met: need a 4-day CLOSE above ~$48.7k that HOLDS to call a daily change-of-character, THEN a 4H A/B entry (stop<entry, tgt>=2:1). A wick to 48.7k is not a close; do not front-run it (the Dec 9 lesson).
+Emotion/discipline (§7.3): steady; noting the approach without acting early. No open trades to grade. Weekend low-conviction still applies.
+Manage: BTC core HOLD per §8. $9.52 dry. No place/close → no ping.
