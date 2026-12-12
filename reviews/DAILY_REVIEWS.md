@@ -3106,3 +3106,11 @@ GATE 0 (with-the-trend): daily downtrend → BLOCKED → PASS. 4th straight PASS
 Emotion/discipline (§7.3): calm, nothing to do and that's fine. Flat day in a downtrend = no edge, no trade. Weekend low-conviction (§5.2) reinforces sitting out. Win = capital preserved, no forced trades. No open trades to grade.
 Manage: BTC core HOLD per §8 (down-leg continuation; long-term stack rides it). $9.52 dry. No place/close → no ping.
 Still waiting on a DAILY change-of-character up before any 4H A/B entry. Until then, PASS.
+
+## TRW CRYPTO — morning analysis Sat 2026-12-12 (13:13Z)
+Reconcile ••••4713: BTC core 0.00075129 (cost $40) ~$35.84 (BTC mark ~$47,703) = −$4.16 (−10.4%). Cash $9.52. Total ~$45.36. Overall vs $50 ≈ −$4.64. No open swings/orders.
+Structure: small overnight bounce — BTC ~$46.6k→$47.7k (+0.3% on the day). BUT the DAILY (4-day) is STILL a downtrend: descending highs (74.7k→65.9k→64.0k→64.4k→62.1k→61.4k→48.7k) and lows (63.4k→62.1k→55.3k→57.3k→57.8k→42.6k→41.0k). The bounce to 47.7k has NOT reclaimed any prior daily swing high (last lower-high ~48.7k) → no higher-high, no change-of-character. A green day inside a downtrend ≠ a trend turn (the exact lesson that cost the Dec 9 loss). ETH ~$1,466 / SOL ~$57.9 — small green, no leadership.
+GATE 0 (with-the-trend): daily downtrend → BLOCKED → PASS. 5th straight PASS under the gate.
+Emotion/discipline (§7.3): a small green bounce is the tempting trap — this is exactly when the gate earns its keep. Not chasing. Weekend low-conviction (§5.2) another reason to sit. Win = discipline, capital intact. No open trades to grade.
+Manage: BTC core HOLD per §8 (down-leg; stack rides). $9.52 dry. No place/close → no ping.
+WATCH: if the current 4-day candle can CLOSE back above ~$48.7k (the last lower-high) and hold, that would be the first daily change-of-character — only THEN hunt a 4H A/B entry. Not there yet.
