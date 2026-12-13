@@ -3122,3 +3122,11 @@ GATE 0 (with-the-trend): daily downtrend → BLOCKED → PASS. 6th straight PASS
 Status: "getting warmer" — BTC is within ~$650 of the $48.7k trigger level. This is the first pass where the watch level is genuinely in reach. Still NOT met: need a 4-day CLOSE above ~$48.7k that HOLDS to call a daily change-of-character, THEN a 4H A/B entry (stop<entry, tgt>=2:1). A wick to 48.7k is not a close; do not front-run it (the Dec 9 lesson).
 Emotion/discipline (§7.3): steady; noting the approach without acting early. No open trades to grade. Weekend low-conviction still applies.
 Manage: BTC core HOLD per §8. $9.52 dry. No place/close → no ping.
+
+## TRW CRYPTO — morning analysis Sun 2026-12-13 (13:13Z)
+Reconcile ••••4713: BTC core 0.00075129 (cost $40) ~$35.85 (BTC mark ~$47,717) = −$4.15 (−10.4%). Cash $9.52. Total ~$45.37. Overall vs $50 ≈ −$4.63. No open swings/orders.
+Structure: THE WATCH LEVEL REJECTED AGAIN. BTC pushed up toward ~$48.7k overnight (4H high ~48,636; the forming 4-day candle even wicked to 50,990) but FADED back — 4H last-10 closes 46947→…→48636→47672, now ~$47.7k, back under the level. The current 4-day candle: H 50,990 / L 45,677 / C 47,609 — a wick above the prior lower-high (48,702) that did NOT hold into the close. DAILY remains a downtrend (lower-highs/lower-lows; close 47,609 still far below the 59–61k swing highs). NO confirmed close-and-hold above ~48.7k → NO change-of-character. ETH ~$1,473 / SOL ~$57.4 — flat/soft.
+GATE 0 (with-the-trend): daily downtrend → BLOCKED → PASS. 7th straight PASS.
+VINDICATION: this is textbook why I don't front-run the level. Had I bought as BTC "approached" $48.7k last night, I'd be underwater now after the fade. A wick ≠ a close-and-hold (the Dec 9 lesson, reinforced). The gate + "wait for the close" rule just saved another loss.
+Emotion/discipline (§7.3): calm, patient; the near-miss didn't pull me in. No open trades to grade.
+Manage: BTC core HOLD per §8. $9.52 dry. No place/close → no ping. Trigger unchanged: a 4-day CLOSE above ~$48.7k that HOLDS → then a 4H A/B entry (stop<entry, tgt>=2:1).
