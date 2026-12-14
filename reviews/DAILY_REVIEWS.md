@@ -3146,3 +3146,11 @@ GATE 0 (with-the-trend): daily downtrend → BLOCKED → PASS. 9th straight PASS
 VINDICATION (again): the $48.7k approach was a false alarm — anyone who bought the "getting close" would now be down ~4%. Waiting for the close-and-hold saved it a second time.
 Emotion/discipline (§7.3): steady; the failed bounce doesn't change the plan. No open trades to grade.
 Manage: BTC core HOLD per §8 (drawdown back to ~−12%; down-leg continuation, not a new top — no action). $9.52 dry. No place/close → no ping. Trigger unchanged: a 4-day CLOSE above ~$48.7k that HOLDS → then a 4H A/B entry (stop<entry, tgt>=2:1).
+
+## TRW CRYPTO — evening review Mon 2026-12-14 (22:23Z)
+Reconcile ••••4713: BTC core 0.00075129 (cost $40) ~$34.79 (BTC mark ~$46,310) = −$5.21 (−13.0%). Cash $9.52. Total ~$44.31. Overall vs $50 ≈ −$5.69. No open swings/orders.
+Structure: downtrend continuing — BTC ~$46.3k (−2% on the day), extending the roll-down from the failed $48.7k push. DAILY still a clear downtrend (no reclaim, no change-of-character). ETH ~$1,422 (−3.4%, weakest) / SOL ~$56.3 (−2.7%) — alts leading lower, risk-off tone.
+GATE 0 (with-the-trend): daily downtrend → BLOCKED → PASS. 10th straight PASS.
+Emotion/discipline (§7.3): calm through a red day; nothing to do. The point of the gate is precisely days like this. No open trades to grade.
+Manage: BTC core HOLD per §8 (drawdown ~−13%, within the expected 20–50% core tolerance; down-leg continuation, not a new top — no action, no stop on the core). $9.52 dry. No place/close → no ping.
+Trigger unchanged: a 4-day CLOSE above ~$48.7k that HOLDS → then a 4H A/B entry (stop<entry, tgt>=2:1). Still well below.
