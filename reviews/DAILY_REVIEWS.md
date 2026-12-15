@@ -3162,3 +3162,11 @@ GATE 0 (with-the-trend): daily downtrend → BLOCKED → PASS. 11th straight PAS
 Emotion/discipline (§7.3): steady through the deepening drawdown. The temptation on a −14% core is to "do something" — correct action is still nothing; the core is a long-term §8 hold with no stop, built to ride 20–50% drawdowns. No open trades to grade.
 Manage: BTC core HOLD per §8 (−14%, within tolerance). $9.52 dry — and notably, holding cash through this down-week is exactly why the account isn't down more. No place/close → no ping.
 Trigger unchanged: a 4-day CLOSE above ~$48.7k that HOLDS → then a 4H A/B entry (stop<entry, tgt>=2:1). Far below now.
+
+## TRW CRYPTO — evening review Tue 2026-12-15 (22:23Z)
+Reconcile ••••4713: BTC core 0.00075129 (cost $40) ~$34.02 (BTC mark ~$45,281) = −$5.98 (−14.9%). Cash $9.52. Total ~$43.54. Overall vs $50 ≈ −$6.46. No open swings/orders.
+Structure: downtrend intact — BTC chopping ~$45.3k after the morning's lower low (~$44.7k); no recovery, hovering near the lows. DAILY firmly a downtrend (lower-highs/lower-lows; current 4-day candle pressing its low; no reclaim, no change-of-character). ETH ~$1,403 / SOL ~$55.6 — both near lows, soft.
+GATE 0 (with-the-trend): daily downtrend → BLOCKED → PASS. 12th straight PASS.
+Emotion/discipline (§7.3): steady. Core now ~−15% — still well inside the §8 20–50% drawdown tolerance for a long-term hold; no stop, no action, no panic. The discipline is the whole product on a week like this. No open trades to grade.
+Manage: BTC core HOLD per §8. $9.52 dry (preserving it through the drawdown is doing its job — the cash half of the account is flat while the market bleeds). No place/close → no ping.
+Trigger unchanged: a 4-day CLOSE above ~$48.7k that HOLDS → then a 4H A/B entry (stop<entry, tgt>=2:1). Far below; patience.
