@@ -3181,3 +3181,14 @@ Trigger unchanged: a 4-day CLOSE above ~$48.7k that HOLDS → then a 4H A/B entr
 - **Core (§8)**: −17.6% drawdown, still well inside the 20–50% tolerance band. No stop, no action — long-term hold rides it.
 - **Action**: none. Did not deploy the $9.52. No ping to Tai (no place/close).
 - **Trigger**: unchanged — need a 4-day CLOSE above ~$48.7k that HOLDS, then a 4H A/B entry (stop<entry, target ≥2:1). Price ~$4.8k below the line.
+
+
+### 2026-12-16 (Wed) 22:23Z — evening pass — PASS #14
+- **Account**: BTC core 0.00075129 (cost $40) now ~$33.03 at BTC mark ~$43,964 = −$6.97 / −17.4%. Cash $9.52. Total $42.55 (vs $50 start, −$7.45). No open swings/orders.
+- **Daily structure**: downtrend intact. Last two 4-day closes $47,293 / $47,609, both below the $48,700 permission line. Lower-highs, lower-lows; no reclaim, no change-of-character.
+- **4H**: fresh lower lows through the session (wicked ~$42,516, closes drifting $44k→$43.75k). Confirms the down-leg; no 4H reversal structure, and the daily gate is shut regardless.
+- **ETH** ~$1,350, **SOL** ~$54.2 — both still sliding with BTC.
+- **Gate**: WITH-THE-TREND = BLOCKED → **PASS**. 14th straight. Nothing to manage (no open swing); core just rides per §8.
+- **Emotion/mistakes**: calm, no itch to bottom-fish. No mistakes — this is the gate working exactly as designed through a sustained down-week. The temptation on a −17% core is to 'average down' with the $9.52; resisted — that cash is for a confirmed turn, not a falling knife.
+- **Action**: none. Did not deploy the $9.52. No ping to Tai (no place/close).
+- **Trigger**: unchanged — need a 4-day CLOSE above ~$48.7k that HOLDS, then a 4H A/B entry (stop<entry, target ≥2:1). Price ~$4.7k below the line.
