@@ -3170,3 +3170,14 @@ GATE 0 (with-the-trend): daily downtrend → BLOCKED → PASS. 12th straight PAS
 Emotion/discipline (§7.3): steady. Core now ~−15% — still well inside the §8 20–50% drawdown tolerance for a long-term hold; no stop, no action, no panic. The discipline is the whole product on a week like this. No open trades to grade.
 Manage: BTC core HOLD per §8. $9.52 dry (preserving it through the drawdown is doing its job — the cash half of the account is flat while the market bleeds). No place/close → no ping.
 Trigger unchanged: a 4-day CLOSE above ~$48.7k that HOLDS → then a 4H A/B entry (stop<entry, tgt>=2:1). Far below; patience.
+
+
+### 2026-12-16 (Wed) 13:13Z — morning pass — PASS #13
+- **Account**: BTC core 0.00075129 (cost $40) now ~$32.95 at BTC mark ~$43,864 = −$7.05 / −17.6%. Cash $9.52. Total $42.47 (vs $50 start, −$7.53). No open swings/orders.
+- **Daily structure**: downtrend intact and deepening. Last two 4-day closes $47,293 / $47,609, both below the $48,700 permission line. Lower-highs, lower-lows; no daily reclaim, no change-of-character. BTC fell again overnight (open $44,996 → mark $43,864).
+- **4H**: irrelevant for entry today — the daily gate is shut, so no 4H breakout qualifies.
+- **ETH** ~$1,371, **SOL** ~$55.1 — both pinned near lows, same downtrend.
+- **Gate**: WITH-THE-TREND = BLOCKED → **PASS**. 13th straight. The cash half staying flat while BTC bleeds is exactly the behavior the gate is for.
+- **Core (§8)**: −17.6% drawdown, still well inside the 20–50% tolerance band. No stop, no action — long-term hold rides it.
+- **Action**: none. Did not deploy the $9.52. No ping to Tai (no place/close).
+- **Trigger**: unchanged — need a 4-day CLOSE above ~$48.7k that HOLDS, then a 4H A/B entry (stop<entry, target ≥2:1). Price ~$4.8k below the line.
