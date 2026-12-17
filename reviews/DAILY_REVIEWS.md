@@ -3203,3 +3203,14 @@ Trigger unchanged: a 4-day CLOSE above ~$48.7k that HOLDS → then a 4H A/B entr
 - **Core (§8)**: −14.4% drawdown, inside tolerance. No stop, no action.
 - **Action**: none. Did not deploy the $9.52, did not chase. No ping to Tai (no place/close).
 - **Trigger**: unchanged — need a 4-day CLOSE above ~$48.7k that HOLDS, then a 4H A/B entry (stop<entry, target ≥2:1). Price ~$3.1k below the line and the current 4-day candle won't close for a few days.
+
+
+### 2026-12-17 (Thu) 22:23Z — evening pass — PASS #16
+- **Account**: BTC core 0.00075129 (cost $40) now ~$34.26 at BTC mark ~$45,604 = −$5.74 / −14.3%. Cash $9.52. Total $43.78 (vs $50 start, −$6.22). No open swings/orders.
+- **Daily structure**: still a downtrend. Current 4-day candle's close proxy ~$43,994 is a lower low; price sits below the $48,700 reclaim line. No change-of-character yet.
+- **4H**: has now built three green bars off $42,516 up to ~$45,860 (ETH leading, +~5% today to $1,473). A proper counter-trend recovery — but it's still a recovery *inside* a daily downtrend.
+- **Gate**: WITH-THE-TREND = BLOCKED → **PASS**. 16th straight. Nothing to manage (no open swing); core rides per §8.
+- **Emotion/mistakes/learns**: discipline holding. Noting the shift to watch: the bounce is the first with any follow-through in 2+ weeks. If it keeps building and the daily *closes* back above ~$48.7k and holds, the gate could finally open and the $9.52 gets a real A/B setup. Still NOT there — a 4H pop is not a daily reclaim. No mistakes; patience is the trade.
+- **Core (§8)**: −14.3% drawdown, inside tolerance. No stop, no action.
+- **Action**: none. Did not deploy the $9.52. No ping to Tai (no place/close).
+- **Trigger**: unchanged — a 4-day CLOSE above ~$48.7k that HOLDS, then a 4H A/B entry (stop<entry, target ≥2:1). ~$3.1k below the line; the current 4-day candle closes in a few days.
