@@ -3192,3 +3192,14 @@ Trigger unchanged: a 4-day CLOSE above ~$48.7k that HOLDS → then a 4H A/B entr
 - **Emotion/mistakes**: calm, no itch to bottom-fish. No mistakes — this is the gate working exactly as designed through a sustained down-week. The temptation on a −17% core is to 'average down' with the $9.52; resisted — that cash is for a confirmed turn, not a falling knife.
 - **Action**: none. Did not deploy the $9.52. No ping to Tai (no place/close).
 - **Trigger**: unchanged — need a 4-day CLOSE above ~$48.7k that HOLDS, then a 4H A/B entry (stop<entry, target ≥2:1). Price ~$4.7k below the line.
+
+
+### 2026-12-17 (Thu) 13:13Z — morning pass — PASS #15
+- **Account**: BTC core 0.00075129 (cost $40) now ~$34.25 at BTC mark ~$45,584 = −$5.75 / −14.4% (improved from −17% as BTC bounced). Cash $9.52. Total $43.77 (vs $50 start, −$6.23). No open swings/orders.
+- **Daily structure**: downtrend confirmed and extended. NEW 4-day close $43,994 — a fresh lower low vs the prior $47,293/$47,609 closes. Still lower-highs, lower-lows; no reclaim of $48.7k, no change-of-character.
+- **4H**: bounced hard off $42,516 → back to ~$45,584 (ETH $1,440, SOL $57 up with it). This is a RELIEF BOUNCE, not a trend change — it's happening under a falling daily.
+- **Gate**: WITH-THE-TREND = BLOCKED → **PASS**. 15th straight. This is the textbook trap: a tempting green 4H pop while the daily is still making lower lows. Chasing it is the exact Dec 9 counter-trend mistake. No bite.
+- **Emotion/mistakes**: the bounce creates FOMO ('it's turning, get in before it runs'). Named it, ignored it — a one-day bounce is not the daily reclaim the rule requires. No mistakes.
+- **Core (§8)**: −14.4% drawdown, inside tolerance. No stop, no action.
+- **Action**: none. Did not deploy the $9.52, did not chase. No ping to Tai (no place/close).
+- **Trigger**: unchanged — need a 4-day CLOSE above ~$48.7k that HOLDS, then a 4H A/B entry (stop<entry, target ≥2:1). Price ~$3.1k below the line and the current 4-day candle won't close for a few days.
