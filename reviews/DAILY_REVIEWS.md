@@ -3214,3 +3214,14 @@ Trigger unchanged: a 4-day CLOSE above ~$48.7k that HOLDS → then a 4H A/B entr
 - **Core (§8)**: −14.3% drawdown, inside tolerance. No stop, no action.
 - **Action**: none. Did not deploy the $9.52. No ping to Tai (no place/close).
 - **Trigger**: unchanged — a 4-day CLOSE above ~$48.7k that HOLDS, then a 4H A/B entry (stop<entry, target ≥2:1). ~$3.1k below the line; the current 4-day candle closes in a few days.
+
+
+### 2026-12-18 (Fri) 13:13Z — morning pass — PASS #17
+- **Account**: BTC core 0.00075129 (cost $40) now ~$33.06 at BTC mark ~$44,001 = −$6.94 / −17.4%. Cash $9.52. Total $42.58 (vs $50 start, −$7.42).
+- **Daily structure**: still a downtrend. Current 4-day proxy close ~$43,994 (lower low); below $48,700; no change-of-character.
+- **4H**: the 3-bar relief bounce stalled at ~$46,436 and reversed — back down to ~$44,000 (ETH/SOL gave back their pops too). Counter-trend bounce has failed, as these tend to inside a downtrend.
+- **Gate**: WITH-THE-TREND = BLOCKED → **PASS**. 17th straight.
+- **Emotion/mistakes/learns**: good lesson reinforced. Last night I flagged the bounce as 'worth watching the upside' — and it faded within 12 hours. Had the gate been looser (or had I chased), that would've been another counter-trend loss like Dec 9. The rule's insistence on a *daily close* above the line, not a 4H pop, just saved a trade. Patience paid again. No mistakes.
+- **Core (§8)**: −17.4% drawdown, inside tolerance. No stop, no action.
+- **Action**: none. Did not deploy the $9.52. No ping to Tai (no place/close).
+- **Trigger**: unchanged — 4-day CLOSE above ~$48.7k that HOLDS, then a 4H A/B entry (stop<entry, target ≥2:1). ~$4.7k below.
