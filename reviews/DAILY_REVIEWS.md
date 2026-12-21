@@ -3225,3 +3225,15 @@ Trigger unchanged: a 4-day CLOSE above ~$48.7k that HOLDS → then a 4H A/B entr
 - **Core (§8)**: −17.4% drawdown, inside tolerance. No stop, no action.
 - **Action**: none. Did not deploy the $9.52. No ping to Tai (no place/close).
 - **Trigger**: unchanged — 4-day CLOSE above ~$48.7k that HOLDS, then a 4H A/B entry (stop<entry, target ≥2:1). ~$4.7k below.
+
+
+### 2026-12-21 (Mon) 13:13Z — CATCH-UP pass (session was offline ~2.5 days)
+- **Session outage**: the container was rebuilt over the weekend; the 6 scheduled passes from Fri 2026-12-18 22:23Z through Mon 2026-12-21 13:13Z fired into a dead session and queued. Caught up here in ONE live pass rather than fabricating six backdated entries. Because no swing was ever open and the gate never opened, no action was missed — every one of those passes would have been a PASS.
+- **Account (live now)**: BTC core 0.00075129 (cost $40) ~$33.86 at BTC mark ~$45,071 = −$6.14 / −15.4%. Cash $9.52. Total $43.38 (vs $50 start, −$6.62). No open swings/orders.
+- **Daily structure**: still a downtrend. 4-day closes $47,293 → $47,609 → $43,994 → $46,415 (latest closed up, but the latest 4-day HIGH $47,397 is a lower high vs the prior $48,652). No close above $48,700; no change-of-character.
+- **4H**: weekend recovery off ~$42.5k up to ~$47.3k, then faded to ~$45,134; now ~$45,071. Base-building/chop, not a trend reversal.
+- **Gate**: WITH-THE-TREND = BLOCKED → **PASS**.
+- **Emotion/mistakes/learns**: no FOMO despite the weekend bounce; the lower-high range confirms the gate is right to stay shut. Operational note: a multi-day outage is a real risk for a time-based agent — mitigated here only because the strategy holds no stops on swings (none were open) and the BTC core has no stop by design (§8), so an offline window cannot miss a stop-out. If a swing were ever open during an outage, its exchange-side hard stop (always placed at entry) is what protects it, not this session. That is exactly why the ruleset mandates attaching the stop on the exchange immediately, not managing exits manually.
+- **Core (§8)**: −15.4%, inside tolerance. No stop, no action.
+- **Action**: none. $9.52 still dry. No ping to Tai (no place/close).
+- **Trigger**: unchanged — a 4-day CLOSE above ~$48.7k that HOLDS, then a 4H A/B entry. ~$3.6k below.
