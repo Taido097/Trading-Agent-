@@ -3248,3 +3248,14 @@ Trigger unchanged: a 4-day CLOSE above ~$48.7k that HOLDS → then a 4H A/B entr
 - **Core (§8)**: −15.6%, inside tolerance. No stop, no action.
 - **Action**: none. $9.52 dry. No ping to Tai (no place/close).
 - **Trigger**: unchanged — 4-day CLOSE above ~$48.7k that HOLDS, then a 4H A/B entry. ~$3.8k below.
+
+
+### 2026-12-22 (Tue) 13:13Z — morning pass — PASS
+- **Account**: BTC core 0.00075129 (cost $40) ~$33.94 at BTC mark ~$45,179 = −$6.06 / −15.1%. Cash $9.52. Total $43.46 (vs $50 start, −$6.54). No open swings/orders.
+- **Daily structure**: still a downtrend. 4-day closes …$43,994 → $46,415; latest 4-day high $47,397 a lower high vs $48,652; no close above $48,700.
+- **4H**: coiling — pinned in a tight ~$44,500–$45,800 band for ~2 days. Volatility compressing.
+- **Gate**: WITH-THE-TREND = BLOCKED → **PASS**. Nothing to manage; core rides §8.
+- **Emotion/mistakes/learns**: calm, patient. A tight coil like this usually precedes a larger move; the discipline is to let it resolve and react to a confirmed daily close, not front-run the break. No mistakes.
+- **Core (§8)**: −15.1%, inside tolerance. No stop, no action.
+- **Action**: none. $9.52 dry. No ping to Tai (no place/close).
+- **Trigger**: unchanged — 4-day CLOSE above ~$48.7k that HOLDS, then a 4H A/B entry. ~$3.5k below.
