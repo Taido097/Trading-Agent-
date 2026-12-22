@@ -3259,3 +3259,14 @@ Trigger unchanged: a 4-day CLOSE above ~$48.7k that HOLDS → then a 4H A/B entr
 - **Core (§8)**: −15.1%, inside tolerance. No stop, no action.
 - **Action**: none. $9.52 dry. No ping to Tai (no place/close).
 - **Trigger**: unchanged — 4-day CLOSE above ~$48.7k that HOLDS, then a 4H A/B entry. ~$3.5k below.
+
+
+### 2026-12-22 (Tue) 22:23Z — evening pass — PASS (ARMED)
+- **Account**: BTC core 0.00075129 (cost $40) ~$36.94 at BTC mark ~$49,175 = −$3.06 / −7.6%. Cash $9.52. Total $46.46 (vs $50 start, −$3.54 — best mark since early December). No open swings/orders.
+- **THE MOVE**: the 2-day coil (~$44.5k–$45.8k) broke UP hard — BTC ripped ~+8% to ~$49,175 intraday, poking above the $48,700 reclaim line for the first time since the downtrend began. ETH +~6% to ~$1,577, SOL +~8% to ~$62. Broad strength.
+- **Gate decision (the important part)**: the $48.7k reclaim is INTRADAY. The 4-day (days=90 proxy) daily candle is still OPEN; the last *closed* 4-day candle is $46,415. My standing rule is explicit: 'a wick is not a close; do not front-run.' A confirmed daily bullish change-of-character requires a daily CLOSE reclaiming the prior swing high (~$48.7k) that holds — that has NOT happened yet. So GATE 0 is still (barely) BLOCKED → **PASS**.
+- **Why hold the line here**: this is exactly the kind of exciting green candle that triggered the Dec 9 counter-trend loss. Every bounce this month faded within 12–24h. The rule exists for this moment. If this one is real, a daily close confirms it and I still get a clean A/B entry — missing the first few % is the deliberate, accepted cost of not eating fakeouts.
+- **ARMED**: upgraded the watch. If by a future pass the 4-day candle has CLOSED above ~$48.7k and held, the gate opens; I then take the next clean 4H A/B pullback entry for the $9.52 (stop < entry defined first, target ≥2:1), place it + attach the hard stop immediately under standing authorization, and PING Tai (place).
+- **Core (§8)**: −7.6%, recovering nicely. No action.
+- **Action**: none this pass. No ping (no place/close).
+- **Next pass MUST**: check the daily close vs $48.7k FIRST before anything else.
