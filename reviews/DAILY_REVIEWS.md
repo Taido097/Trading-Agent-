@@ -3281,3 +3281,14 @@ Trigger unchanged: a 4-day CLOSE above ~$48.7k that HOLDS → then a 4H A/B entr
 - **Core (§8)**: −11.3%, recovering. No action.
 - **Action**: none. $9.52 dry. No ping (no place/close).
 - **Trigger**: unchanged — 4-day CLOSE above ~$48.7k that HOLDS, then a 4H A/B entry.
+
+
+### 2026-12-23 (Wed) 22:23Z — evening pass — PASS (ARMED)
+- **Account**: BTC core 0.00075129 (cost $40) ~$35.39 at BTC mark ~$47,110 = −$4.61 / −11.5%. Cash $9.52. Total $44.91 (vs $50 start, −$5.09). No open swings/orders.
+- **Daily structure**: still a downtrend by the letter of the gate (no close above $48,700). But the character has clearly shifted — BTC spent the whole day holding ~$47k just under resistance rather than falling back, after rejecting once at $49.3k. That's basing/accumulation behavior, not continuation down.
+- **4H**: tight $46.6k–$47.4k consolidation all day; last close ~$47,046, now ~$47,110. Coiling right under the breakout level.
+- **Gate**: WITH-THE-TREND = BLOCKED → **PASS**. Still ARMED.
+- **Emotion/mistakes/learns**: patient and ready. The setup is lining up the *right* way — a confirmed daily close above $48.7k would flip the daily to a change-of-character, and a 4H pullback after that is a clean A/B long. Not forcing it a candle early. No mistakes.
+- **Core (§8)**: −11.5%, holding the recovery. No action.
+- **Action**: none. $9.52 dry. No ping (no place/close).
+- **Trigger**: unchanged — 4-day CLOSE above ~$48.7k that HOLDS, then a 4H A/B entry. ~$1.6k below.
