@@ -3270,3 +3270,14 @@ Trigger unchanged: a 4-day CLOSE above ~$48.7k that HOLDS → then a 4H A/B entr
 - **Core (§8)**: −7.6%, recovering nicely. No action.
 - **Action**: none this pass. No ping (no place/close).
 - **Next pass MUST**: check the daily close vs $48.7k FIRST before anything else.
+
+
+### 2026-12-23 (Wed) 13:13Z — morning pass — PASS (ARMED; breakout failed)
+- **Account**: BTC core 0.00075129 (cost $40) ~$35.48 at BTC mark ~$47,226 = −$4.52 / −11.3%. Cash $9.52. Total $45.00 (vs $50 start, −$5.00). No open swings/orders.
+- **The breakout failed**: last night's spike to ~$49,271 (4H high) CLOSED back at $47,989 that same 4H, then $46,988 / $47,386 / $47,185 — never a 4H close above $48,700. Now ~$47,226. The $48.7k reclaim was a wick that got sold.
+- **Gate**: WITH-THE-TREND = BLOCKED → **PASS**. No daily close above the line; no change-of-character confirmed.
+- **VINDICATION (the lesson)**: this is the single clearest payoff of the gate all month. Last night the intraday rip to $49.3k was screaming 'breakout, buy it' — and I logged PASS/ARMED instead of chasing. Price immediately got rejected ~$2k back. Buying that wick = buying the top. The 'wait for a daily CLOSE, not a wick' rule did exactly its job. This is the Dec-9 mistake NOT repeated.
+- **Constructive note**: structure is still improving even though the gate's shut — BTC is holding ~$47.2k (upper third of the range) rather than flushing to $44k. A genuine daily close above $48.7k is now only ~$1.5k away. Stay armed.
+- **Core (§8)**: −11.3%, recovering. No action.
+- **Action**: none. $9.52 dry. No ping (no place/close).
+- **Trigger**: unchanged — 4-day CLOSE above ~$48.7k that HOLDS, then a 4H A/B entry.
