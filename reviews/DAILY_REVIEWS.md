@@ -3292,3 +3292,14 @@ Trigger unchanged: a 4-day CLOSE above ~$48.7k that HOLDS → then a 4H A/B entr
 - **Core (§8)**: −11.5%, holding the recovery. No action.
 - **Action**: none. $9.52 dry. No ping (no place/close).
 - **Trigger**: unchanged — 4-day CLOSE above ~$48.7k that HOLDS, then a 4H A/B entry. ~$1.6k below.
+
+
+### 2026-12-24 (Thu) 13:13Z — morning pass — PASS (ARMED, knife's edge)
+- **Account**: BTC core 0.00075129 (cost $40) ~$36.46 at BTC mark ~$48,526 = −$3.54 / −8.8%. Cash $9.52. Total $45.98 (vs $50 start, −$4.02 — best since early Dec). No open swings/orders.
+- **Structure**: BTC pressing the $48,700 line. 4H building higher lows ($46,148 → $46,901 → $47,095 → last close $48,273) — a tightening coil right under resistance, bullish compression. ETH ~$1,568, SOL ~$60.5 confirming broad strength.
+- **Gate**: still no CLOSE above $48,700 — last 4H close $48,273, live $48,526, both under. WITH-THE-TREND = BLOCKED → **PASS**. Not front-running: $48.5k is not a close above $48.7k.
+- **Why this matters**: two days ago the identical 'so close' feeling preceded a rejection. The rule is a *confirmed close that holds*, not a touch. Holding it. But the odds are clearly improving — higher 4H lows + broad alt strength = the cleanest setup to actually clear the gate since the downtrend began.
+- **Plan if it clears**: on a 4H close above ~$48.7k that holds → wait for the next 4H A/B pullback (into the breakout level / 12-21 band), define stop just under it FIRST, size the $9.52 so risk is ~1-2% (tiny $ but the process is the point), target ≥2:1, preview→place→attach hard stop immediately, PING Tai. Under standing authorization, no re-ask.
+- **Core (§8)**: −8.8%, recovering. No action.
+- **Action**: none this pass. $9.52 dry. No ping (no place/close).
+- **Trigger**: ~$0.2k below the line. Watch closely into the evening pass; a break could fire between scheduled passes (accepted — the A/B pullback entry gives time).
