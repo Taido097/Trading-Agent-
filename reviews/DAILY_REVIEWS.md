@@ -3303,3 +3303,13 @@ Trigger unchanged: a 4-day CLOSE above ~$48.7k that HOLDS → then a 4H A/B entr
 - **Core (§8)**: −8.8%, recovering. No action.
 - **Action**: none this pass. $9.52 dry. No ping (no place/close).
 - **Trigger**: ~$0.2k below the line. Watch closely into the evening pass; a break could fire between scheduled passes (accepted — the A/B pullback entry gives time).
+
+
+### 2026-12-24 (Thu) 22:23Z — evening pass — PASS on execution (GATE CLEARING)
+- **Account**: BTC core 0.00075129 (cost $40) ~$37.06 at BTC mark ~$49,328 = −$2.94 / −7.3%. Cash $9.52. Total $46.58 (vs $50 start, −$3.42 — best since early Dec). No open swings/orders.
+- **Breakout confirming**: a 4H CLOSED at $49,359 — first clean 4H close above $48,700 of the whole downtrend — and price is holding (live ~$49,328, bid $48,861 above the line; CG showed a lagged dip to $48,352 that already recovered). ETH ~$1,565, SOL ~$61.3.
+- **Gate**: flipping BLOCKED→OPEN. Distinguished from Dec 22: that was an intraday wick with the 4H closing BACK below $48.7k (failed reclaim); tonight a 4H closed ABOVE and holds. Treating the with-the-trend gate as CLEARING, pending the true daily close (~90 min out; CG 4-day proxy lags and still shows the stale $46,415 bucket).
+- **Why PASS on execution anyway (important, not hesitation)**: the entry trigger is a 4H A/B PULLBACK, not the breakout candle. Price is pinned near the highs (~$49.3k) with no pullback low to anchor a tight stop. Entering here = a wide stop and sub-2:1 reward:risk — a bad trade even in a good setup. TRW: never chase; wait for the entry. With only $9.52 dry and the core doing the real work, there's zero urgency to force a poor fill.
+- **Plan next pass (hair-trigger)**: confirm the daily closed above ~$48.7k; then if a 4H pulls back to the reclaimed level (~$48.7k = new support) or the 12/21 band and bases, define the stop just under that low FIRST, size the $9.52 for ~1-2% risk, target ≥2:1, preview→place spot buy→attach hard stop immediately, and PING Tai. No re-ask (standing authorization).
+- **Core (§8) — the real lesson**: the core has recovered from ~−18% (Dec 16) to −7.3% simply because it was NEVER panic-sold through the drawdown. That is the §8 long-term-hold thesis paying off in real time. The discipline that felt like 'doing nothing' for 20+ passes is exactly what preserved the position to recover.
+- **Action**: none. $9.52 dry. No ping (no place/close).
