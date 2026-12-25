@@ -3323,3 +3323,13 @@ Trigger unchanged: a 4-day CLOSE above ~$48.7k that HOLDS → then a 4H A/B entr
 - **Emotion/mistakes/learns**: the hard part is now psychological — FOMO on a vertical move. The correct trade after missing a breakout is the throwback, not the chase. Vertical moves almost always retrace to the breakout; waiting for that is both disciplined AND statistically the better entry. If it runs away, another setup comes. No mistakes.
 - **Core (§8)**: −6.75%, recovered from ~−18% purely by holding. The month's biggest lesson, proven.
 - **Action**: none. $9.52 dry, armed with a committed plan. No ping (no place/close).
+
+
+### 2026-12-25 (Fri) 22:23Z — evening pass — GATE OPEN, PASS on execution (cadence-miss; entry hunt scheduled)
+- **Account**: BTC core 0.00075129 (cost $40) ~$37.66 at BTC mark ~$50,129 = −$2.34 / −5.85%. Cash $9.52. Total $47.18 (vs $50 start, −$2.82 — best yet). No open swings/orders.
+- **Setup**: gate OPEN and uptrend strengthening. The A/B pullback I committed to DID form (4H higher low $49,167, consolidation ~$49.3–49.5k) — but it resolved UP before this pass; BTC is now ~$50,129 (ask $50,593) at new local highs.
+- **Decision**: PASS on execution. Two reasons, both consistent with the month: (1) not chasing new highs at the top of a ~1.9% spread with a 3%+ stop — poor location; (2) won't take the trade where I can't attach the stop in the same moment (Robin has no OCO/bracket for crypto; a resting limit that fills while I'm away would be briefly unprotected, which breaks the 'safety-net on immediately' promise I've made to Tai).
+- **Root problem = cadence**: a 2x/day agent keeps arriving after the 4H pullback resolves. Fix: scheduled a one-off intraday ENTRY HUNT (~01:57Z) to catch a live pullback and enter + attach stop together. This deploys the dry powder on the real setup without chasing or going unprotected.
+- **Emotion/mistakes/learns**: mild frustration at missing two pullbacks by hours, but no rule broken and no bad fill taken. The discipline that protected us in the downtrend is the same discipline that says don't chase the top now. Patience + a cadence fix beats an impulsive chase.
+- **Core (§8)**: −5.85%, recovered from ~−18% by holding. Thesis proven repeatedly.
+- **Action**: none placed. $9.52 dry, committed plan + intraday hunt armed. No ping (no place/close).
