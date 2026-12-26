@@ -3333,3 +3333,15 @@ Trigger unchanged: a 4-day CLOSE above ~$48.7k that HOLDS → then a 4H A/B entr
 - **Emotion/mistakes/learns**: mild frustration at missing two pullbacks by hours, but no rule broken and no bad fill taken. The discipline that protected us in the downtrend is the same discipline that says don't chase the top now. Patience + a cadence fix beats an impulsive chase.
 - **Core (§8)**: −5.85%, recovered from ~−18% by holding. Thesis proven repeatedly.
 - **Action**: none placed. $9.52 dry, committed plan + intraday hunt armed. No ping (no place/close).
+
+
+### 2026-12-26 (Sat) 01:59Z — INTRADAY ENTRY HUNT — **TRADE PLACED (R-2026-0003)**
+- **FIRST SWING SINCE THE DEC-9 LOSS.** After 3 weeks of PASS (gate blocked) then days of waiting for a clean entry, the setup finally qualified on both gates and I executed.
+- **Entry**: BUY 0.00017835 BTC @ $50,458.65 ($9.00) on ••••4713. Market order, Market Maker Routing, $0 fee.
+- **Hard stop**: SELL 0.00017835 BTC stop order @ $48,900 (gtc) placed IMMEDIATELY on the exchange — risk ~$0.28 (~3.1%). Target ~$53,600 (≥2:1).
+- **Setup / grade B**: WITH-THE-TREND gate OPEN (4-day close $49,210 above $48.7k + daily higher high $49,866 = confirmed bullish change-of-character) AND a 4H bull flag above the reclaimed $48.7k breakout holding higher lows ($49,167/$49,261/$49,303). Entry is a flag-continuation, not a deep pullback — graded B for mid-flag location + the ~1.9% round-trip spread drag. Stop sits just under the flag's higher-low cluster (invalidation = flag fails).
+- **Why I adapted from 'deep-pullback-only ≤$49,600'**: the market offered a tight bull flag, not a deep retrace, and kept resolving up between my 2x/day passes. A flag-continuation with a stop under the flag is a valid A/B entry. Scheduling this intraday hunt let me catch it LIVE and attach the stop in the same moment (honoring 'never hold unprotected'), rather than chasing at a scheduled pass or resting an unprotected limit. Transparent trade-off: B not A.
+- **Risk discipline**: dollar risk ~$0.28 = ~0.6% of the ~$47 account (inside the 1-2% rule). Size = the full designated $9 swing bucket; core untouched.
+- **Emotion**: calm, not euphoric. This is a small B-grade starter in a confirmed uptrend, protected. The point is correct process on a real trade, not the $9.
+- **Core (§8)**: unchanged hold, ~−5-6%, recovered from ~−18% by holding. The month's biggest lesson stands.
+- **PINGED TAI** (place). Management: let it run to target/stop; trail under new 4H higher-lows once in profit; exchange stop protects the downside even if the session is offline.
