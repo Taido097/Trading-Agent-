@@ -3345,3 +3345,12 @@ Trigger unchanged: a 4-day CLOSE above ~$48.7k that HOLDS → then a 4H A/B entr
 - **Emotion**: calm, not euphoric. This is a small B-grade starter in a confirmed uptrend, protected. The point is correct process on a real trade, not the $9.
 - **Core (§8)**: unchanged hold, ~−5-6%, recovered from ~−18% by holding. The month's biggest lesson stands.
 - **PINGED TAI** (place). Management: let it run to target/stop; trail under new 4H higher-lows once in profit; exchange stop protects the downside even if the session is offline.
+
+
+### 2026-12-26 (Sat) ~03:11Z — **R-2026-0003 CLOSED: LOSS −$0.30 (−1.07R)**
+- **Outcome**: the hard stop filled at $48,836.14 about 72 minutes after entry. The 4H bull flag failed — BTC fell from ~$50,458 through the $48,900 trigger. Bought $9.00, sold ~$8.70, net −$0.30 (~−1.07R). BTC has since bounced back to ~$48,969 (we got shaken out on the dip).
+- **The stop worked exactly as designed**: no manual intervention, downside capped at ~$0.30 on a $9 position, and the BTC core (0.00075129, §8) was never touched. This is the risk system functioning, not a failure of capital preservation.
+- **Mistake / grade-B critique (the real lesson)**: I graded this B at entry for a reason — I bought mid-flag, extended, right after a vertical $41k→$50.6k run, which forced a ~3% stop and a poor location. The market offered a flag, not the deep pullback I'd originally committed to; I adapted to take *a* trade rather than wait for the *better* trade. A deeper retest entry (into ~$48.7–49.1k) would have given a tighter stop and more room. Net: the entry location, not the direction, is what cost us. The trend call was fine; the fill was mediocre.
+- **Emotion**: no sting beyond the 30 cents — which is the point of 1-2% risk. The danger now is revenge-trading to 'win it back.' Not doing that: the next entry must be a fresh, clean A/B setup (deeper pullback that holds, tight stop), not an impulsive re-buy.
+- **Scoreboard**: swing record now 0W / 2L (R-2026-0002 −1.04R counter-trend; R-2026-0003 −1.07R with-trend but poor entry location). Both small, both controlled. The core hold remains the real engine and is ~−5-6% (recovered from −18%).
+- **PINGED TAI** (close, loss). Plan: reassess at 13:13Z; redeploy the $9.22 only on a genuinely graded setup — prefer the deep retest over a mid-flag chase next time.
