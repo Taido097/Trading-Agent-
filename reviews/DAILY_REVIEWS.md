@@ -3354,3 +3354,12 @@ Trigger unchanged: a 4-day CLOSE above ~$48.7k that HOLDS → then a 4H A/B entr
 - **Emotion**: no sting beyond the 30 cents — which is the point of 1-2% risk. The danger now is revenge-trading to 'win it back.' Not doing that: the next entry must be a fresh, clean A/B setup (deeper pullback that holds, tight stop), not an impulsive re-buy.
 - **Scoreboard**: swing record now 0W / 2L (R-2026-0002 −1.04R counter-trend; R-2026-0003 −1.07R with-trend but poor entry location). Both small, both controlled. The core hold remains the real engine and is ~−5-6% (recovered from −18%).
 - **PINGED TAI** (close, loss). Plan: reassess at 13:13Z; redeploy the $9.22 only on a genuinely graded setup — prefer the deep retest over a mid-flag chase next time.
+
+
+### 2026-12-26 (Sat) 13:13Z — morning pass — PASS (no revenge trade)
+- **Account**: BTC core 0.00075129 (basis $39.03) only; swing closed. Cash $9.22. Total $46.31 (vs $50, −$3.69). No open orders.
+- **Regime**: BTC ~$49,365, chopping right at the $48,700 breakout ($48,698–$49,400 on the 4H) after the flag failure. ETH ~$1,578, SOL ~$60.2. Daily change-of-character still intact (4-day close $49,210) → gate still technically OPEN.
+- **Decision**: PASS. I just got stopped out in this exact zone ~10h ago; the price action here is messy and indecisive, not a clean A/B setup. The #1 risk after a loss is revenge-trading — buying again just to 'get it back.' Not doing it.
+- **Re-entry criteria set**: (A) 4H reclaim + higher-low holding back above ~$49.9k, tight stop under the higher-low; or (B) decisive hold of $48.7k with a bullish 4H reversal, stop under the low. Prefer the deeper/structural entry over a mid-range chase — the direct lesson from R-2026-0003. If a 4-day candle closes back below $48.7k, the gate shuts and it's PASS-until-reclaim.
+- **Emotion**: steady, no urge to force it. Two small controlled losses (−$0.48, −$0.30) are tuition, not damage. The core (−~5-6%, recovered from −18%) remains the engine.
+- **Action**: none. $9.22 dry. No ping (no place/close).
