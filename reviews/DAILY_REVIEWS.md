@@ -3363,3 +3363,11 @@ Trigger unchanged: a 4-day CLOSE above ~$48.7k that HOLDS → then a 4H A/B entr
 - **Re-entry criteria set**: (A) 4H reclaim + higher-low holding back above ~$49.9k, tight stop under the higher-low; or (B) decisive hold of $48.7k with a bullish 4H reversal, stop under the low. Prefer the deeper/structural entry over a mid-range chase — the direct lesson from R-2026-0003. If a 4-day candle closes back below $48.7k, the gate shuts and it's PASS-until-reclaim.
 - **Emotion**: steady, no urge to force it. Two small controlled losses (−$0.48, −$0.30) are tuition, not damage. The core (−~5-6%, recovered from −18%) remains the engine.
 - **Action**: none. $9.22 dry. No ping (no place/close).
+
+
+### 2026-12-26 (Sat) 22:23Z — evening pass — PASS (armed, no trigger)
+- **Account**: BTC core only (0.00075129, basis $39.03). Cash $9.22. Total $46.14 (vs $50, −$3.86). No open orders.
+- **Regime**: BTC ~$49,143, holding above the $48,700 breakout and building small 4H higher lows ($48,698 → $49,175 → $49,256) — quiet, constructive digestion of the failed flag, no new lows. ETH ~$1,571, SOL ~$59.8. Daily change-of-character intact → gate OPEN.
+- **Decision**: PASS. Re-entry criteria (reclaim+hold above ~$49.9k, or a decisive reversal off $48.7k) not met — it's firming but drifting in a tight range with no clean A/B trigger. Staying armed; not forcing a trade a day after a stop-out.
+- **Emotion**: patient, neutral. The constructive higher lows are encouraging but 'encouraging' isn't a trigger. Waiting for the setup to come to me.
+- **Action**: none. $9.22 dry. No ping (no place/close).
