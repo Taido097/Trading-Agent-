@@ -3371,3 +3371,12 @@ Trigger unchanged: a 4-day CLOSE above ~$48.7k that HOLDS → then a 4H A/B entr
 - **Decision**: PASS. Re-entry criteria (reclaim+hold above ~$49.9k, or a decisive reversal off $48.7k) not met — it's firming but drifting in a tight range with no clean A/B trigger. Staying armed; not forcing a trade a day after a stop-out.
 - **Emotion**: patient, neutral. The constructive higher lows are encouraging but 'encouraging' isn't a trigger. Waiting for the setup to come to me.
 - **Action**: none. $9.22 dry. No ping (no place/close).
+
+
+### 2026-12-27 (Sun) 13:13Z — morning pass — PASS (mid-range, no re-entry)
+- **Account**: BTC core only (0.00075129, basis $39.03). Cash $9.22. Total $46.65 (vs $50, −$3.35). No open orders.
+- **Regime**: BTC ~$49,823, ranging ~$48,700–$50,600 for ~3 days. 4H higher lows ($49,011→$49,159→$49,530, last close $49,993) are modest range noise, not a strong trend. ETH ~$1,593, SOL ~$60.4. Daily change-of-character intact → gate OPEN.
+- **Decision + the key lesson in action**: PASS. BTC is upper-middle of a chop range, which is the EXACT poor location that stopped out R-2026-0003. Any stop inside the range gets wicked; a stop below the range is ~3% (too wide for a clean 2:1). I will not re-buy mid-range just because the gate is open and price is drifting up. In a range, the edges are where the good longs live.
+- **Triggers sharpened**: (A) buy a hold of the range LOW ~$48.7–48.9k, tight stop under ~$48.6k — best R:R; (B) buy a confirmed 4H close above the range HIGH ~$50.6k and its retest. Mid-range is a no-trade.
+- **Emotion/discipline**: this is the real test post-loss — the account is fine, the trend is up, and it's tempting to 'just get back in.' Not doing it from a bad location. Patience for the edge.
+- **Action**: none. $9.22 dry. No ping (no place/close).
