@@ -3388,3 +3388,13 @@ Trigger unchanged: a 4-day CLOSE above ~$48.7k that HOLDS → then a 4H A/B entr
 - **Decision**: PASS. Mid-range, neither edge-trigger met. Consistent with the morning read — wait for a range-low hold (~$48.7-48.9k) or a confirmed break+retest above $50.6k. No mid-range re-entry.
 - **Emotion**: fine, patient. A multi-day range after a strong rally is normal digestion; no need to force a trade in the chop.
 - **Action**: none. $9.22 dry. No ping (no place/close).
+
+
+### 2026-12-28 (Mon) 13:13Z — morning pass — PASS (range broke down)
+- **Account**: BTC core only (0.00075129, basis $39.03) ~$36.29 at ~$48,295 = −$2.74 / −7.0%. Cash $9.22. Total $45.51 (vs $50, −$4.49). No open orders.
+- **Regime**: the 3-4 day range ($48.7k–$50.6k) resolved DOWN. BTC fell from ~$50,285 through the $48,700 floor to ~$48,100 (4H low $47,719), now ~$48,295. ETH ~$1,536, SOL ~$58.8, both weaker.
+- **Gate**: BTC is back below $48,700 — the level that defined the daily change-of-character. That reclaim is failing; a 4-day close below $48.7k invalidates it and shuts the gate (downtrend again). Treating it as effectively BLOCKED.
+- **Decision**: PASS. No long into a breakdown — 'don't catch a falling knife.' This is the second clean vindication of the mid-range discipline: I refused to re-buy the chop at ~$50k, and it broke DOWN, not up. Had I chased, that'd be a third loss.
+- **Emotion/learns**: quietly satisfied with the patience. The range resolved against the bulls; standing aside was correct. Back to the strict gate: wait for a fresh daily reclaim of $48.7k that holds, then a 4H A/B entry. No bottom-fishing the falling knife.
+- **Core (§8)**: −7.0%, inside tolerance. No stop, no action — it rode the full December drawdown back from −18% and will ride this dip too.
+- **Action**: none. $9.22 dry. No ping (no place/close).
