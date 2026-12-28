@@ -3398,3 +3398,13 @@ Trigger unchanged: a 4-day CLOSE above ~$48.7k that HOLDS → then a 4H A/B entr
 - **Emotion/learns**: quietly satisfied with the patience. The range resolved against the bulls; standing aside was correct. Back to the strict gate: wait for a fresh daily reclaim of $48.7k that holds, then a 4H A/B entry. No bottom-fishing the falling knife.
 - **Core (§8)**: −7.0%, inside tolerance. No stop, no action — it rode the full December drawdown back from −18% and will ride this dip too.
 - **Action**: none. $9.22 dry. No ping (no place/close).
+
+
+### 2026-12-28 (Mon) 22:23Z — evening pass — PASS (at the pivot, no reclaim)
+- **Account**: BTC core only (0.00075129, basis $39.03) ~$36.51 at ~$48,600 = −$2.52 / −6.5%. Cash $9.22. Total $45.73 (vs $50, −$4.27). No open orders.
+- **Regime**: after the range broke down to ~$47,719, BTC bounced back to ~$48,600 — sitting right at/just under the $48,700 pivot, undecided. ETH ~$1,557, SOL ~$59.3.
+- **Gate**: BTC below $48,700 (the change-of-character line). Lost intraday, clawing back but no decisive reclaim → gate treated as BLOCKED. PASS.
+- **Decision**: PASS. No long until a fresh daily close reclaims $48.7k and holds, then a 4H A/B entry. Not guessing the direction while it sits on the pivot.
+- **Emotion**: neutral, disciplined. A choppy indecisive pivot is a no-trade zone. Content to hold cash and let the core ride.
+- **Core (§8)**: −6.5%, inside tolerance. No action.
+- **Action**: none. $9.22 dry. No ping (no place/close).
