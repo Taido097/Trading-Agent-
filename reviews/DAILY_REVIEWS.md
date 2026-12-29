@@ -3408,3 +3408,12 @@ Trigger unchanged: a 4-day CLOSE above ~$48.7k that HOLDS → then a 4H A/B entr
 - **Emotion**: neutral, disciplined. A choppy indecisive pivot is a no-trade zone. Content to hold cash and let the core ride.
 - **Core (§8)**: −6.5%, inside tolerance. No action.
 - **Action**: none. $9.22 dry. No ping (no place/close).
+
+
+### 2026-12-29 (Tue) 13:13Z — morning pass — PASS (chop at pivot)
+- **Account**: BTC core only (0.00075129, basis $39.03) ~$36.26 at ~$48,265 = −$2.77 / −7.1%. Cash $9.22. Total $45.48 (vs $50, −$4.52). No open orders.
+- **Regime**: BTC chopping ~$48–49k around the $48.7k pivot (now ~$48,265, under on the 4H). The new 4-day candle closed $48,990 — above $48.7k, with a higher high ($50,633) and higher low ($47,719) — so the daily change-of-character technically held and the gate is TECHNICALLY OPEN. But the 4H is indecisive chop. ETH ~$1,548, SOL ~$59.5 soft.
+- **Decision**: PASS. Gate open on paper, but no clean A/B trigger — price is oscillating around the pivot. No mid-chop entry (the direct R-2026-0003 lesson). Want a decisive reclaim+hold above ~$49k (ideally $49.9k) or a deeper support flush that holds; either with a tight stop.
+- **Emotion**: patient, a little bored — which is the correct feeling in chop. Boredom is not a reason to trade.
+- **Core (§8)**: −7.1%, inside tolerance. No action.
+- **Action**: none. $9.22 dry. No ping (no place/close).
