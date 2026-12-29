@@ -3417,3 +3417,12 @@ Trigger unchanged: a 4-day CLOSE above ~$48.7k that HOLDS → then a 4H A/B entr
 - **Emotion**: patient, a little bored — which is the correct feeling in chop. Boredom is not a reason to trade.
 - **Core (§8)**: −7.1%, inside tolerance. No action.
 - **Action**: none. $9.22 dry. No ping (no place/close).
+
+
+### 2026-12-29 (Tue) 22:23Z — evening pass — PASS (soft, below pivot)
+- **Account**: BTC core only (0.00075129, basis $39.03) ~$36.23 at ~$48,223 = −$2.80 / −7.2%. Cash $9.22. Total $45.45 (vs $50, −$4.55). No open orders.
+- **Regime**: BTC drifting lower to ~$48,223, grinding back toward the recent low ~$47,720; below the $48,700 pivot. ETH ~$1,543 soft, SOL ~$59.5. The daily reclaim is fading; a 4-day close below $48.7k shuts the gate.
+- **Decision**: PASS. No long into weakness below the pivot. Strict gate: wait for a fresh daily reclaim of $48.7k that holds, then a 4H A/B entry.
+- **Emotion**: calm. Cash is the right position in a soft, pivot-losing tape. No urge to act.
+- **Core (§8)**: −7.2%, inside tolerance. No action.
+- **Action**: none. $9.22 dry. No ping (no place/close).
