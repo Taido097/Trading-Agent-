@@ -3444,3 +3444,13 @@ Trigger unchanged: a 4-day CLOSE above ~$48.7k that HOLDS → then a 4H A/B entr
 - **Emotion**: steady. Watching the range resolve; I take the break+retest above $50.6k or the next clean support test, nothing in between.
 - **Core (§8)**: −4.3% — recovered nicely with the bounce. No action.
 - **Action**: none. $9.22 dry. No ping (no place/close).
+
+
+### 2026-12-31 (Thu) 13:15Z — **TRADE PLACED (R-2026-0004)** — range breakout-retest
+- **Entry**: BUY 0.00017497 BTC @ $51,436.39 ($9.00) on ••••4713. Market, MM routing, $0 fee.
+- **Hard stop**: SELL 0.00017497 BTC stop @ $50,400 (gtc) placed immediately — risk ~$0.18 (~2.0%). Target ~$53,500 (≥2:1).
+- **Setup / grade B+**: the week-long $47.7k–$50.6k range broke UP. BTC cleared the $50,633 range high, ran to $51,577, then retested and HELD above the breakout (~$50.9k) with rising 4H lows ($49,931→$50,660→$50,830). Both gates clear: with-the-trend (daily change-of-character intact + fresh higher high above $50,633) AND a textbook A/B break-and-retest. Stop sits just under the breakout level ($50,633) = clean invalidation, ~2% risk. This is the better-located entry R-2026-0003 taught me to wait for (that one was a mid-flag chase with a 3% stop; this is a retest of structure with a 2% stop).
+- **Why now vs the earlier PASSes**: I passed the mid-range chop all week precisely to get THIS — a confirmed breakout with a retest, not a guess in the middle. The range resolving up + holding the breakout is the trigger I pre-committed to.
+- **Risk**: ~$0.18 = ~0.4% of the ~$47 account; full $9 swing bucket; core untouched.
+- **Emotion**: calm and deliberate, not FOMO — waited days in chop for a clean structure. Grade B+ (only knock: the ~1.9% spread on a tiny account).
+- **PINGED TAI** (place). Management: let it run to target/stop; trail under new 4H higher-lows / to breakeven once it clears ~$52.5k; exchange stop protects even if the session is offline.
