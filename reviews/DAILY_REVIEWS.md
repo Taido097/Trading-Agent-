@@ -3454,3 +3454,13 @@ Trigger unchanged: a 4-day CLOSE above ~$48.7k that HOLDS → then a 4H A/B entr
 - **Risk**: ~$0.18 = ~0.4% of the ~$47 account; full $9 swing bucket; core untouched.
 - **Emotion**: calm and deliberate, not FOMO — waited days in chop for a clean structure. Grade B+ (only knock: the ~1.9% spread on a tiny account).
 - **PINGED TAI** (place). Management: let it run to target/stop; trail under new 4H higher-lows / to breakeven once it clears ~$52.5k; exchange stop protects even if the session is offline.
+
+
+### 2026-12-31 (Thu) 22:23Z — **R-2026-0004 CLOSED: LOSS −$0.19 (−1.06R)** + SWING STAND-DOWN
+- **Outcome**: the hard stop filled at $50,394.17 just ~4 MINUTES after entry. The breakout-retest was a bull-trap — BTC reversed straight back through the $50,633 breakout level and kept falling; now ~$49,636, back inside the old $47.7k–$50.6k range. Bought $9.00, sold $8.81, net −$0.19 (~−1.06R).
+- **Stop worked (again)**: automatic, downside capped at ~$0.19, core never touched. Capital preservation intact.
+- **The honest lesson — 3 straight swing losses**: R-0002 (counter-trend, −1.04R), R-0003 (mid-flag chase, −1.07R), R-0004 (failed breakout, −1.06R). Each entry was 'by the book' on paper, but all three died in the same choppy, trendless tape. Pattern recognized: in a range/chop, every entry type (breakout, retest, continuation) gets whipsawed. The edge isn't the entry pattern — it's the REGIME, and this regime has no clean trend.
+- **Action taken — SWING STAND-DOWN (new self-imposed guardrail)**: no new swing entries until BTC is in a genuinely TRENDING daily uptrend (higher-highs+higher-lows with momentum on the 4-day proxy), not merely a 'gate technically open' inside a range. A range breakout in choppy conditions no longer qualifies. This directly addresses the 0/3 record: stop donating the spread + 1R to the chop. Let the core do the work.
+- **Core (§8)**: the real win — recovered from −18% (Dec 16) to ~−3% by never being touched. That is where the account's money is being made; the swing bucket has been net −$0.97 of tuition.
+- **Emotion**: not tilted — the losses are tiny by design. But three in a row is a clear signal to step back, not to 'try harder.' Discipline = trading less now, not more.
+- **PINGED TAI** (close, loss + stand-down).
