@@ -3472,3 +3472,11 @@ Trigger unchanged: a 4-day CLOSE above ~$48.7k that HOLDS → then a 4H A/B entr
 - **Decision**: PASS — SWING STAND-DOWN remains (0W/3L in this chop). Not the trending daily the stand-down requires. Core does the work.
 - **Knowledge (pending)**: Part 4 Updated Interim added locally + RULESET updated, but the commit/push was blocked by the auto-mode safety classifier (3x) — awaiting Tai's approval; files are safe in the working tree.
 - **Action**: none. $9.03 dry. No ping (no place/close).
+
+
+### 2027-01-01 (Fri) 22:23Z — evening pass — PASS (stand-down; BTC toward floor)
+- **Account**: BTC core only (0.00075129, basis $38.71) ~$35.98 at ~$47,885 = −$2.73 / ~−7%. Cash $9.03. Total $45.01 (vs $50, −$4.99). No open orders.
+- **Regime**: BTC back down to ~$47,885 near the $47.7k range floor; still inside the range, soft. ETH ~$1,575, SOL ~$59.5. Daily range-bound, no trend.
+- **Decision**: PASS — swing stand-down holds. Re-engage only on a defended bounce off $47.7k (bullish 4H reversal) or a daily reclaim+hold of $50.6k. A 4-day close below $47.7k keeps the gate shut.
+- **Core (§8)**: ~−7%, inside tolerance. No action.
+- **Action**: none. $9.03 dry. No ping (no place/close). Part 4 knowledge still pending an approved save.
